@@ -1,0 +1,398 @@
+
+TeenPatti_icon.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TEEN PATTI/3
+  rotate: true
+  xy: 410, 893
+  size: 131, 143
+  orig: 131, 143
+  offset: 0, 0
+  index: -1
+TEEN PATTI/coin
+  rotate: true
+  xy: 0, 73
+  size: 173, 86
+  orig: 173, 86
+  offset: 0, 0
+  index: -1
+TEEN PATTI/coin_01
+  rotate: false
+  xy: 704, 411
+  size: 50, 47
+  orig: 75, 90
+  offset: 0, 42
+  index: -1
+TEEN PATTI/coin_02
+  rotate: true
+  xy: 463, 486
+  size: 33, 32
+  orig: 33, 32
+  offset: 0, 0
+  index: -1
+TEEN PATTI/coin_03
+  rotate: true
+  xy: 463, 521
+  size: 39, 38
+  orig: 39, 38
+  offset: 0, 0
+  index: -1
+TEEN PATTI/coin_04
+  rotate: true
+  xy: 463, 447
+  size: 37, 31
+  orig: 38, 31
+  offset: 1, 0
+  index: -1
+TEEN PATTI/icon_bg
+  rotate: false
+  xy: 0, 561
+  size: 260, 463
+  orig: 260, 463
+  offset: 0, 0
+  index: -1
+TEEN PATTI/puke
+  rotate: false
+  xy: 246, 406
+  size: 215, 153
+  orig: 215, 153
+  offset: 0, 0
+  index: -1
+TEEN PATTI/title
+  rotate: false
+  xy: 0, 404
+  size: 244, 155
+  orig: 244, 155
+  offset: 0, 0
+  index: -1
+images/guang_blue
+  rotate: false
+  xy: 511, 374
+  size: 34, 268
+  orig: 35, 269
+  offset: 1, 0
+  index: -1
+star
+  rotate: false
+  xy: 262, 883
+  size: 146, 141
+  orig: 247, 216
+  offset: 49, 31
+  index: -1
+tp_glow/3_glow_00
+  rotate: false
+  xy: 730, 320
+  size: 91, 89
+  orig: 100, 100
+  offset: 5, 11
+  index: -1
+tp_glow/3_glow_02
+  rotate: true
+  xy: 823, 341
+  size: 87, 89
+  orig: 100, 100
+  offset: 5, 11
+  index: -1
+tp_glow/3_glow_04
+  rotate: true
+  xy: 712, 647
+  size: 83, 90
+  orig: 100, 100
+  offset: 6, 10
+  index: -1
+tp_glow/3_glow_06
+  rotate: true
+  xy: 914, 366
+  size: 82, 90
+  orig: 100, 100
+  offset: 5, 10
+  index: -1
+tp_glow/3_glow_08
+  rotate: true
+  xy: 745, 140
+  size: 85, 90
+  orig: 100, 100
+  offset: 4, 10
+  index: -1
+tp_glow/3_glow_10
+  rotate: false
+  xy: 745, 227
+  size: 87, 91
+  orig: 100, 100
+  offset: 4, 9
+  index: -1
+tp_glow/3_glow_12
+  rotate: false
+  xy: 705, 553
+  size: 91, 91
+  orig: 100, 100
+  offset: 3, 9
+  index: -1
+tp_glow/3_glow_14
+  rotate: false
+  xy: 736, 732
+  size: 91, 91
+  orig: 100, 100
+  offset: 4, 9
+  index: -1
+tp_glow/3_glow_16
+  rotate: false
+  xy: 705, 460
+  size: 91, 91
+  orig: 100, 100
+  offset: 5, 9
+  index: -1
+tp_glow/3_glow_18
+  rotate: true
+  xy: 211, 152
+  size: 92, 89
+  orig: 100, 100
+  offset: 5, 10
+  index: -1
+tp_glow/3_glow_20
+  rotate: false
+  xy: 650, 187
+  size: 93, 90
+  orig: 100, 100
+  offset: 4, 10
+  index: -1
+tp_glow/3_glow_22
+  rotate: true
+  xy: 493, 156
+  size: 93, 89
+  orig: 100, 100
+  offset: 4, 11
+  index: -1
+tp_glow/3_glow_24
+  rotate: true
+  xy: 370, 153
+  size: 93, 89
+  orig: 100, 100
+  offset: 6, 11
+  index: -1
+tp_glow/3_glow_26
+  rotate: false
+  xy: 798, 430
+  size: 93, 88
+  orig: 100, 100
+  offset: 7, 12
+  index: -1
+tp_glow/3_glow_28
+  rotate: false
+  xy: 931, 657
+  size: 93, 88
+  orig: 100, 100
+  offset: 5, 12
+  index: -1
+tp_glow/coin_glow_00
+  rotate: true
+  xy: 584, 60
+  size: 125, 73
+  orig: 125, 80
+  offset: 0, 7
+  index: -1
+tp_glow/coin_glow_02
+  rotate: false
+  xy: 834, 263
+  size: 124, 76
+  orig: 125, 80
+  offset: 0, 4
+  index: -1
+tp_glow/coin_glow_04
+  rotate: true
+  xy: 659, 62
+  size: 123, 75
+  orig: 125, 80
+  offset: 0, 5
+  index: -1
+tp_glow/coin_glow_06
+  rotate: true
+  xy: 461, 30
+  size: 124, 74
+  orig: 125, 80
+  offset: 0, 6
+  index: -1
+tp_glow/coin_glow_08
+  rotate: false
+  xy: 876, 949
+  size: 125, 75
+  orig: 125, 80
+  offset: 0, 5
+  index: -1
+tp_glow/coin_glow_10
+  rotate: false
+  xy: 804, 654
+  size: 125, 76
+  orig: 125, 80
+  offset: 0, 4
+  index: -1
+tp_glow/coin_glow_12
+  rotate: false
+  xy: 384, 562
+  size: 125, 80
+  orig: 125, 80
+  offset: 0, 0
+  index: -1
+tp_glow/coin_glow_14
+  rotate: true
+  xy: 124, 277
+  size: 125, 79
+  orig: 125, 80
+  offset: 0, 0
+  index: -1
+tp_glow/coin_glow_16
+  rotate: true
+  xy: 893, 450
+  size: 125, 74
+  orig: 125, 80
+  offset: 0, 3
+  index: -1
+tp_glow/coin_glow_18
+  rotate: false
+  xy: 829, 747
+  size: 125, 76
+  orig: 125, 80
+  offset: 0, 2
+  index: -1
+tp_glow/coin_glow_20
+  rotate: false
+  xy: 863, 826
+  size: 125, 76
+  orig: 125, 80
+  offset: 0, 0
+  index: -1
+tp_glow/coin_glow_22
+  rotate: false
+  xy: 736, 825
+  size: 125, 77
+  orig: 125, 80
+  offset: 0, 1
+  index: -1
+tp_glow/coin_glow_24
+  rotate: false
+  xy: 877, 577
+  size: 125, 75
+  orig: 125, 80
+  offset: 0, 4
+  index: -1
+tp_glow/coin_glow_26
+  rotate: true
+  xy: 650, 279
+  size: 125, 78
+  orig: 125, 80
+  offset: 0, 1
+  index: -1
+tp_glow/coin_glow_28
+  rotate: true
+  xy: 798, 520
+  size: 125, 77
+  orig: 125, 80
+  offset: 0, 3
+  index: -1
+tp_glow/title_glow_00
+  rotate: true
+  xy: 262, 720
+  size: 161, 122
+  orig: 175, 125
+  offset: 12, 0
+  index: -1
+tp_glow/title_glow_02
+  rotate: false
+  xy: 410, 768
+  size: 163, 123
+  orig: 175, 125
+  offset: 12, 0
+  index: -1
+tp_glow/title_glow_04
+  rotate: false
+  xy: 547, 646
+  size: 163, 120
+  orig: 175, 125
+  offset: 12, 4
+  index: -1
+tp_glow/title_glow_06
+  rotate: true
+  xy: 88, 84
+  size: 162, 121
+  orig: 175, 125
+  offset: 13, 0
+  index: -1
+tp_glow/title_glow_08
+  rotate: false
+  xy: 555, 902
+  size: 159, 122
+  orig: 175, 125
+  offset: 16, 0
+  index: -1
+tp_glow/title_glow_10
+  rotate: false
+  xy: 386, 644
+  size: 159, 122
+  orig: 175, 125
+  offset: 16, 1
+  index: -1
+tp_glow/title_glow_12
+  rotate: false
+  xy: 575, 780
+  size: 159, 120
+  orig: 175, 125
+  offset: 16, 3
+  index: -1
+tp_glow/title_glow_14
+  rotate: false
+  xy: 547, 524
+  size: 156, 120
+  orig: 175, 125
+  offset: 16, 2
+  index: -1
+tp_glow/title_glow_16
+  rotate: false
+  xy: 716, 904
+  size: 158, 120
+  orig: 175, 125
+  offset: 13, 2
+  index: -1
+tp_glow/title_glow_18
+  rotate: true
+  xy: 246, 246
+  size: 158, 122
+  orig: 175, 125
+  offset: 15, 0
+  index: -1
+tp_glow/title_glow_20
+  rotate: true
+  xy: 0, 248
+  size: 154, 122
+  orig: 175, 125
+  offset: 16, 1
+  index: -1
+tp_glow/title_glow_22
+  rotate: true
+  xy: 370, 248
+  size: 156, 121
+  orig: 175, 125
+  offset: 14, 2
+  index: -1
+tp_glow/title_glow_24
+  rotate: false
+  xy: 493, 251
+  size: 155, 121
+  orig: 175, 125
+  offset: 13, 2
+  index: -1
+tp_glow/title_glow_26
+  rotate: false
+  xy: 547, 406
+  size: 155, 116
+  orig: 175, 125
+  offset: 13, 2
+  index: -1
+tp_glow/title_glow_28
+  rotate: true
+  xy: 262, 561
+  size: 157, 120
+  orig: 175, 125
+  offset: 12, 0
+  index: -1

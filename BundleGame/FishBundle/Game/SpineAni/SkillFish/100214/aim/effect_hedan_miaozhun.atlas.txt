@@ -1,0 +1,48 @@
+
+effect_hedan_miaozhun.png
+size: 927,900
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a1
+  rotate: false
+  xy: 2, 453
+  size: 445, 445
+  orig: 461, 461
+  offset: 8, 8
+  index: -1
+a2
+  rotate: true
+  xy: 429, 6
+  size: 257, 267
+  orig: 461, 461
+  offset: 102, 96
+  index: -1
+b1
+  rotate: false
+  xy: 449, 265
+  size: 270, 270
+  orig: 461, 461
+  offset: 96, 95
+  index: -1
+b2
+  rotate: true
+  xy: 698, 2
+  size: 261, 227
+  orig: 461, 461
+  offset: 100, 117
+  index: -1
+b3
+  rotate: false
+  xy: 449, 537
+  size: 437, 361
+  orig: 461, 461
+  offset: 12, 50
+  index: -1
+b4
+  rotate: false
+  xy: 2, 62
+  size: 425, 389
+  orig: 461, 461
+  offset: 18, 0
+  index: -1

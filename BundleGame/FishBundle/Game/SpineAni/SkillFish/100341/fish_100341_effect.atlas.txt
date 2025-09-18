@@ -1,0 +1,97 @@
+
+fish_100341_effect.png
+size: 980,989
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ad
+  rotate: false
+  xy: 364, 142
+  size: 325, 319
+  orig: 325, 319
+  offset: 0, 0
+  index: -1
+bb
+  rotate: true
+  xy: 691, 209
+  size: 252, 242
+  orig: 252, 242
+  offset: 0, 0
+  index: -1
+bd02
+  rotate: true
+  xy: 364, 29
+  size: 111, 114
+  orig: 111, 114
+  offset: 0, 0
+  index: -1
+c2
+  rotate: false
+  xy: 805, 821
+  size: 173, 166
+  orig: 173, 166
+  offset: 0, 0
+  index: -1
+d1
+  rotate: false
+  xy: 2, 117
+  size: 360, 407
+  orig: 360, 407
+  offset: 0, 0
+  index: -1
+d2
+  rotate: false
+  xy: 465, 661
+  size: 338, 326
+  orig: 338, 326
+  offset: 0, 0
+  index: -1
+di
+  rotate: false
+  xy: 835, 572
+  size: 119, 119
+  orig: 119, 119
+  offset: 0, 0
+  index: -1
+hua
+  rotate: true
+  xy: 691, 2
+  size: 205, 210
+  orig: 205, 210
+  offset: 0, 0
+  index: -1
+l1
+  rotate: false
+  xy: 2, 526
+  size: 461, 461
+  orig: 461, 461
+  offset: 0, 0
+  index: -1
+lizi
+  rotate: false
+  xy: 364, 496
+  size: 83, 28
+  orig: 83, 28
+  offset: 0, 0
+  index: -1
+qq
+  rotate: false
+  xy: 805, 693
+  size: 125, 126
+  orig: 125, 126
+  offset: 0, 0
+  index: -1
+ya1
+  rotate: true
+  xy: 2, 2
+  size: 113, 356
+  orig: 113, 356
+  offset: 0, 0
+  index: -1
+ya2
+  rotate: true
+  xy: 465, 463
+  size: 196, 368
+  orig: 196, 368
+  offset: 0, 0
+  index: -1

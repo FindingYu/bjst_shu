@@ -1,0 +1,132 @@
+
+rocket_bg.png
+size: 2036,1324
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ball_A1
+  rotate: false
+  xy: 217, 15
+  size: 200, 199
+  orig: 249, 247
+  offset: 24, 24
+  index: -1
+ball_A2
+  rotate: false
+  xy: 1042, 160
+  size: 55, 54
+  orig: 71, 76
+  offset: 8, 11
+  index: -1
+ball_A3
+  rotate: false
+  xy: 1204, 173
+  size: 41, 41
+  orig: 54, 53
+  offset: 6, 6
+  index: -1
+ball_B1
+  rotate: false
+  xy: 610, 29
+  size: 186, 185
+  orig: 238, 237
+  offset: 24, 28
+  index: -1
+ball_B2
+  rotate: false
+  xy: 1099, 161
+  size: 52, 53
+  orig: 67, 77
+  offset: 7, 12
+  index: -1
+ball_B3
+  rotate: false
+  xy: 973, 149
+  size: 67, 65
+  orig: 86, 80
+  offset: 11, 8
+  index: -1
+ball_C1
+  rotate: false
+  xy: 419, 26
+  size: 189, 188
+  orig: 240, 241
+  offset: 26, 26
+  index: -1
+ball_C2
+  rotate: false
+  xy: 904, 148
+  size: 67, 66
+  orig: 84, 81
+  offset: 8, 7
+  index: -1
+ball_C3
+  rotate: false
+  xy: 1153, 166
+  size: 49, 48
+  orig: 60, 65
+  offset: 5, 11
+  index: -1
+ball_C4
+  rotate: false
+  xy: 904, 117
+  size: 29, 29
+  orig: 31, 36
+  offset: 1, 4
+  index: -1
+ball_D1
+  rotate: true
+  xy: 0, 0
+  size: 214, 215
+  orig: 268, 272
+  offset: 27, 26
+  index: -1
+ball_D2
+  rotate: false
+  xy: 835, 1
+  size: 34, 35
+  orig: 43, 45
+  offset: 4, 5
+  index: -1
+ball_D3
+  rotate: false
+  xy: 1247, 174
+  size: 38, 40
+  orig: 50, 54
+  offset: 6, 7
+  index: -1
+ball_D4
+  rotate: false
+  xy: 798, 0
+  size: 35, 36
+  orig: 43, 45
+  offset: 4, 5
+  index: -1
+bg_1
+  rotate: false
+  xy: 0, 771
+  size: 2033, 553
+  orig: 2033, 553
+  offset: 0, 0
+  index: -1
+bg_2
+  rotate: false
+  xy: 0, 216
+  size: 2033, 553
+  orig: 2033, 553
+  offset: 0, 0
+  index: -1
+star01
+  rotate: false
+  xy: 798, 38
+  size: 78, 77
+  orig: 81, 79
+  offset: 2, 1
+  index: -1
+star02
+  rotate: false
+  xy: 798, 117
+  size: 104, 97
+  orig: 105, 101
+  offset: 0, 1
+  index: -1

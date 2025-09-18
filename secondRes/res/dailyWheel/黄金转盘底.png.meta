@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "bb63c0e6-4090-4207-a523-2c42ce1c9870",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 423,
+  "height": 422,
+  "platformSettings": {},
+  "subMetas": {
+    "黄金转盘底": {
+      "ver": "1.0.4",
+      "uuid": "d88d5981-7315-48ae-a0a4-f2cde0f7afcc",
+      "rawTextureUuid": "bb63c0e6-4090-4207-a523-2c42ce1c9870",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -1.5,
+      "offsetY": 1.5,
+      "trimX": 2,
+      "trimY": 1,
+      "width": 416,
+      "height": 417,
+      "rawWidth": 423,
+      "rawHeight": 422,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

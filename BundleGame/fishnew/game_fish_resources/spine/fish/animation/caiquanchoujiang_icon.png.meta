@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "4598e5eb-bb37-4597-b11c-3fe253088d1b",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 256,
+  "height": 512,
+  "platformSettings": {},
+  "subMetas": {
+    "caiquanchoujiang_icon": {
+      "ver": "1.0.4",
+      "uuid": "d406b556-e183-4208-a7c8-84b231b90dba",
+      "rawTextureUuid": "4598e5eb-bb37-4597-b11c-3fe253088d1b",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 97,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 256,
+      "height": 318,
+      "rawWidth": 256,
+      "rawHeight": 512,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

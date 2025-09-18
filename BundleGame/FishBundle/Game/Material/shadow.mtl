@@ -1,0 +1,23 @@
+{
+  "__type__": "cc.Material",
+  "_name": "shadow",
+  "_objFlags": 0,
+  "_native": "",
+  "_effectAsset": {
+    "__uuid__": "1af6716d-7a4c-4cca-8a32-c77282e78447"
+  },
+  "_techniqueIndex": 0,
+  "_techniqueData": {
+    "0": {
+      "props": {
+        "alphaThreshold": 0.8,
+        "alpha": 0.5
+      },
+      "defines": {
+        "USE_TEXTURE": true,
+        "USE_ALPHA_TEST": true,
+        "INPUT_IS_GAMMA": false
+      }
+    }
+  }
+}

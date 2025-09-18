@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "dee33b1e-f44a-427b-ba39-0f305d778bce",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 87,
+  "height": 82,
+  "platformSettings": {},
+  "subMetas": {
+    "icon_huolonglibao": {
+      "ver": "1.0.4",
+      "uuid": "d2829652-2134-4a0f-95f6-ae0a09fe963b",
+      "rawTextureUuid": "dee33b1e-f44a-427b-ba39-0f305d778bce",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -1,
+      "offsetY": 0,
+      "trimX": 1,
+      "trimY": 1,
+      "width": 83,
+      "height": 80,
+      "rawWidth": 87,
+      "rawHeight": 82,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

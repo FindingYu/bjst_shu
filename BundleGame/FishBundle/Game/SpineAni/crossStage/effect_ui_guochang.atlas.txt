@@ -1,0 +1,90 @@
+
+effect_ui_guochang.png
+size: 1006,646
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a1
+  rotate: false
+  xy: 2, 286
+  size: 358, 358
+  orig: 358, 358
+  offset: 0, 0
+  index: -1
+a2
+  rotate: true
+  xy: 875, 64
+  size: 134, 129
+  orig: 134, 129
+  offset: 0, 0
+  index: -1
+a3
+  rotate: true
+  xy: 2, 4
+  size: 280, 316
+  orig: 280, 316
+  offset: 0, 0
+  index: -1
+bai
+  rotate: false
+  xy: 320, 280
+  size: 4, 4
+  orig: 4, 4
+  offset: 0, 0
+  index: -1
+d1
+  rotate: false
+  xy: 362, 391
+  size: 263, 253
+  orig: 263, 253
+  offset: 0, 0
+  index: -1
+d2
+  rotate: false
+  xy: 627, 393
+  size: 258, 251
+  orig: 258, 251
+  offset: 0, 0
+  index: -1
+d3
+  rotate: false
+  xy: 362, 185
+  size: 214, 204
+  orig: 214, 204
+  offset: 0, 0
+  index: -1
+xuanwo/xuanwo_0
+  rotate: false
+  xy: 506, 2
+  size: 180, 181
+  orig: 193, 193
+  offset: 11, 0
+  index: -1
+xuanwo/xuanwo_1
+  rotate: true
+  xy: 578, 198
+  size: 191, 186
+  orig: 193, 193
+  offset: 2, 0
+  index: -1
+xuanwo/xuanwo_2
+  rotate: true
+  xy: 766, 200
+  size: 191, 186
+  orig: 193, 193
+  offset: 2, 0
+  index: -1
+xuanwo/xuanwo_3
+  rotate: true
+  xy: 688, 9
+  size: 187, 185
+  orig: 193, 193
+  offset: 4, 1
+  index: -1
+xuanwo/xuanwo_4
+  rotate: false
+  xy: 320, 2
+  size: 184, 181
+  orig: 193, 193
+  offset: 2, 5
+  index: -1

@@ -1,0 +1,19 @@
+{
+"skeleton": { "hash": "UF1fi+s03e1KfaA8Z5999Vuh0d4", "spine": "3.6.53", "width": 0, "height": 0 },
+"bones": [
+	{ "name": "root", "scaleX": 0.8, "scaleY": 0.8 }
+],
+"slots": [
+	{ "name": "zidan", "bone": "root", "attachment": "渔网修改/meiguoduizhangCannon/new/zidan" }
+],
+"skins": {
+	"default": {
+		"zidan": {
+			"渔网修改/meiguoduizhangCannon/new/zidan": { "width": 86, "height": 211 }
+		}
+	}
+},
+"animations": {
+	"animation": {}
+}
+}

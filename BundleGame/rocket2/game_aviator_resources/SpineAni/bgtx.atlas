@@ -1,0 +1,27 @@
+
+bgtx.png
+size: 1923,755
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bgz
+  rotate: false
+  xy: 2, 197
+  size: 913, 556
+  orig: 913, 556
+  offset: 0, 0
+  index: -1
+xk
+  rotate: true
+  xy: 917, 2
+  size: 751, 501
+  orig: 751, 501
+  offset: 0, 0
+  index: -1
+xk2
+  rotate: true
+  xy: 1420, 3
+  size: 750, 501
+  orig: 751, 501
+  offset: 0, 0
+  index: -1

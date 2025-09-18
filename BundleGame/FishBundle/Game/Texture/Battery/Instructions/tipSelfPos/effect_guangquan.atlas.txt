@@ -1,0 +1,27 @@
+
+effect_guangquan.png
+size: 351,51
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+room_light_01
+  rotate: false
+  xy: 247, 8
+  size: 102, 41
+  orig: 102, 41
+  offset: 0, 0
+  index: -1
+room_light_02
+  rotate: false
+  xy: 2, 2
+  size: 129, 47
+  orig: 129, 47
+  offset: 0, 0
+  index: -1
+room_light_03
+  rotate: false
+  xy: 133, 6
+  size: 112, 43
+  orig: 112, 43
+  offset: 0, 0
+  index: -1

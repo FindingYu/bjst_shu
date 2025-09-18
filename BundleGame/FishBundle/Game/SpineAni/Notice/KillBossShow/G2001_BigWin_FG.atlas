@@ -1,0 +1,132 @@
+
+G2001_BigWin_FG.png
+size: 1897,303
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Light_P
+  rotate: false
+  xy: 79, 12
+  size: 44, 45
+  orig: 45, 45
+  offset: 1, 0
+  index: -1
+M_BG
+  rotate: false
+  xy: 113, 66
+  size: 231, 235
+  orig: 231, 235
+  offset: 0, 0
+  index: -1
+M_BG_W
+  rotate: false
+  xy: 125, 34
+  size: 30, 30
+  orig: 30, 30
+  offset: 0, 0
+  index: -1
+M_R
+  rotate: false
+  xy: 346, 184
+  size: 372, 117
+  orig: 372, 117
+  offset: 0, 0
+  index: -1
+N_Light_01
+  rotate: false
+  xy: 125, 5
+  size: 399, 27
+  orig: 401, 54
+  offset: 1, 15
+  index: -1
+N_Light_02
+  rotate: false
+  xy: 157, 37
+  size: 372, 27
+  orig: 373, 51
+  offset: 0, 12
+  index: -1
+N_Text_100301
+  rotate: false
+  xy: 1582, 219
+  size: 313, 82
+  orig: 315, 116
+  offset: 2, 15
+  index: -1
+N_Text_100304
+  rotate: true
+  xy: 2, 16
+  size: 285, 75
+  orig: 315, 116
+  offset: 9, 23
+  index: -1
+N_Text_100305
+  rotate: false
+  xy: 346, 86
+  size: 403, 96
+  orig: 405, 116
+  offset: 0, 1
+  index: -1
+N_Text_100323
+  rotate: false
+  xy: 531, 2
+  size: 450, 82
+  orig: 450, 116
+  offset: 0, 19
+  index: -1
+N_Text_100325
+  rotate: false
+  xy: 1068, 110
+  size: 378, 94
+  orig: 400, 116
+  offset: 10, 0
+  index: -1
+N_Text_100341
+  rotate: false
+  xy: 720, 206
+  size: 438, 95
+  orig: 450, 116
+  offset: 2, 0
+  index: -1
+N_Text_100342
+  rotate: false
+  xy: 1448, 135
+  size: 358, 82
+  orig: 450, 116
+  offset: 47, 19
+  index: -1
+N_Text_100343
+  rotate: false
+  xy: 983, 13
+  size: 436, 94
+  orig: 450, 116
+  offset: 2, 0
+  index: -1
+N_Text_100344
+  rotate: false
+  xy: 1160, 219
+  size: 420, 82
+  orig: 450, 116
+  offset: 17, 15
+  index: -1
+N_Text_100345
+  rotate: false
+  xy: 751, 109
+  size: 315, 95
+  orig: 315, 116
+  offset: 0, 1
+  index: -1
+N_Text_100401
+  rotate: false
+  xy: 1421, 26
+  size: 410, 82
+  orig: 450, 116
+  offset: 21, 15
+  index: -1
+TEXT_BG
+  rotate: true
+  xy: 79, 59
+  size: 242, 32
+  orig: 242, 32
+  offset: 0, 0
+  index: -1

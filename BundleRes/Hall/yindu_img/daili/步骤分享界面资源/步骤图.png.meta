@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "0714a980-2a95-4b9a-9008-275dada4bbba",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 504,
+  "height": 285,
+  "platformSettings": {},
+  "subMetas": {
+    "步骤图": {
+      "ver": "1.0.4",
+      "uuid": "cd89de92-cbc1-4fb2-a8c9-0b9ec983b34a",
+      "rawTextureUuid": "0714a980-2a95-4b9a-9008-275dada4bbba",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -4.5,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 495,
+      "height": 285,
+      "rawWidth": 504,
+      "rawHeight": 285,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+"skeleton": { "hash": "ETKJr9h9BTL3Rcs+ON+uwNfSzoM", "spine": "3.6.53", "width": 0, "height": 0 },
+"bones": [
+	{ "name": "root", "scaleX": 0.76, "scaleY": 0.76 },
+	{ "name": "wang", "parent": "root" }
+],
+"slots": [
+	{ "name": "jingubangCannon/new/1", "bone": "root", "attachment": "jingubangCannon/new/1" },
+	{ "name": "jingubangCannon/new/2", "bone": "root", "attachment": "jingubangCannon/new/1", "blend": "additive" }
+],
+"skins": {
+	"default": {
+		"jingubangCannon/new/1": {
+			"jingubangCannon/new/1": { "width": 278, "height": 263 },
+			"jingubangCannon/new/2": { "width": 278, "height": 263 },
+			"jingubangCannon/new/3": { "width": 278, "height": 263 },
+			"jingubangCannon/new/4": { "width": 278, "height": 263 },
+			"jingubangCannon/new/5": { "width": 278, "height": 263 }
+		},
+		"jingubangCannon/new/2": {
+			"jingubangCannon/new/1": { "width": 278, "height": 263 },
+			"jingubangCannon/new/2": { "width": 278, "height": 263 },
+			"jingubangCannon/new/3": { "width": 278, "height": 263 },
+			"jingubangCannon/new/4": { "width": 278, "height": 263 },
+			"jingubangCannon/new/5": { "width": 278, "height": 263 }
+		}
+	}
+},
+"animations": {
+	"animation": {
+		"slots": {
+			"jingubangCannon/new/1": {
+				"attachment": [
+					{ "time": 0, "name": null },
+					{ "time": 0.0667, "name": "jingubangCannon/new/1" },
+					{ "time": 0.1667, "name": "jingubangCannon/new/2" },
+					{ "time": 0.2333, "name": "jingubangCannon/new/3" },
+					{ "time": 0.3333, "name": "jingubangCannon/new/4" },
+					{ "time": 0.4, "name": "jingubangCannon/new/5" },
+					{ "time": 0.5, "name": null }
+				]
+			},
+			"jingubangCannon/new/2": {
+				"color": [
+					{ "time": 0, "color": "ffffff00" },
+					{ "time": 0.2333, "color": "ffffff3e" },
+					{ "time": 0.5, "color": "ffffff00" }
+				]
+			}
+		}
+	}
+}
+}

@@ -1,0 +1,125 @@
+
+fish_100214.png
+size: 937,804
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_0
+  rotate: false
+  xy: 236, 337
+  size: 231, 231
+  orig: 256, 256
+  offset: 15, 11
+  index: -1
+effect_10
+  rotate: false
+  xy: 2, 103
+  size: 231, 232
+  orig: 256, 256
+  offset: 15, 10
+  index: -1
+effect_12
+  rotate: false
+  xy: 469, 571
+  size: 232, 231
+  orig: 256, 256
+  offset: 14, 11
+  index: -1
+effect_14
+  rotate: true
+  xy: 703, 571
+  size: 231, 232
+  orig: 256, 256
+  offset: 15, 10
+  index: -1
+effect_16
+  rotate: false
+  xy: 235, 104
+  size: 232, 231
+  orig: 256, 256
+  offset: 14, 11
+  index: -1
+effect_18
+  rotate: false
+  xy: 469, 105
+  size: 230, 231
+  orig: 256, 256
+  offset: 16, 11
+  index: -1
+effect_2
+  rotate: false
+  xy: 469, 338
+  size: 231, 231
+  orig: 256, 256
+  offset: 15, 11
+  index: -1
+effect_4
+  rotate: false
+  xy: 2, 570
+  size: 232, 232
+  orig: 256, 256
+  offset: 14, 10
+  index: -1
+effect_6
+  rotate: false
+  xy: 236, 570
+  size: 231, 232
+  orig: 256, 256
+  offset: 15, 10
+  index: -1
+effect_8
+  rotate: false
+  xy: 2, 337
+  size: 232, 231
+  orig: 256, 256
+  offset: 14, 11
+  index: -1
+h1
+  rotate: true
+  xy: 702, 264
+  size: 96, 168
+  orig: 100, 175
+  offset: 2, 3
+  index: -1
+h2
+  rotate: true
+  xy: 701, 66
+  size: 96, 168
+  orig: 100, 175
+  offset: 2, 3
+  index: -1
+h3
+  rotate: true
+  xy: 2, 2
+  size: 99, 167
+  orig: 100, 175
+  offset: 0, 4
+  index: -1
+h4
+  rotate: true
+  xy: 235, 6
+  size: 96, 168
+  orig: 100, 175
+  offset: 2, 3
+  index: -1
+h5
+  rotate: true
+  xy: 469, 7
+  size: 96, 168
+  orig: 100, 175
+  offset: 2, 3
+  index: -1
+h6
+  rotate: true
+  xy: 701, 164
+  size: 98, 167
+  orig: 100, 175
+  offset: 1, 4
+  index: -1
+ice
+  rotate: false
+  xy: 702, 362
+  size: 223, 207
+  orig: 223, 207
+  offset: 0, 0
+  index: -1

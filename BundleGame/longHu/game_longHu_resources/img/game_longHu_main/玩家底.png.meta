@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "c8bd8750-fdc3-41b7-b5d1-984788d2ebf1",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 108,
+  "height": 23,
+  "platformSettings": {},
+  "subMetas": {
+    "玩家底": {
+      "ver": "1.0.4",
+      "uuid": "27a8a533-2015-4932-88ed-33ffdbc2c065",
+      "rawTextureUuid": "c8bd8750-fdc3-41b7-b5d1-984788d2ebf1",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 108,
+      "height": 23,
+      "rawWidth": 108,
+      "rawHeight": 23,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

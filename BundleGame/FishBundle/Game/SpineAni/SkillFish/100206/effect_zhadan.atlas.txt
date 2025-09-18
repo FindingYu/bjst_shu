@@ -1,0 +1,55 @@
+
+effect_zhadan.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: false
+  xy: 728, 90
+  size: 91, 85
+  orig: 91, 85
+  offset: 0, 0
+  index: -1
+2
+  rotate: false
+  xy: 635, 88
+  size: 91, 87
+  orig: 91, 87
+  offset: 0, 0
+  index: -1
+3
+  rotate: false
+  xy: 259, 72
+  size: 92, 103
+  orig: 92, 103
+  offset: 0, 0
+  index: -1
+4
+  rotate: false
+  xy: 447, 84
+  size: 92, 91
+  orig: 92, 91
+  offset: 0, 0
+  index: -1
+5
+  rotate: false
+  xy: 353, 74
+  size: 92, 101
+  orig: 92, 101
+  offset: 0, 0
+  index: -1
+6
+  rotate: false
+  xy: 541, 88
+  size: 92, 87
+  orig: 92, 87
+  offset: 0, 0
+  index: -1
+zadan
+  rotate: true
+  xy: 2, 2
+  size: 173, 255
+  orig: 173, 255
+  offset: 0, 0
+  index: -1

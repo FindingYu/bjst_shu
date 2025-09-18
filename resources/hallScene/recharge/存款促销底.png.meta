@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "3b199ad6-f854-432d-9874-796288651b73",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 749,
+  "height": 489,
+  "platformSettings": {},
+  "subMetas": {
+    "存款促销底": {
+      "ver": "1.0.4",
+      "uuid": "160f8b1e-8c63-4283-a7db-aa80a0f30c7f",
+      "rawTextureUuid": "3b199ad6-f854-432d-9874-796288651b73",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -0.5,
+      "offsetY": 2.5,
+      "trimX": 9,
+      "trimY": 4,
+      "width": 730,
+      "height": 476,
+      "rawWidth": 749,
+      "rawHeight": 489,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

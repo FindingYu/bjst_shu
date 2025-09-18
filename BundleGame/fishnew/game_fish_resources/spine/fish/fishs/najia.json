@@ -1,0 +1,71 @@
+{
+"skeleton": { "hash": "Gjrv+4gxiG4CefLPljiT14kfn4Q", "spine": "3.6.53", "width": 640, "height": 280 },
+"bones": [
+	{ "name": "root", "scaleX": -1 }
+],
+"slots": [
+	{ "name": "H5Newfishes/najia/fish28_1", "bone": "root", "attachment": "H5Newfishes/najia/fish28_1" }
+],
+"skins": {
+	"default": {
+		"H5Newfishes/najia/fish28_1": {
+			"H5Newfishes/najia/fish28_1": { "width": 640, "height": 280 },
+			"H5Newfishes/najia/fish28_2": { "width": 640, "height": 280 },
+			"H5Newfishes/najia/fish28_3": { "width": 640, "height": 280 },
+			"H5Newfishes/najia/fish28_4": { "width": 640, "height": 280 },
+			"H5Newfishes/najia/fish28_5": { "width": 640, "height": 280 },
+			"H5Newfishes/najia/fish28_6": { "width": 640, "height": 280 },
+			"H5Newfishes/najia/fish28_7": { "width": 640, "height": 280 },
+			"H5Newfishes/najia/fish28_8": { "width": 640, "height": 280 },
+			"H5Newfishes/najia/fish28_9": { "width": 640, "height": 280 },
+			"H5Newfishes/najia/fish28_10": { "width": 640, "height": 280 },
+			"H5Newfishes/najia/fish28_11": { "width": 640, "height": 280 },
+			"H5Newfishes/najia/fish28_12": { "width": 640, "height": 280 },
+			"H5Newfishes/najia/fish28_13": { "width": 640, "height": 280 },
+			"H5Newfishes/najia/fish28_14": { "width": 640, "height": 280 },
+			"H5Newfishes/najia/fish28_15": { "width": 640, "height": 280 },
+			"H5Newfishes/najia/fish28_16": { "width": 640, "height": 280 },
+			"H5Newfishes/najia/fish28_17": { "width": 640, "height": 280 },
+			"H5Newfishes/najia/fish28_18": { "width": 640, "height": 280 }
+		}
+	}
+},
+"animations": {
+	"anim": {
+		"slots": {
+			"H5Newfishes/najia/fish28_1": {
+				"attachment": [
+					{ "time": 0, "name": "H5Newfishes/najia/fish28_1" },
+					{ "time": 0.1, "name": "H5Newfishes/najia/fish28_2" },
+					{ "time": 0.2, "name": "H5Newfishes/najia/fish28_3" },
+					{ "time": 0.3, "name": "H5Newfishes/najia/fish28_4" },
+					{ "time": 0.4, "name": "H5Newfishes/najia/fish28_5" },
+					{ "time": 0.5, "name": "H5Newfishes/najia/fish28_6" },
+					{ "time": 0.6, "name": "H5Newfishes/najia/fish28_7" },
+					{ "time": 0.7, "name": "H5Newfishes/najia/fish28_8" },
+					{ "time": 0.8, "name": "H5Newfishes/najia/fish28_9" },
+					{ "time": 0.9, "name": "H5Newfishes/najia/fish28_1" }
+				]
+			}
+		}
+	},
+	"die": {
+		"slots": {
+			"H5Newfishes/najia/fish28_1": {
+				"attachment": [
+					{ "time": 0, "name": "H5Newfishes/najia/fish28_9" },
+					{ "time": 0.1, "name": "H5Newfishes/najia/fish28_10" },
+					{ "time": 0.2, "name": "H5Newfishes/najia/fish28_11" },
+					{ "time": 0.3, "name": "H5Newfishes/najia/fish28_12" },
+					{ "time": 0.4, "name": "H5Newfishes/najia/fish28_13" },
+					{ "time": 0.5, "name": "H5Newfishes/najia/fish28_14" },
+					{ "time": 0.6, "name": "H5Newfishes/najia/fish28_15" },
+					{ "time": 0.7, "name": "H5Newfishes/najia/fish28_16" },
+					{ "time": 0.8, "name": "H5Newfishes/najia/fish28_17" },
+					{ "time": 0.9, "name": "H5Newfishes/najia/fish28_18" }
+				]
+			}
+		}
+	}
+}
+}

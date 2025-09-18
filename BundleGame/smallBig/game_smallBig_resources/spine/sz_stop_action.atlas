@@ -1,0 +1,55 @@
+
+sz_stop_action.png
+size: 481,229
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+FX_ENDshine2
+  rotate: false
+  xy: 355, 5
+  size: 96, 96
+  orig: 100, 100
+  offset: 2, 2
+  index: -1
+Light_wave_blur
+  rotate: false
+  xy: 318, 63
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: -1
+Particle01
+  rotate: false
+  xy: 2, 8
+  size: 219, 219
+  orig: 221, 221
+  offset: 1, 1
+  index: -1
+Saberlight
+  rotate: false
+  xy: 355, 103
+  size: 124, 124
+  orig: 150, 150
+  offset: 13, 13
+  index: -1
+Saberlight2
+  rotate: false
+  xy: 223, 97
+  size: 130, 130
+  orig: 130, 130
+  offset: 0, 0
+  index: -1
+Snow_particles
+  rotate: false
+  xy: 318, 49
+  size: 8, 12
+  orig: 8, 12
+  offset: 0, 0
+  index: -1
+guang01
+  rotate: false
+  xy: 223, 2
+  size: 93, 93
+  orig: 93, 93
+  offset: 0, 0
+  index: -1

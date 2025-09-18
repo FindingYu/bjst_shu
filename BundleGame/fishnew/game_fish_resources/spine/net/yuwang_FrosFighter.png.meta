@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "4407ecbc-3071-4634-b0f1-3b75a42df997",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 840,
+  "height": 231,
+  "platformSettings": {},
+  "subMetas": {
+    "yuwang_FrosFighter": {
+      "ver": "1.0.4",
+      "uuid": "00db2c84-4f8d-4040-bb2b-ab2d12495424",
+      "rawTextureUuid": "4407ecbc-3071-4634-b0f1-3b75a42df997",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 1,
+      "trimY": 1,
+      "width": 838,
+      "height": 229,
+      "rawWidth": 840,
+      "rawHeight": 231,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

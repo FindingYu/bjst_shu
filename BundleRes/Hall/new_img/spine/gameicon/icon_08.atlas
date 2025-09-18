@@ -1,0 +1,146 @@
+
+icon_08.png
+size: 906,906
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_00
+  rotate: true
+  xy: 300, 210
+  size: 248, 150
+  orig: 262, 180
+  offset: 0, 30
+  index: -1
+1_01
+  rotate: false
+  xy: 490, 608
+  size: 251, 148
+  orig: 262, 180
+  offset: 0, 32
+  index: -1
+1_02
+  rotate: true
+  xy: 0, 193
+  size: 254, 148
+  orig: 262, 180
+  offset: 0, 32
+  index: -1
+1_03
+  rotate: false
+  xy: 491, 758
+  size: 253, 148
+  orig: 262, 180
+  offset: 0, 32
+  index: -1
+1_04
+  rotate: false
+  xy: 225, 460
+  size: 251, 148
+  orig: 262, 180
+  offset: 0, 32
+  index: -1
+1_05
+  rotate: false
+  xy: 478, 458
+  size: 251, 148
+  orig: 262, 180
+  offset: 0, 32
+  index: -1
+1_06
+  rotate: false
+  xy: 233, 758
+  size: 256, 148
+  orig: 262, 180
+  offset: 0, 32
+  index: -1
+1_07
+  rotate: false
+  xy: 233, 610
+  size: 255, 146
+  orig: 262, 180
+  offset: 0, 34
+  index: -1
+1_08
+  rotate: true
+  xy: 150, 197
+  size: 250, 148
+  orig: 262, 180
+  offset: 0, 32
+  index: -1
+1_09
+  rotate: false
+  xy: 205, 49
+  size: 245, 146
+  orig: 262, 180
+  offset: 0, 34
+  index: -1
+1_10
+  rotate: false
+  xy: 452, 159
+  size: 247, 146
+  orig: 262, 180
+  offset: 0, 34
+  index: -1
+1_11
+  rotate: true
+  xy: 746, 659
+  size: 247, 148
+  orig: 262, 180
+  offset: 0, 32
+  index: -1
+1_12
+  rotate: false
+  xy: 452, 9
+  size: 246, 148
+  orig: 262, 180
+  offset: 0, 32
+  index: -1
+1_13
+  rotate: true
+  xy: 731, 309
+  size: 246, 148
+  orig: 262, 180
+  offset: 0, 32
+  index: -1
+1_14
+  rotate: false
+  xy: 452, 307
+  size: 248, 149
+  orig: 262, 180
+  offset: 0, 31
+  index: -1
+box
+  rotate: false
+  xy: 0, 674
+  size: 231, 232
+  orig: 232, 233
+  offset: 0, 0
+  index: -1
+icon_08_bg
+  rotate: false
+  xy: 0, 449
+  size: 223, 223
+  orig: 225, 224
+  offset: 1, 1
+  index: -1
+icon_08_title
+  rotate: true
+  xy: 701, 84
+  size: 221, 77
+  orig: 221, 77
+  offset: 0, 0
+  index: -1
+jar
+  rotate: false
+  xy: 0, 9
+  size: 203, 182
+  orig: 214, 182
+  offset: 11, 0
+  index: -1
+lid
+  rotate: true
+  xy: 743, 557
+  size: 100, 163
+  orig: 100, 169
+  offset: 0, 3
+  index: -1

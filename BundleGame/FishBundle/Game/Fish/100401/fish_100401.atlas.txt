@@ -1,0 +1,188 @@
+
+fish_100401.png
+size: 977,620
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a
+  rotate: true
+  xy: 2, 2
+  size: 75, 110
+  orig: 75, 110
+  offset: 0, 0
+  index: -1
+b
+  rotate: true
+  xy: 2, 337
+  size: 281, 227
+  orig: 281, 227
+  offset: 0, 0
+  index: -1
+c
+  rotate: true
+  xy: 114, 5
+  size: 72, 113
+  orig: 72, 113
+  offset: 0, 0
+  index: -1
+d
+  rotate: false
+  xy: 278, 8
+  size: 68, 98
+  orig: 68, 98
+  offset: 0, 0
+  index: -1
+e
+  rotate: true
+  xy: 348, 10
+  size: 96, 128
+  orig: 96, 128
+  offset: 0, 0
+  index: -1
+f
+  rotate: true
+  xy: 443, 111
+  size: 56, 36
+  orig: 56, 36
+  offset: 0, 0
+  index: -1
+g
+  rotate: true
+  xy: 229, 8
+  size: 69, 47
+  orig: 69, 47
+  offset: 0, 0
+  index: -1
+glow
+  rotate: true
+  xy: 2, 79
+  size: 256, 254
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+glow01
+  rotate: false
+  xy: 704, 8
+  size: 132, 132
+  orig: 132, 132
+  offset: 0, 0
+  index: -1
+guangyun
+  rotate: false
+  xy: 838, 12
+  size: 122, 128
+  orig: 128, 128
+  offset: 3, 0
+  index: -1
+h
+  rotate: false
+  xy: 914, 443
+  size: 49, 42
+  orig: 49, 42
+  offset: 0, 0
+  index: -1
+i
+  rotate: false
+  xy: 914, 487
+  size: 53, 31
+  orig: 53, 31
+  offset: 0, 0
+  index: -1
+ice
+  rotate: true
+  xy: 403, 169
+  size: 223, 207
+  orig: 223, 207
+  offset: 0, 0
+  index: -1
+j
+  rotate: false
+  xy: 914, 520
+  size: 60, 55
+  orig: 60, 55
+  offset: 0, 0
+  index: -1
+k
+  rotate: false
+  xy: 914, 577
+  size: 61, 41
+  orig: 61, 41
+  offset: 0, 0
+  index: -1
+l
+  rotate: true
+  xy: 403, 109
+  size: 58, 38
+  orig: 58, 38
+  offset: 0, 0
+  index: -1
+yuanbao1
+  rotate: false
+  xy: 789, 416
+  size: 123, 202
+  orig: 170, 260
+  offset: 32, 46
+  index: -1
+yuanbao11
+  rotate: true
+  xy: 481, 32
+  size: 135, 221
+  orig: 170, 260
+  offset: 21, 20
+  index: -1
+yuanbao13
+  rotate: false
+  xy: 517, 395
+  size: 137, 223
+  orig: 170, 260
+  offset: 19, 15
+  index: -1
+yuanbao15
+  rotate: false
+  xy: 375, 394
+  size: 140, 224
+  orig: 170, 260
+  offset: 16, 10
+  index: -1
+yuanbao17
+  rotate: false
+  xy: 231, 363
+  size: 142, 255
+  orig: 170, 260
+  offset: 14, 5
+  index: -1
+yuanbao19
+  rotate: false
+  xy: 258, 108
+  size: 143, 253
+  orig: 170, 260
+  offset: 13, 0
+  index: -1
+yuanbao3
+  rotate: true
+  xy: 747, 142
+  size: 126, 200
+  orig: 170, 260
+  offset: 29, 41
+  index: -1
+yuanbao5
+  rotate: true
+  xy: 747, 270
+  size: 128, 217
+  orig: 170, 260
+  offset: 27, 35
+  index: -1
+yuanbao7
+  rotate: false
+  xy: 656, 400
+  size: 131, 218
+  orig: 170, 260
+  offset: 25, 30
+  index: -1
+yuanbao9
+  rotate: false
+  xy: 612, 175
+  size: 133, 218
+  orig: 170, 260
+  offset: 23, 25
+  index: -1

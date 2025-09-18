@@ -1,0 +1,41 @@
+
+fish_100344_effect_sj.png
+size: 468,540
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dl
+  rotate: false
+  xy: 2, 283
+  size: 251, 255
+  orig: 256, 256
+  offset: 4, 1
+  index: -1
+dl2
+  rotate: false
+  xy: 255, 328
+  size: 211, 210
+  orig: 232, 232
+  offset: 11, 15
+  index: -1
+dl3
+  rotate: false
+  xy: 2, 55
+  size: 226, 226
+  orig: 256, 256
+  offset: 11, 24
+  index: -1
+e9_1
+  rotate: false
+  xy: 230, 2
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+glow01
+  rotate: false
+  xy: 230, 68
+  size: 213, 213
+  orig: 256, 256
+  offset: 19, 21
+  index: -1

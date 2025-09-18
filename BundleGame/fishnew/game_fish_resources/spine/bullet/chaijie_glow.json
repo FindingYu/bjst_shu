@@ -1,0 +1,70 @@
+{
+"skeleton": { "hash": "TExvBjZWz3/hUX8Z25KuvEic1R0", "spine": "3.3.07", "width": 0, "height": 0, "images": "" },
+"bones": [
+	{ "name": "root", "scaleX": 0.8, "scaleY": 0.8 },
+	{ "name": "chajie", "parent": "root", "y": -5.92 },
+	{ "name": "glow", "parent": "root", "x": -47.4, "y": -7.9, "scaleX": 1.2, "scaleY": 1.22 }
+],
+"slots": [
+	{ "name": "Buyu_inside/2/1", "bone": "glow", "attachment": "Buyu_inside/2/0" },
+	{ "name": "Buyu_inside/2/0", "bone": "glow", "attachment": "Buyu_inside/2/0", "blend": "additive" },
+	{ "name": "Buyu_inside/2/chaijie", "bone": "chajie", "attachment": "Buyu_inside/2/chaijie" }
+],
+"skins": {
+	"default": {
+		"Buyu_inside/2/0": {
+			"Buyu_inside/2/0": { "width": 350, "height": 350 },
+			"Buyu_inside/2/1": { "width": 350, "height": 350 },
+			"Buyu_inside/2/2": { "width": 350, "height": 350 },
+			"Buyu_inside/2/3": { "width": 350, "height": 350 }
+		},
+		"Buyu_inside/2/1": {
+			"Buyu_inside/2/0": { "width": 350, "height": 350 },
+			"Buyu_inside/2/1": { "width": 350, "height": 350 },
+			"Buyu_inside/2/2": { "width": 350, "height": 350 },
+			"Buyu_inside/2/3": { "width": 350, "height": 350 }
+		},
+		"Buyu_inside/2/chaijie": {
+			"Buyu_inside/2/chaijie": { "x": -39.49, "y": -23.69, "width": 273, "height": 411 }
+		}
+	}
+},
+"animations": {
+	"animation1": {
+		"slots": {
+			"Buyu_inside/2/0": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"Buyu_inside/2/1": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			}
+		}
+	},
+	"animation2": {
+		"slots": {
+			"Buyu_inside/2/0": {
+				"attachment": [
+					{ "time": 0, "name": "Buyu_inside/2/0" },
+					{ "time": 0.0666, "name": "Buyu_inside/2/1" },
+					{ "time": 0.1333, "name": "Buyu_inside/2/2" },
+					{ "time": 0.2, "name": "Buyu_inside/2/3" },
+					{ "time": 0.2666, "name": "Buyu_inside/2/0" }
+				]
+			},
+			"Buyu_inside/2/1": {
+				"attachment": [
+					{ "time": 0, "name": "Buyu_inside/2/0" },
+					{ "time": 0.0666, "name": "Buyu_inside/2/1" },
+					{ "time": 0.1333, "name": "Buyu_inside/2/2" },
+					{ "time": 0.2, "name": "Buyu_inside/2/3" },
+					{ "time": 0.2666, "name": "Buyu_inside/2/0" }
+				]
+			}
+		}
+	}
+}
+}

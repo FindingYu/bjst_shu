@@ -1,0 +1,139 @@
+
+effect_210002.png
+size: 997,508
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+name_bg_sh
+  rotate: false
+  xy: 2, 131
+  size: 243, 102
+  orig: 302, 142
+  offset: 29, 18
+  index: -1
+name_txt_sh
+  rotate: false
+  xy: 762, 2
+  size: 145, 54
+  orig: 167, 54
+  offset: 11, 0
+  index: -1
+sh_0
+  rotate: false
+  xy: 2, 28
+  size: 243, 101
+  orig: 302, 142
+  offset: 29, 19
+  index: -1
+sh_1
+  rotate: true
+  xy: 134, 263
+  size: 243, 101
+  orig: 302, 142
+  offset: 29, 19
+  index: -1
+sh_10
+  rotate: true
+  xy: 453, 18
+  size: 243, 101
+  orig: 302, 142
+  offset: 29, 19
+  index: -1
+sh_11
+  rotate: true
+  xy: 546, 263
+  size: 243, 101
+  orig: 302, 142
+  offset: 29, 19
+  index: -1
+sh_12
+  rotate: true
+  xy: 556, 18
+  size: 243, 101
+  orig: 302, 142
+  offset: 29, 19
+  index: -1
+sh_13
+  rotate: true
+  xy: 649, 263
+  size: 243, 101
+  orig: 302, 142
+  offset: 29, 19
+  index: -1
+sh_14
+  rotate: true
+  xy: 659, 18
+  size: 243, 101
+  orig: 302, 142
+  offset: 29, 19
+  index: -1
+sh_15
+  rotate: false
+  xy: 752, 405
+  size: 243, 101
+  orig: 302, 142
+  offset: 29, 19
+  index: -1
+sh_2
+  rotate: true
+  xy: 237, 263
+  size: 243, 101
+  orig: 302, 142
+  offset: 29, 19
+  index: -1
+sh_3
+  rotate: false
+  xy: 752, 302
+  size: 242, 101
+  orig: 302, 142
+  offset: 30, 19
+  index: -1
+sh_4
+  rotate: true
+  xy: 762, 58
+  size: 242, 101
+  orig: 302, 142
+  offset: 30, 19
+  index: -1
+sh_5
+  rotate: true
+  xy: 865, 58
+  size: 242, 101
+  orig: 302, 142
+  offset: 30, 19
+  index: -1
+sh_6
+  rotate: true
+  xy: 247, 18
+  size: 243, 101
+  orig: 302, 142
+  offset: 29, 19
+  index: -1
+sh_7
+  rotate: true
+  xy: 340, 263
+  size: 243, 101
+  orig: 302, 142
+  offset: 29, 19
+  index: -1
+sh_8
+  rotate: true
+  xy: 350, 18
+  size: 243, 101
+  orig: 302, 142
+  offset: 29, 19
+  index: -1
+sh_9
+  rotate: true
+  xy: 443, 263
+  size: 243, 101
+  orig: 302, 142
+  offset: 29, 19
+  index: -1
+sh_mh
+  rotate: true
+  xy: 2, 235
+  size: 271, 130
+  orig: 302, 142
+  offset: 15, 5
+  index: -1

@@ -1,0 +1,100 @@
+{
+"skeleton": { "hash": "XEmyDfbctqj8RbapyUlNMWE3tKc", "spine": "3.6.53", "width": 0, "height": 0 },
+"bones": [
+	{ "name": "root", "scaleX": 0.6, "scaleY": 0.6 },
+	{ "name": "shandian", "parent": "root", "y": 3.59 },
+	{ "name": "骨骼", "parent": "root", "rotation": 90, "y": -157.19 }
+],
+"slots": [
+	{ "name": "daodan_00000", "bone": "骨骼", "attachment": "钻石鱼雷发射/daodan_00004" },
+	{ "name": "zuanshiyulei", "bone": "root", "attachment": "钻石鱼雷发射/zuanshiyulei" },
+	{ "name": "zuanshiyulei_00000", "bone": "shandian", "attachment": "钻石鱼雷发射/zuanshiyulei_00000" },
+	{ "name": "zuanshiyulei_0", "bone": "shandian", "attachment": "钻石鱼雷发射/zuanshiyulei_00000", "blend": "additive" }
+],
+"skins": {
+	"default": {
+		"daodan_00000": {
+			"钻石鱼雷发射/daodan_00000": { "width": 339, "height": 138 },
+			"钻石鱼雷发射/daodan_00001": { "width": 339, "height": 138 },
+			"钻石鱼雷发射/daodan_00003": { "width": 339, "height": 138 },
+			"钻石鱼雷发射/daodan_00004": { "width": 339, "height": 138 }
+		},
+		"zuanshiyulei": {
+			"钻石鱼雷发射/zuanshiyulei": { "scaleX": 0.6, "scaleY": 0.6, "width": 175, "height": 280 }
+		},
+		"zuanshiyulei_0": {
+			"钻石鱼雷发射/zuanshiyulei_00000": { "y": 0.48, "width": 175, "height": 280 },
+			"钻石鱼雷发射/zuanshiyulei_00001": { "width": 175, "height": 280 },
+			"钻石鱼雷发射/zuanshiyulei_00002": { "width": 175, "height": 280 },
+			"钻石鱼雷发射/zuanshiyulei_00003": { "width": 175, "height": 280 },
+			"钻石鱼雷发射/zuanshiyulei_00004": { "width": 175, "height": 280 },
+			"钻石鱼雷发射/zuanshiyulei_00005": { "width": 175, "height": 280 },
+			"钻石鱼雷发射/zuanshiyulei_00006": { "width": 175, "height": 280 },
+			"钻石鱼雷发射/zuanshiyulei_00007": { "width": 175, "height": 280 },
+			"钻石鱼雷发射/zuanshiyulei_00008": { "width": 175, "height": 280 },
+			"钻石鱼雷发射/zuanshiyulei_00009": { "width": 175, "height": 280 },
+			"钻石鱼雷发射/zuanshiyulei_00010": { "width": 175, "height": 280 }
+		},
+		"zuanshiyulei_00000": {
+			"钻石鱼雷发射/zuanshiyulei_00000": { "width": 175, "height": 280 },
+			"钻石鱼雷发射/zuanshiyulei_00001": { "width": 175, "height": 280 },
+			"钻石鱼雷发射/zuanshiyulei_00002": { "width": 175, "height": 280 },
+			"钻石鱼雷发射/zuanshiyulei_00003": { "width": 175, "height": 280 },
+			"钻石鱼雷发射/zuanshiyulei_00004": { "width": 175, "height": 280 },
+			"钻石鱼雷发射/zuanshiyulei_00005": { "width": 175, "height": 280 },
+			"钻石鱼雷发射/zuanshiyulei_00006": { "width": 175, "height": 280 },
+			"钻石鱼雷发射/zuanshiyulei_00007": { "width": 175, "height": 280 },
+			"钻石鱼雷发射/zuanshiyulei_00008": { "width": 175, "height": 280 },
+			"钻石鱼雷发射/zuanshiyulei_00009": { "width": 175, "height": 280 },
+			"钻石鱼雷发射/zuanshiyulei_00010": { "width": 175, "height": 280 }
+		}
+	}
+},
+"animations": {
+	"animation": {
+		"slots": {
+			"daodan_00000": {
+				"attachment": [
+					{ "time": 0, "name": "钻石鱼雷发射/daodan_00000" },
+					{ "time": 0.0333, "name": "钻石鱼雷发射/daodan_00001" },
+					{ "time": 0.1, "name": "钻石鱼雷发射/daodan_00003" },
+					{ "time": 0.1667, "name": "钻石鱼雷发射/daodan_00004" },
+					{ "time": 0.2, "name": "钻石鱼雷发射/daodan_00001" },
+					{ "time": 0.2667, "name": "钻石鱼雷发射/daodan_00003" },
+					{ "time": 0.3333, "name": "钻石鱼雷发射/daodan_00004" }
+				]
+			},
+			"zuanshiyulei_00000": {
+				"attachment": [
+					{ "time": 0, "name": "钻石鱼雷发射/zuanshiyulei_00000" },
+					{ "time": 0.0333, "name": "钻石鱼雷发射/zuanshiyulei_00001" },
+					{ "time": 0.0667, "name": "钻石鱼雷发射/zuanshiyulei_00002" },
+					{ "time": 0.1, "name": "钻石鱼雷发射/zuanshiyulei_00003" },
+					{ "time": 0.1333, "name": "钻石鱼雷发射/zuanshiyulei_00004" },
+					{ "time": 0.1667, "name": "钻石鱼雷发射/zuanshiyulei_00005" },
+					{ "time": 0.2, "name": "钻石鱼雷发射/zuanshiyulei_00006" },
+					{ "time": 0.2333, "name": "钻石鱼雷发射/zuanshiyulei_00007" },
+					{ "time": 0.2667, "name": "钻石鱼雷发射/zuanshiyulei_00008" },
+					{ "time": 0.3, "name": "钻石鱼雷发射/zuanshiyulei_00009" },
+					{ "time": 0.3333, "name": "钻石鱼雷发射/zuanshiyulei_00010" }
+				]
+			},
+			"zuanshiyulei_0": {
+				"attachment": [
+					{ "time": 0, "name": "钻石鱼雷发射/zuanshiyulei_00000" },
+					{ "time": 0.0333, "name": "钻石鱼雷发射/zuanshiyulei_00001" },
+					{ "time": 0.0667, "name": "钻石鱼雷发射/zuanshiyulei_00002" },
+					{ "time": 0.1, "name": "钻石鱼雷发射/zuanshiyulei_00003" },
+					{ "time": 0.1333, "name": "钻石鱼雷发射/zuanshiyulei_00004" },
+					{ "time": 0.1667, "name": "钻石鱼雷发射/zuanshiyulei_00005" },
+					{ "time": 0.2, "name": "钻石鱼雷发射/zuanshiyulei_00006" },
+					{ "time": 0.2333, "name": "钻石鱼雷发射/zuanshiyulei_00007" },
+					{ "time": 0.2667, "name": "钻石鱼雷发射/zuanshiyulei_00008" },
+					{ "time": 0.3, "name": "钻石鱼雷发射/zuanshiyulei_00009" },
+					{ "time": 0.3333, "name": "钻石鱼雷发射/zuanshiyulei_00010" }
+				]
+			}
+		}
+	}
+}
+}

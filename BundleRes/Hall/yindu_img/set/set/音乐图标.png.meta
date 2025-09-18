@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "c3018070-50ae-40d9-8902-1bd57d8a350b",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 164,
+  "height": 41,
+  "platformSettings": {},
+  "subMetas": {
+    "音乐图标": {
+      "ver": "1.0.4",
+      "uuid": "1e57979f-15a4-48cd-9c34-979e77f6ce8d",
+      "rawTextureUuid": "c3018070-50ae-40d9-8902-1bd57d8a350b",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -1.5,
+      "offsetY": -0.5,
+      "trimX": 0,
+      "trimY": 1,
+      "width": 161,
+      "height": 40,
+      "rawWidth": 164,
+      "rawHeight": 41,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+"skeleton": { "hash": "gFMsfPIzZH31tQg+6D77ab56v9E", "spine": "3.3.07", "width": 256, "height": 256, "images": "" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "yl", "parent": "root", "scaleX": 2, "scaleY": 2 }
+],
+"slots": [
+	{ "name": "fazhen_157", "bone": "yl", "color": "9faaffff", "attachment": "Buyu_inside/fazhen_0157" },
+	{ "name": "fazhen_0157", "bone": "yl", "color": "9faaffff", "attachment": "Buyu_inside/fazhen_0157", "blend": "additive" }
+],
+"skins": {
+	"default": {
+		"fazhen_0157": {
+			"Buyu_inside/fazhen_0157": { "width": 128, "height": 128 }
+		},
+		"fazhen_157": {
+			"Buyu_inside/fazhen_0157": { "width": 128, "height": 128 }
+		}
+	}
+},
+"animations": {
+	"animation": {
+		"bones": {
+			"yl": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.6666, "angle": 90 },
+					{ "time": 1.3333, "angle": 180 },
+					{ "time": 2, "angle": 270 },
+					{ "time": 2.6666, "angle": 360 }
+				]
+			}
+		}
+	}
+}
+}

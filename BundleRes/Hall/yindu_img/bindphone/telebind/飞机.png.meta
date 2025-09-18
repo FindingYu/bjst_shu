@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "8bb7809c-78a2-4783-8e60-d24e4cabd669",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 225,
+  "height": 68,
+  "platformSettings": {},
+  "subMetas": {
+    "飞机": {
+      "ver": "1.0.4",
+      "uuid": "5de3ccb8-e145-4736-880d-4f89bae02862",
+      "rawTextureUuid": "8bb7809c-78a2-4783-8e60-d24e4cabd669",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 2,
+      "offsetY": -1.5,
+      "trimX": 5,
+      "trimY": 3,
+      "width": 219,
+      "height": 65,
+      "rawWidth": 225,
+      "rawHeight": 68,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

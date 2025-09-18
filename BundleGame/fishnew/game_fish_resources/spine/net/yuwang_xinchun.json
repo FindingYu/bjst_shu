@@ -1,0 +1,129 @@
+{
+"skeleton": { "hash": "vWRAMQgN5ycGKMPF8IcC7vqkg1w", "spine": "3.6.53", "width": 0, "height": 0 },
+"bones": [
+	{ "name": "root", "scaleX": 0.25, "scaleY": 0.25 },
+	{ "name": "all", "parent": "root" },
+	{ "name": "middle", "parent": "all", "x": -1.75 },
+	{ "name": "xingxing", "parent": "all", "scaleX": 0.9, "scaleY": 0.9 },
+	{ "name": "yanhua1", "parent": "all" },
+	{ "name": "zi", "parent": "all", "x": 1.75, "y": 3.51 }
+],
+"slots": [
+	{ "name": "neihuandianguang", "bone": "yanhua1", "attachment": "neihuandianguang" },
+	{ "name": "waiguang", "bone": "zi", "attachment": "waiguang" },
+	{ "name": "neihuanxingxing", "bone": "xingxing", "attachment": "neihuanxingxing" },
+	{ "name": "neiuanxingxing1", "bone": "xingxing", "attachment": "neiuanxingxing1" },
+	{ "name": "xingniankuail", "bone": "zi", "attachment": "xingniankuail" },
+	{ "name": "qian", "bone": "middle", "attachment": "qian" }
+],
+"skins": {
+	"default": {
+		"neihuandianguang": {
+			"neihuandianguang": { "width": 301, "height": 301 }
+		},
+		"neihuanxingxing": {
+			"neihuanxingxing": { "rotation": -30.34, "width": 271, "height": 302 }
+		},
+		"neiuanxingxing1": {
+			"neiuanxingxing1": { "width": 271, "height": 302 }
+		},
+		"qian": {
+			"qian": { "width": 156, "height": 156 }
+		},
+		"waiguang": {
+			"waiguang": { "width": 509, "height": 509 }
+		},
+		"xingniankuail": {
+			"xingniankuail": { "width": 477, "height": 476 }
+		}
+	}
+},
+"events": {
+	"lizi": {}
+},
+"animations": {
+	"animation": {
+		"slots": {
+			"neihuandianguang": {
+				"color": [
+					{ "time": 0.2, "color": "ffffffff" },
+					{ "time": 0.4, "color": "ffffff00" }
+				]
+			},
+			"neihuanxingxing": {
+				"color": [
+					{ "time": 0.2, "color": "ffffffff" },
+					{ "time": 0.4, "color": "ffffff00" }
+				]
+			},
+			"neiuanxingxing1": {
+				"color": [
+					{ "time": 0.2, "color": "ffffffff" },
+					{ "time": 0.4, "color": "ffffff00" }
+				]
+			},
+			"qian": {
+				"color": [
+					{ "time": 0.2, "color": "ffffffff" },
+					{ "time": 0.4, "color": "ffffff00" }
+				]
+			},
+			"waiguang": {
+				"color": [
+					{ "time": 0.2, "color": "ffffffff" },
+					{ "time": 0.4, "color": "ffffff00" }
+				]
+			},
+			"xingniankuail": {
+				"color": [
+					{ "time": 0.3, "color": "ffffffff" },
+					{ "time": 0.4667, "color": "ffffff00" }
+				]
+			}
+		},
+		"bones": {
+			"all": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.1333, "x": 1, "y": 1 },
+					{ "time": 0.4, "x": 1.2, "y": 1.2 }
+				]
+			},
+			"zi": {
+				"rotate": [
+					{ "time": 0, "angle": 0 }
+				],
+				"scale": [
+					{ "time": 0.3, "x": 1, "y": 1 },
+					{ "time": 0.4667, "x": 1.2, "y": 1.2 }
+				]
+			},
+			"yanhua1": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.1333, "x": 2, "y": 2 },
+					{ "time": 0.3, "x": 2.1, "y": 2.1 },
+					{ "time": 0.4, "x": 2.3, "y": 2.3 }
+				]
+			},
+			"xingxing": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.1333, "angle": 0 },
+					{ "time": 0.4, "angle": 50 }
+				]
+			},
+			"middle": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.1333, "angle": 0 },
+					{ "time": 0.4, "angle": 300 }
+				]
+			}
+		},
+		"events": [
+			{ "time": 0.6667, "name": "lizi" }
+		]
+	}
+}
+}

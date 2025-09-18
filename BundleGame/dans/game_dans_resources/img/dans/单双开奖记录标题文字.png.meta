@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "b0294605-a703-4f81-b8c9-bda520b0ed77",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 325,
+  "height": 35,
+  "platformSettings": {},
+  "subMetas": {
+    "单双开奖记录标题文字": {
+      "ver": "1.0.4",
+      "uuid": "6a0aa1a8-dc80-4886-b008-177280f9dcc9",
+      "rawTextureUuid": "b0294605-a703-4f81-b8c9-bda520b0ed77",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": -3,
+      "trimX": 0,
+      "trimY": 6,
+      "width": 325,
+      "height": 29,
+      "rawWidth": 325,
+      "rawHeight": 35,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

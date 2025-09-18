@@ -1,0 +1,55 @@
+{
+"skeleton": { "hash": "P4MIHsmIDGiW90ljFlUe+765Tg0", "spine": "3.6.53", "width": 165, "height": 183 },
+"bones": [
+	{ "name": "root", "scaleX": 0.76, "scaleY": 0.76 },
+	{ "name": "yuwang", "parent": "root" }
+],
+"slots": [
+	{ "name": "PirateCannon/haidaopaotaiwang1", "bone": "yuwang", "attachment": "PirateCannon/haidaopaotaiwang1" }
+],
+"skins": {
+	"default": {
+		"PirateCannon/haidaopaotaiwang1": {
+			"PirateCannon/haidaopaotaiwang1": { "width": 165, "height": 183 },
+			"PirateCannon/haidaopaotaiwang2": { "width": 165, "height": 183 },
+			"PirateCannon/haidaopaotaiwang3": { "width": 165, "height": 183 },
+			"PirateCannon/haidaopaotaiwang5": { "width": 165, "height": 183 },
+			"PirateCannon/haidaopaotaiwang6": { "width": 165, "height": 183 },
+			"PirateCannon/haidaopaotaiwang7": { "width": 165, "height": 183 },
+			"PirateCannon/haidaopaotaiwang8": { "width": 165, "height": 183 },
+			"PirateCannon/haidaopaotaiwang9": { "width": 165, "height": 183 }
+		}
+	}
+},
+"animations": {
+	"animation": {
+		"slots": {
+			"PirateCannon/haidaopaotaiwang1": {
+				"attachment": [
+					{ "time": 0, "name": null },
+					{ "time": 0.0667, "name": "PirateCannon/haidaopaotaiwang1" },
+					{ "time": 0.1333, "name": "PirateCannon/haidaopaotaiwang2" },
+					{ "time": 0.2, "name": "PirateCannon/haidaopaotaiwang3" },
+					{ "time": 0.2667, "name": "PirateCannon/haidaopaotaiwang5" },
+					{ "time": 0.3333, "name": "PirateCannon/haidaopaotaiwang6" },
+					{ "time": 0.4, "name": "PirateCannon/haidaopaotaiwang7" },
+					{ "time": 0.4667, "name": "PirateCannon/haidaopaotaiwang8" },
+					{ "time": 0.5333, "name": "PirateCannon/haidaopaotaiwang9" },
+					{ "time": 0.6, "name": null }
+				]
+			}
+		},
+		"bones": {
+			"yuwang": {
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 },
+					{ "time": 0.1667, "x": 1.1, "y": 1.1 },
+					{ "time": 0.3, "x": 1, "y": 1 },
+					{ "time": 0.4333, "x": 1.05, "y": 1.05 },
+					{ "time": 0.5667, "x": 1, "y": 1 }
+				]
+			}
+		}
+	}
+}
+}

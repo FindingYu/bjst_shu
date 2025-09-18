@@ -1,0 +1,41 @@
+
+effect_ui_yxn_Boss.png
+size: 479,477
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bg
+  rotate: false
+  xy: 2, 201
+  size: 475, 274
+  orig: 475, 274
+  offset: 0, 0
+  index: -1
+piao1
+  rotate: false
+  xy: 254, 166
+  size: 52, 33
+  orig: 52, 33
+  offset: 0, 0
+  index: -1
+qipao
+  rotate: false
+  xy: 2, 86
+  size: 124, 113
+  orig: 124, 113
+  offset: 0, 0
+  index: -1
+qipao2
+  rotate: false
+  xy: 128, 86
+  size: 124, 113
+  orig: 124, 113
+  offset: 0, 0
+  index: -1
+waiquan
+  rotate: true
+  xy: 2, 29
+  size: 55, 148
+  orig: 55, 148
+  offset: 0, 0
+  index: -1

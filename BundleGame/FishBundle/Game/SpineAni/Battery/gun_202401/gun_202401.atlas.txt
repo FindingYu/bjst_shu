@@ -1,0 +1,55 @@
+
+gun_202401.png
+size: 327,157
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a
+  rotate: true
+  xy: 118, 7
+  size: 43, 116
+  orig: 43, 116
+  offset: 0, 0
+  index: -1
+b
+  rotate: false
+  xy: 277, 40
+  size: 43, 115
+  orig: 43, 115
+  offset: 0, 0
+  index: -1
+c
+  rotate: false
+  xy: 2, 11
+  size: 114, 144
+  orig: 114, 144
+  offset: 0, 0
+  index: -1
+d
+  rotate: true
+  xy: 118, 52
+  size: 103, 91
+  orig: 103, 91
+  offset: 0, 0
+  index: -1
+e
+  rotate: true
+  xy: 236, 18
+  size: 51, 36
+  orig: 51, 36
+  offset: 0, 0
+  index: -1
+f
+  rotate: false
+  xy: 274, 2
+  size: 51, 36
+  orig: 51, 36
+  offset: 0, 0
+  index: -1
+g
+  rotate: true
+  xy: 211, 71
+  size: 84, 64
+  orig: 84, 64
+  offset: 0, 0
+  index: -1

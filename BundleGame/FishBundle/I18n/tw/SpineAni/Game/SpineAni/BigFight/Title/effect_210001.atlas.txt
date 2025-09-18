@@ -1,0 +1,125 @@
+
+effect_210001.png
+size: 993,893
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+cb_0
+  rotate: false
+  xy: 2, 670
+  size: 228, 221
+  orig: 230, 230
+  offset: 2, 9
+  index: -1
+cb_10
+  rotate: false
+  xy: 462, 449
+  size: 228, 219
+  orig: 230, 230
+  offset: 2, 11
+  index: -1
+cb_12
+  rotate: false
+  xy: 692, 672
+  size: 228, 219
+  orig: 230, 230
+  offset: 2, 11
+  index: -1
+cb_14
+  rotate: false
+  xy: 462, 229
+  size: 228, 218
+  orig: 230, 230
+  offset: 2, 12
+  index: -1
+cb_16
+  rotate: false
+  xy: 462, 10
+  size: 228, 217
+  orig: 230, 230
+  offset: 2, 13
+  index: -1
+cb_18
+  rotate: false
+  xy: 692, 233
+  size: 228, 217
+  orig: 230, 230
+  offset: 2, 13
+  index: -1
+cb_2
+  rotate: false
+  xy: 2, 447
+  size: 228, 221
+  orig: 230, 230
+  offset: 2, 9
+  index: -1
+cb_20
+  rotate: false
+  xy: 692, 452
+  size: 228, 218
+  orig: 230, 230
+  offset: 2, 12
+  index: -1
+cb_22
+  rotate: false
+  xy: 232, 4
+  size: 228, 219
+  orig: 230, 230
+  offset: 2, 11
+  index: -1
+cb_24
+  rotate: false
+  xy: 232, 225
+  size: 228, 220
+  orig: 230, 230
+  offset: 2, 10
+  index: -1
+cb_26
+  rotate: false
+  xy: 232, 447
+  size: 228, 221
+  orig: 230, 230
+  offset: 2, 9
+  index: -1
+cb_28
+  rotate: false
+  xy: 462, 670
+  size: 228, 221
+  orig: 230, 230
+  offset: 2, 9
+  index: -1
+cb_4
+  rotate: false
+  xy: 232, 670
+  size: 228, 221
+  orig: 230, 230
+  offset: 2, 9
+  index: -1
+cb_6
+  rotate: false
+  xy: 2, 224
+  size: 228, 221
+  orig: 230, 230
+  offset: 2, 9
+  index: -1
+cb_8
+  rotate: false
+  xy: 2, 2
+  size: 228, 220
+  orig: 230, 230
+  offset: 2, 10
+  index: -1
+name_bg_hzw
+  rotate: false
+  xy: 692, 91
+  size: 299, 140
+  orig: 302, 142
+  offset: 2, 1
+  index: -1
+name_txt_hzw
+  rotate: true
+  xy: 922, 724
+  size: 167, 54
+  orig: 167, 54
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,76 @@
+{
+"skeleton": { "hash": "/kVUtDjWPcjAEZ5gCei0SE20ejw", "spine": "3.3.07", "width": 150, "height": 60, "images": "" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "jiaobiao1", "parent": "root" }
+],
+"slots": [
+	{ "name": "jiaobiao2", "bone": "jiaobiao1", "attachment": "4/jiaobiao/jiaobiao3" },
+	{ "name": "jiaobiao_text3", "bone": "jiaobiao1", "attachment": "4/jiaobiao/jiaobiao_text3" },
+	{ "name": "g", "bone": "jiaobiao1", "color": "ffffffb6", "attachment": "4/jiaobiao/jiaobiao3_00001", "blend": "additive" }
+],
+"skins": {
+	"default": {
+		"g": {
+			"4/jiaobiao/jiaobiao3_00001": { "width": 150, "height": 60 },
+			"4/jiaobiao/jiaobiao3_00002": { "width": 150, "height": 60 },
+			"4/jiaobiao/jiaobiao3_00003": { "width": 150, "height": 60 },
+			"4/jiaobiao/jiaobiao3_00004": { "width": 150, "height": 60 },
+			"4/jiaobiao/jiaobiao3_00005": { "width": 150, "height": 60 },
+			"4/jiaobiao/jiaobiao3_00006": { "width": 150, "height": 60 },
+			"4/jiaobiao/jiaobiao3_00007": { "width": 150, "height": 60 },
+			"4/jiaobiao/jiaobiao3_00008": { "width": 150, "height": 60 },
+			"4/jiaobiao/jiaobiao3_00009": { "width": 150, "height": 60 }
+		},
+		"jiaobiao2": {
+			"4/jiaobiao/jiaobiao3": { "width": 137, "height": 53 }
+		},
+		"jiaobiao_text3": {
+			"4/jiaobiao/jiaobiao_text3": { "x": 0.45, "y": 5.97, "width": 122, "height": 27 }
+		}
+	}
+},
+"animations": {
+	"animation1": {
+		"slots": {
+			"g": {
+				"attachment": [
+					{ "time": 0, "name": null },
+					{ "time": 0.0666, "name": "4/jiaobiao/jiaobiao3_00001" },
+					{ "time": 0.1333, "name": "4/jiaobiao/jiaobiao3_00002" },
+					{ "time": 0.2, "name": "4/jiaobiao/jiaobiao3_00003" },
+					{ "time": 0.2666, "name": "4/jiaobiao/jiaobiao3_00004" },
+					{ "time": 0.3333, "name": "4/jiaobiao/jiaobiao3_00005" },
+					{ "time": 0.4, "name": "4/jiaobiao/jiaobiao3_00006" },
+					{ "time": 0.4666, "name": "4/jiaobiao/jiaobiao3_00007" },
+					{ "time": 0.5333, "name": "4/jiaobiao/jiaobiao3_00008" },
+					{ "time": 0.6, "name": "4/jiaobiao/jiaobiao3_00009" },
+					{ "time": 0.6666, "name": null },
+					{ "time": 0.8, "name": null }
+				]
+			}
+		},
+		"bones": {
+			"jiaobiao1": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.5, "x": 0, "y": 3.69 },
+					{ "time": 1, "x": 0, "y": 0 },
+					{ "time": 1.5, "x": 0, "y": 3.69 },
+					{ "time": 2, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 2, "x": 1, "y": 1 },
+					{ "time": 2.2333, "x": 0, "y": 0 },
+					{ "time": 2.4333, "x": 1, "y": 1 },
+					{ "time": 2.6, "x": 0.7, "y": 0.7 },
+					{ "time": 2.7666, "x": 1, "y": 1 },
+					{ "time": 2.9333, "x": 0.8, "y": 0.8 },
+					{ "time": 3.1, "x": 1, "y": 1 }
+				]
+			}
+		}
+	}
+}
+}

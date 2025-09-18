@@ -1,0 +1,29 @@
+{
+  "__type__": "cc.Material",
+  "_name": "hall_Shaking",
+  "_objFlags": 0,
+  "_native": "",
+  "_effectAsset": {
+    "__uuid__": "640d89a7-2305-4001-9104-1d859e72ec18"
+  },
+  "_techniqueIndex": 0,
+  "_techniqueData": {
+    "0": {
+      "props": {
+        "strengthFactor": 0.10000000000000014,
+        "speedFactor": 0.3,
+        "isHorizontal": 1,
+        "isVertical": 1,
+        "noisetex": {
+          "__uuid__": "a6e39797-6a5b-4dcd-9a6b-45d291a0bc10"
+        }
+      },
+      "defines": {
+        "USE_TEXTURE": true,
+        "USE_ALPHA_TEST": false,
+        "USE_NOISETEX": true,
+        "INPUT_IS_GAMMA": false
+      }
+    }
+  }
+}

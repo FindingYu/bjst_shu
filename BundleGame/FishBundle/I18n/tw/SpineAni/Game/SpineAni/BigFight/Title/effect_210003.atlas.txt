@@ -1,0 +1,118 @@
+
+effect_210003.png
+size: 787,329
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+d1
+  rotate: false
+  xy: 2, 2
+  size: 338, 325
+  orig: 338, 325
+  offset: 0, 0
+  index: -1
+name_bg_qwh
+  rotate: true
+  xy: 342, 60
+  size: 267, 107
+  orig: 302, 142
+  offset: 17, 13
+  index: -1
+name_txt_qwh
+  rotate: false
+  xy: 342, 4
+  size: 129, 54
+  orig: 167, 54
+  offset: 19, 0
+  index: -1
+name_txt_qwh_1
+  rotate: false
+  xy: 782, 324
+  size: 3, 3
+  orig: 167, 54
+  offset: 21, 39
+  index: -1
+name_txt_qwh_11
+  rotate: false
+  xy: 680, 42
+  size: 103, 53
+  orig: 167, 54
+  offset: 21, 1
+  index: -1
+name_txt_qwh_13
+  rotate: true
+  xy: 683, 107
+  size: 111, 53
+  orig: 167, 54
+  offset: 32, 1
+  index: -1
+name_txt_qwh_15
+  rotate: false
+  xy: 683, 274
+  size: 97, 53
+  orig: 167, 54
+  offset: 50, 1
+  index: -1
+name_txt_qwh_17
+  rotate: true
+  xy: 528, 18
+  size: 77, 53
+  orig: 167, 54
+  offset: 70, 1
+  index: -1
+name_txt_qwh_19
+  rotate: false
+  xy: 683, 220
+  size: 58, 52
+  orig: 167, 54
+  offset: 89, 1
+  index: -1
+name_txt_qwh_21
+  rotate: true
+  xy: 680, 2
+  size: 38, 50
+  orig: 167, 54
+  offset: 109, 1
+  index: -1
+name_txt_qwh_23
+  rotate: true
+  xy: 630, 10
+  size: 18, 48
+  orig: 167, 54
+  offset: 129, 1
+  index: -1
+name_txt_qwh_3
+  rotate: true
+  xy: 583, 4
+  size: 24, 45
+  orig: 167, 54
+  offset: 20, 8
+  index: -1
+name_txt_qwh_5
+  rotate: false
+  xy: 738, 166
+  size: 46, 52
+  orig: 167, 54
+  offset: 20, 1
+  index: -1
+name_txt_qwh_7
+  rotate: true
+  xy: 583, 30
+  size: 65, 52
+  orig: 167, 54
+  offset: 20, 1
+  index: -1
+name_txt_qwh_9
+  rotate: true
+  xy: 473, 10
+  size: 85, 53
+  orig: 167, 54
+  offset: 20, 1
+  index: -1
+s
+  rotate: false
+  xy: 451, 97
+  size: 230, 230
+  orig: 230, 230
+  offset: 0, 0
+  index: -1

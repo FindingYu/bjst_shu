@@ -1,0 +1,118 @@
+
+effect_ui_yxn_gnycx.png
+size: 271,511
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+xulie_liang1
+  rotate: false
+  xy: 178, 140
+  size: 88, 41
+  orig: 358, 80
+  offset: 44, 19
+  index: -1
+xulie_liang10
+  rotate: true
+  xy: 46, 262
+  size: 247, 42
+  orig: 358, 80
+  offset: 59, 19
+  index: -1
+xulie_liang11
+  rotate: true
+  xy: 90, 46
+  size: 230, 42
+  orig: 358, 80
+  offset: 78, 19
+  index: -1
+xulie_liang12
+  rotate: true
+  xy: 134, 97
+  size: 202, 42
+  orig: 358, 80
+  offset: 106, 19
+  index: -1
+xulie_liang13
+  rotate: true
+  xy: 178, 336
+  size: 173, 42
+  orig: 358, 80
+  offset: 135, 19
+  index: -1
+xulie_liang14
+  rotate: true
+  xy: 222, 364
+  size: 145, 42
+  orig: 358, 80
+  offset: 163, 19
+  index: -1
+xulie_liang15
+  rotate: false
+  xy: 134, 53
+  size: 116, 42
+  orig: 358, 80
+  offset: 192, 19
+  index: -1
+xulie_liang16
+  rotate: false
+  xy: 178, 97
+  size: 88, 41
+  orig: 358, 80
+  offset: 220, 19
+  index: -1
+xulie_liang2
+  rotate: true
+  xy: 222, 240
+  size: 122, 41
+  orig: 358, 80
+  offset: 38, 19
+  index: -1
+xulie_liang3
+  rotate: true
+  xy: 178, 183
+  size: 151, 42
+  orig: 358, 80
+  offset: 38, 19
+  index: -1
+xulie_liang4
+  rotate: false
+  xy: 90, 2
+  size: 179, 42
+  orig: 358, 80
+  offset: 38, 19
+  index: -1
+xulie_liang5
+  rotate: true
+  xy: 134, 301
+  size: 208, 42
+  orig: 358, 80
+  offset: 38, 19
+  index: -1
+xulie_liang6
+  rotate: true
+  xy: 90, 278
+  size: 231, 42
+  orig: 358, 80
+  offset: 44, 19
+  index: -1
+xulie_liang7
+  rotate: true
+  xy: 46, 16
+  size: 244, 42
+  orig: 358, 80
+  offset: 50, 19
+  index: -1
+xulie_liang8
+  rotate: true
+  xy: 2, 6
+  size: 250, 42
+  orig: 358, 80
+  offset: 52, 19
+  index: -1
+xulie_liang9
+  rotate: true
+  xy: 2, 258
+  size: 251, 42
+  orig: 358, 80
+  offset: 54, 19
+  index: -1

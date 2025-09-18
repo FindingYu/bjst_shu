@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "a01f541e-555a-46b5-bb84-c9b6f8df56b3",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 348,
+  "height": 35,
+  "platformSettings": {},
+  "subMetas": {
+    "鱼虾蟹开奖记录标题文字": {
+      "ver": "1.0.4",
+      "uuid": "3a0fe33a-41c7-42b7-9441-c2ca3c5d416f",
+      "rawTextureUuid": "a01f541e-555a-46b5-bb84-c9b6f8df56b3",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0.5,
+      "offsetY": -1,
+      "trimX": 1,
+      "trimY": 2,
+      "width": 347,
+      "height": 33,
+      "rawWidth": 348,
+      "rawHeight": 35,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

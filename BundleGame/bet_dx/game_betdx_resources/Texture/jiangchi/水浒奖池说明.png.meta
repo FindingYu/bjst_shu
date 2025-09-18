@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "ea233376-b110-4c35-8e09-69620b0983db",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 1073,
+  "height": 644,
+  "platformSettings": {},
+  "subMetas": {
+    "水浒奖池说明": {
+      "ver": "1.0.4",
+      "uuid": "acc8ffba-2312-48e8-bd66-f2e078457454",
+      "rawTextureUuid": "ea233376-b110-4c35-8e09-69620b0983db",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0.5,
+      "offsetY": 6,
+      "trimX": 10,
+      "trimY": 0,
+      "width": 1054,
+      "height": 632,
+      "rawWidth": 1073,
+      "rawHeight": 644,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+"skeleton": { "hash": "Lvj9+iQg9hL41/lUPVRjSxftWXE", "spine": "3.3.07", "width": 146.4, "height": 224.8, "images": "" },
+"bones": [
+	{ "name": "root", "scaleX": 0.8, "scaleY": 0.8 }
+],
+"slots": [
+	{ "name": "Buyu_inside/guang", "bone": "root", "attachment": "Buyu_inside/guang" },
+	{ "name": "Buyu_inside/zhulongjian", "bone": "root", "attachment": "Buyu_inside/zhulongjian" }
+],
+"skins": {
+	"default": {
+		"Buyu_inside/guang": {
+			"Buyu_inside/guang": { "width": 183, "height": 281 }
+		},
+		"Buyu_inside/zhulongjian": {
+			"Buyu_inside/zhulongjian": { "width": 57, "height": 242 }
+		}
+	}
+},
+"animations": {
+	"animation": {
+		"slots": {
+			"Buyu_inside/guang": {
+				"attachment": [
+					{ "time": 0, "name": "Buyu_inside/guang" }
+				]
+			},
+			"Buyu_inside/zhulongjian": {
+				"attachment": [
+					{ "time": 0, "name": "Buyu_inside/zhulongjian" }
+				]
+			}
+		}
+	}
+}
+}

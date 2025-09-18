@@ -1,0 +1,24 @@
+{
+  "ver": "1.1.2",
+  "uuid": "7a4afb4c-4af6-4396-aa8d-9d8d170f1f9f",
+  "isBundle": false,
+  "bundleName": "SoundBundle",
+  "priority": 1,
+  "compressionType": {
+    "web-mobile": "default",
+    "wechatgame": "default"
+  },
+  "optimizeHotUpdate": {
+    "web-mobile": false,
+    "wechatgame": false
+  },
+  "inlineSpriteFrames": {
+    "web-mobile": false,
+    "wechatgame": false
+  },
+  "isRemoteBundle": {
+    "web-mobile": false,
+    "wechatgame": true
+  },
+  "subMetas": {}
+}

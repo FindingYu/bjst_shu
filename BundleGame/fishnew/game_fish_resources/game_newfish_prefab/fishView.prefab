@@ -1,0 +1,159 @@
+[
+  {
+    "__type__": "cc.Prefab",
+    "_name": "",
+    "_objFlags": 0,
+    "_native": "",
+    "data": {
+      "__id__": 1
+    },
+    "optimizationPolicy": 0,
+    "asyncLoadAssets": false,
+    "readonly": false
+  },
+  {
+    "__type__": "cc.Node",
+    "_name": "fishView",
+    "_objFlags": 0,
+    "_parent": null,
+    "_children": [],
+    "_active": true,
+    "_components": [
+      {
+        "__id__": 2
+      }
+    ],
+    "_prefab": {
+      "__id__": 3
+    },
+    "_opacity": 255,
+    "_color": {
+      "__type__": "cc.Color",
+      "r": 255,
+      "g": 255,
+      "b": 255,
+      "a": 255
+    },
+    "_contentSize": {
+      "__type__": "cc.Size",
+      "width": 0,
+      "height": 0
+    },
+    "_anchorPoint": {
+      "__type__": "cc.Vec2",
+      "x": 0.5,
+      "y": 0.5
+    },
+    "_trs": {
+      "__type__": "TypedArray",
+      "ctor": "Float64Array",
+      "array": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "_eulerAngles": {
+      "__type__": "cc.Vec3",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "_skewX": 0,
+    "_skewY": 0,
+    "_is3DNode": false,
+    "_groupIndex": 2,
+    "groupIndex": 2,
+    "_id": ""
+  },
+  {
+    "__type__": "44d48PYiyRBVJYFfBgDuX/T",
+    "_name": "",
+    "_objFlags": 0,
+    "node": {
+      "__id__": 1
+    },
+    "_enabled": true,
+    "prelist": [
+      {
+        "__uuid__": "2a0af8fd-c3b4-466f-84e3-703dcf696de1"
+      },
+      {
+        "__uuid__": "8abb2841-17db-4ba7-b0a2-4f77de169866"
+      },
+      {
+        "__uuid__": "99c3782d-ae44-4b14-88a9-f80228c4aed9"
+      },
+      {
+        "__uuid__": "82efe875-f287-4ca6-8803-efdf68e025ba"
+      },
+      {
+        "__uuid__": "ba177b86-24ee-482e-a787-2872ccd7fad9"
+      },
+      {
+        "__uuid__": "d45abe80-7211-48b3-a010-0a56316d4f1a"
+      },
+      {
+        "__uuid__": "2443edc8-b3fc-4f32-9c4a-632e7f498fe9"
+      },
+      {
+        "__uuid__": "e446f8b4-6ea6-4570-9173-f458351a938c"
+      },
+      {
+        "__uuid__": "a97c4861-da66-44e2-a2f8-b15f412a9a78"
+      },
+      {
+        "__uuid__": "5a9324b4-87d8-4ab1-b802-19952d5529b6"
+      },
+      {
+        "__uuid__": "7fa5d9e8-9f66-4c09-85e5-bcd1751cc183"
+      },
+      {
+        "__uuid__": "1aed02a8-7a89-41e7-8653-59ceb7f7e57d"
+      },
+      {
+        "__uuid__": "a1646c5f-f351-4aa4-9fea-fc1bedc9db5f"
+      },
+      {
+        "__uuid__": "1a980dce-21d6-456b-bbda-432ad62b9535"
+      },
+      {
+        "__uuid__": "c6eb0a93-0538-4caf-91e8-7ce21c372d92"
+      },
+      {
+        "__uuid__": "58ed1029-08bc-4fdf-9b7a-01033cc36455"
+      },
+      {
+        "__uuid__": "91f4a241-cc79-42cb-ae9b-b2b62ceb7a67"
+      },
+      {
+        "__uuid__": "d74bfc23-d252-415c-97e1-bb9821550697"
+      },
+      {
+        "__uuid__": "f4462b8c-5c43-4ca0-a5f4-19c305d97fd2"
+      },
+      {
+        "__uuid__": "c1b56341-a225-4e9e-9d20-b5cd97e62b18"
+      }
+    ],
+    "_id": ""
+  },
+  {
+    "__type__": "cc.PrefabInfo",
+    "root": {
+      "__id__": 1
+    },
+    "asset": {
+      "__uuid__": "86d91ae8-0099-4177-81f0-b2319d8e2609"
+    },
+    "fileId": "",
+    "sync": false
+  }
+]

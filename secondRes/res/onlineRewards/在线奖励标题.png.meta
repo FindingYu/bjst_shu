@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "9e676b9a-5ec9-4d13-a4ae-ca1d10af382c",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 289,
+  "height": 37,
+  "platformSettings": {},
+  "subMetas": {
+    "在线奖励标题": {
+      "ver": "1.0.4",
+      "uuid": "d9443b54-bc7b-4d99-9973-4a97367153af",
+      "rawTextureUuid": "9e676b9a-5ec9-4d13-a4ae-ca1d10af382c",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0.5,
+      "trimX": 0,
+      "trimY": 2,
+      "width": 289,
+      "height": 32,
+      "rawWidth": 289,
+      "rawHeight": 37,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

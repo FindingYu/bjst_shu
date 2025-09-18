@@ -1,0 +1,31 @@
+{
+"skeleton": { "hash": "5k1gilmFYhCycEdj7QmOUf/fDZg", "spine": "3.6.53", "width": 0, "height": 0 },
+"bones": [
+	{ "name": "root", "scaleX": 0.8, "scaleY": 0.8 }
+],
+"slots": [
+	{ "name": "zidan2", "bone": "root", "attachment": "渔网修改/子弹/zidan2" },
+	{ "name": "zidan3", "bone": "root", "attachment": "渔网修改/子弹/zidan2" }
+],
+"skins": {
+	"default": {
+		"zidan2": {
+			"渔网修改/子弹/zidan2": { "x": -20, "width": 24, "height": 82 }
+		},
+		"zidan3": {
+			"渔网修改/子弹/zidan2": { "x": 20, "width": 24, "height": 82 }
+		}
+	}
+},
+"animations": {
+	"animation": {
+		"slots": {
+			"zidan2": {
+				"attachment": [
+					{ "time": 0, "name": "渔网修改/子弹/zidan2" }
+				]
+			}
+		}
+	}
+}
+}

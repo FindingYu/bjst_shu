@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "6a9d3f67-4ca3-4735-a0cc-2ef63aa21b1c",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 290,
+  "height": 35,
+  "platformSettings": {},
+  "subMetas": {
+    "minipoker记录标题文字": {
+      "ver": "1.0.4",
+      "uuid": "32e940df-c33b-41db-8b87-f0ade657f771",
+      "rawTextureUuid": "6a9d3f67-4ca3-4735-a0cc-2ef63aa21b1c",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -1,
+      "offsetY": -1.5,
+      "trimX": 9,
+      "trimY": 5,
+      "width": 270,
+      "height": 28,
+      "rawWidth": 290,
+      "rawHeight": 35,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

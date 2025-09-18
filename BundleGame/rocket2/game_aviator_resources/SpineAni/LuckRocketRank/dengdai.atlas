@@ -1,0 +1,27 @@
+
+dengdai.png
+size: 997,146
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+deng1
+  rotate: false
+  xy: 2, 90
+  size: 993, 54
+  orig: 993, 55
+  offset: 0, 1
+  index: -1
+deng2
+  rotate: false
+  xy: 2, 34
+  size: 991, 54
+  orig: 993, 55
+  offset: 1, 0
+  index: -1
+shengzi
+  rotate: false
+  xy: 2, 2
+  size: 551, 30
+  orig: 551, 30
+  offset: 0, 0
+  index: -1

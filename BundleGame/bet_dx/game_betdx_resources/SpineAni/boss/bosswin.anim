@@ -1,0 +1,49 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "bosswin",
+  "_objFlags": 0,
+  "_native": "",
+  "_duration": 0.625,
+  "sample": 8,
+  "speed": 1,
+  "wrapMode": 2,
+  "curveData": {
+    "comps": {
+      "cc.Sprite": {
+        "spriteFrame": [
+          {
+            "frame": 0,
+            "value": {
+              "__uuid__": "8fc86a51-d5cd-4158-9e5d-b30637252c87"
+            }
+          },
+          {
+            "frame": 0.125,
+            "value": {
+              "__uuid__": "10afddff-d42b-4a47-a62a-e91cedbdb540"
+            }
+          },
+          {
+            "frame": 0.25,
+            "value": {
+              "__uuid__": "e9c49029-04f7-4943-b20d-716cf568f4fc"
+            }
+          },
+          {
+            "frame": 0.375,
+            "value": {
+              "__uuid__": "c4f948da-d5c2-46f2-baf9-bba040e18686"
+            }
+          },
+          {
+            "frame": 0.5,
+            "value": {
+              "__uuid__": "81fc01b9-ac49-43f2-b299-fb8851556061"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "events": []
+}

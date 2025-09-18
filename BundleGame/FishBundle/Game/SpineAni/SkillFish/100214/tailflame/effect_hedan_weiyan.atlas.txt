@@ -1,0 +1,195 @@
+
+effect_hedan_weiyan.png
+size: 849,248
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+glow
+  rotate: false
+  xy: 74, 114
+  size: 132, 132
+  orig: 132, 132
+  offset: 0, 0
+  index: -1
+huoyan1
+  rotate: false
+  xy: 659, 4
+  size: 52, 70
+  orig: 55, 85
+  offset: 3, 7
+  index: -1
+huoyan11
+  rotate: false
+  xy: 660, 80
+  size: 52, 82
+  orig: 55, 85
+  offset: 3, 0
+  index: -1
+huoyan13
+  rotate: false
+  xy: 742, 168
+  size: 51, 78
+  orig: 55, 85
+  offset: 3, 4
+  index: -1
+huoyan15
+  rotate: false
+  xy: 632, 164
+  size: 53, 82
+  orig: 55, 85
+  offset: 0, 1
+  index: -1
+huoyan17
+  rotate: false
+  xy: 577, 162
+  size: 53, 84
+  orig: 55, 85
+  offset: 1, 0
+  index: -1
+huoyan19
+  rotate: false
+  xy: 607, 76
+  size: 51, 84
+  orig: 55, 85
+  offset: 3, 0
+  index: -1
+huoyan21
+  rotate: false
+  xy: 687, 165
+  size: 53, 81
+  orig: 55, 85
+  offset: 2, 1
+  index: -1
+huoyan23
+  rotate: false
+  xy: 713, 2
+  size: 52, 76
+  orig: 55, 85
+  offset: 1, 3
+  index: -1
+huoyan25
+  rotate: false
+  xy: 795, 170
+  size: 52, 76
+  orig: 55, 85
+  offset: 2, 2
+  index: -1
+huoyan3
+  rotate: false
+  xy: 795, 94
+  size: 51, 74
+  orig: 55, 85
+  offset: 4, 6
+  index: -1
+huoyan5
+  rotate: false
+  xy: 607, 2
+  size: 50, 72
+  orig: 55, 85
+  offset: 5, 9
+  index: -1
+huoyan7
+  rotate: false
+  xy: 767, 3
+  size: 52, 79
+  orig: 55, 85
+  offset: 3, 5
+  index: -1
+huoyan9
+  rotate: false
+  xy: 522, 162
+  size: 53, 84
+  orig: 55, 85
+  offset: 2, 0
+  index: -1
+lizi1
+  rotate: false
+  xy: 714, 84
+  size: 79, 79
+  orig: 110, 150
+  offset: 5, 48
+  index: -1
+lizi13
+  rotate: false
+  xy: 450, 131
+  size: 70, 115
+  orig: 110, 150
+  offset: 23, 30
+  index: -1
+lizi17
+  rotate: false
+  xy: 208, 117
+  size: 77, 129
+  orig: 110, 150
+  offset: 12, 15
+  index: -1
+lizi21
+  rotate: false
+  xy: 2, 96
+  size: 70, 150
+  orig: 110, 150
+  offset: 21, 0
+  index: -1
+lizi25
+  rotate: false
+  xy: 361, 6
+  size: 69, 119
+  orig: 110, 150
+  offset: 19, 16
+  index: -1
+lizi5
+  rotate: false
+  xy: 277, 10
+  size: 82, 105
+  orig: 110, 150
+  offset: 4, 28
+  index: -1
+lizi9
+  rotate: false
+  xy: 287, 127
+  size: 79, 119
+  orig: 110, 150
+  offset: 8, 17
+  index: -1
+yan1
+  rotate: false
+  xy: 189, 6
+  size: 86, 106
+  orig: 95, 125
+  offset: 4, 7
+  index: -1
+yan13
+  rotate: false
+  xy: 102, 2
+  size: 85, 110
+  orig: 95, 125
+  offset: 8, 11
+  index: -1
+yan17
+  rotate: false
+  xy: 368, 128
+  size: 80, 118
+  orig: 95, 125
+  offset: 6, 1
+  index: -1
+yan21
+  rotate: false
+  xy: 520, 25
+  size: 85, 104
+  orig: 95, 125
+  offset: 4, 9
+  index: -1
+yan5
+  rotate: true
+  xy: 2, 5
+  size: 89, 98
+  orig: 95, 125
+  offset: 5, 16
+  index: -1
+yan9
+  rotate: false
+  xy: 432, 10
+  size: 86, 116
+  orig: 95, 125
+  offset: 9, 6
+  index: -1

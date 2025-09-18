@@ -1,0 +1,371 @@
+{
+"skeleton": {
+	"hash": "/xHPZLXMQ4LdC+Yt1zvKp9Gvr7I",
+	"spine": "3.8.99",
+	"x": -55,
+	"y": -51,
+	"width": 110,
+	"height": 103,
+	"images": "./images/",
+	"audio": ""
+},
+"bones": [
+	{ "name": "root" },
+	{ "name": "hall_btn", "parent": "root" },
+	{ "name": "hall_btn_glow", "parent": "root" }
+],
+"slots": [
+	{ "name": "hall_btn", "bone": "hall_btn", "attachment": "btn_VIP" },
+	{ "name": "hall_btn_glow", "bone": "hall_btn_glow", "blend": "additive" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"hall_btn": {
+				"btn_VIP": { "y": 0.5, "width": 110, "height": 103 },
+				"btn_activity": { "x": 0.5, "y": 0.5, "width": 89, "height": 101 },
+				"btn_email": { "width": 102, "height": 90 },
+				"btn_rank": { "y": 0.5, "width": 94, "height": 93 },
+				"btn_set": { "x": 0.5, "y": 0.5, "width": 85, "height": 87 },
+				"btn_share": { "width": 96, "height": 88 }
+			},
+			"hall_btn_glow": {
+				"hall_btn_glow/btn_01_00": { "width": 160, "height": 160 },
+				"hall_btn_glow/btn_01_02": { "width": 160, "height": 160 },
+				"hall_btn_glow/btn_01_04": { "width": 160, "height": 160 },
+				"hall_btn_glow/btn_01_06": { "width": 160, "height": 160 },
+				"hall_btn_glow/btn_01_08": { "width": 160, "height": 160 },
+				"hall_btn_glow/btn_01_10": { "width": 160, "height": 160 },
+				"hall_btn_glow/btn_01_12": { "width": 160, "height": 160 },
+				"hall_btn_glow/btn_01_14": { "width": 160, "height": 160 },
+				"hall_btn_glow/btn_01_16": { "width": 160, "height": 160 },
+				"hall_btn_glow/btn_01_18": { "width": 160, "height": 160 },
+				"hall_btn_glow/btn_01_20": { "width": 160, "height": 160 },
+				"hall_btn_glow/btn_01_22": { "width": 160, "height": 160 },
+				"hall_btn_glow/btn_01_24": { "width": 160, "height": 160 },
+				"hall_btn_glow/btn_01_26": { "width": 160, "height": 160 },
+				"hall_btn_glow/btn_01_28": { "width": 160, "height": 160 },
+				"hall_btn_glow/btn_02_00": { "width": 150, "height": 150 },
+				"hall_btn_glow/btn_02_02": { "width": 150, "height": 150 },
+				"hall_btn_glow/btn_02_04": { "width": 150, "height": 150 },
+				"hall_btn_glow/btn_02_06": { "width": 150, "height": 150 },
+				"hall_btn_glow/btn_02_08": { "width": 150, "height": 150 },
+				"hall_btn_glow/btn_02_10": { "width": 150, "height": 150 },
+				"hall_btn_glow/btn_02_12": { "width": 150, "height": 150 },
+				"hall_btn_glow/btn_02_14": { "width": 150, "height": 150 },
+				"hall_btn_glow/btn_02_16": { "width": 150, "height": 150 },
+				"hall_btn_glow/btn_02_18": { "width": 150, "height": 150 },
+				"hall_btn_glow/btn_02_20": { "width": 150, "height": 150 },
+				"hall_btn_glow/btn_02_22": { "width": 150, "height": 150 },
+				"hall_btn_glow/btn_02_24": { "width": 150, "height": 150 },
+				"hall_btn_glow/btn_02_26": { "width": 150, "height": 150 },
+				"hall_btn_glow/btn_02_28": { "width": 150, "height": 150 },
+				"hall_btn_glow/btn_03_00": { "width": 150, "height": 150 },
+				"hall_btn_glow/btn_03_02": { "width": 150, "height": 150 },
+				"hall_btn_glow/btn_03_04": { "width": 150, "height": 150 },
+				"hall_btn_glow/btn_03_06": { "width": 150, "height": 150 },
+				"hall_btn_glow/btn_03_08": { "width": 150, "height": 150 },
+				"hall_btn_glow/btn_03_10": { "width": 150, "height": 150 },
+				"hall_btn_glow/btn_03_12": { "width": 150, "height": 150 },
+				"hall_btn_glow/btn_03_14": { "width": 150, "height": 150 },
+				"hall_btn_glow/btn_03_16": { "width": 150, "height": 150 },
+				"hall_btn_glow/btn_03_18": { "width": 150, "height": 150 },
+				"hall_btn_glow/btn_03_20": { "width": 150, "height": 150 },
+				"hall_btn_glow/btn_03_22": { "width": 150, "height": 150 },
+				"hall_btn_glow/btn_03_24": { "width": 150, "height": 150 },
+				"hall_btn_glow/btn_03_26": { "width": 150, "height": 150 },
+				"hall_btn_glow/btn_03_28": { "width": 150, "height": 150 },
+				"hall_btn_glow/btn_04_00": { "width": 150, "height": 150 },
+				"hall_btn_glow/btn_04_02": { "width": 150, "height": 150 },
+				"hall_btn_glow/btn_04_04": { "width": 150, "height": 150 },
+				"hall_btn_glow/btn_04_06": { "width": 150, "height": 150 },
+				"hall_btn_glow/btn_04_08": { "width": 150, "height": 150 },
+				"hall_btn_glow/btn_04_10": { "width": 150, "height": 150 },
+				"hall_btn_glow/btn_04_12": { "width": 150, "height": 150 },
+				"hall_btn_glow/btn_04_14": { "width": 150, "height": 150 },
+				"hall_btn_glow/btn_04_16": { "width": 150, "height": 150 },
+				"hall_btn_glow/btn_04_18": { "width": 150, "height": 150 },
+				"hall_btn_glow/btn_04_20": { "width": 150, "height": 150 },
+				"hall_btn_glow/btn_04_22": { "width": 150, "height": 150 },
+				"hall_btn_glow/btn_04_24": { "width": 150, "height": 150 },
+				"hall_btn_glow/btn_04_26": { "width": 150, "height": 150 },
+				"hall_btn_glow/btn_04_28": { "width": 150, "height": 150 },
+				"hall_btn_glow/btn_05_glow_00": { "width": 160, "height": 160 },
+				"hall_btn_glow/btn_05_glow_02": { "width": 160, "height": 160 },
+				"hall_btn_glow/btn_05_glow_04": { "width": 160, "height": 160 },
+				"hall_btn_glow/btn_05_glow_06": { "width": 160, "height": 160 },
+				"hall_btn_glow/btn_05_glow_08": { "width": 160, "height": 160 },
+				"hall_btn_glow/btn_05_glow_10": { "width": 160, "height": 160 },
+				"hall_btn_glow/btn_05_glow_12": { "width": 160, "height": 160 },
+				"hall_btn_glow/btn_05_glow_14": { "width": 160, "height": 160 },
+				"hall_btn_glow/btn_05_glow_16": { "width": 160, "height": 160 },
+				"hall_btn_glow/btn_05_glow_18": { "width": 160, "height": 160 },
+				"hall_btn_glow/btn_05_glow_20": { "width": 160, "height": 160 },
+				"hall_btn_glow/btn_05_glow_22": { "width": 160, "height": 160 },
+				"hall_btn_glow/btn_05_glow_24": { "width": 160, "height": 160 },
+				"hall_btn_glow/btn_05_glow_26": { "width": 160, "height": 160 },
+				"hall_btn_glow/btn_05_glow_28": { "width": 160, "height": 160 },
+				"hall_btn_glow/btn_06_00": { "width": 150, "height": 150 },
+				"hall_btn_glow/btn_06_02": { "width": 150, "height": 150 },
+				"hall_btn_glow/btn_06_04": { "width": 150, "height": 150 },
+				"hall_btn_glow/btn_06_06": { "width": 150, "height": 150 },
+				"hall_btn_glow/btn_06_08": { "width": 150, "height": 150 },
+				"hall_btn_glow/btn_06_10": { "width": 150, "height": 150 },
+				"hall_btn_glow/btn_06_12": { "width": 150, "height": 150 },
+				"hall_btn_glow/btn_06_14": { "width": 150, "height": 150 },
+				"hall_btn_glow/btn_06_16": { "width": 150, "height": 150 },
+				"hall_btn_glow/btn_06_18": { "width": 150, "height": 150 },
+				"hall_btn_glow/btn_06_20": { "width": 150, "height": 150 },
+				"hall_btn_glow/btn_06_22": { "width": 150, "height": 150 },
+				"hall_btn_glow/btn_06_24": { "width": 150, "height": 150 },
+				"hall_btn_glow/btn_06_26": { "width": 150, "height": 150 },
+				"hall_btn_glow/btn_06_28": { "width": 150, "height": 150 }
+			}
+		}
+	}
+],
+"animations": {
+	"btn_VIP": {
+		"slots": {
+			"hall_btn_glow": {
+				"color": [
+					{ "color": "ffffff78", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.5, "color": "ffffffa0", "curve": 0.25, "c3": 0.75 },
+					{ "time": 1, "color": "ffffff78" }
+				],
+				"attachment": [
+					{ "name": "hall_btn_glow/btn_05_glow_00" },
+					{ "time": 0.0667, "name": "hall_btn_glow/btn_05_glow_02" },
+					{ "time": 0.1333, "name": "hall_btn_glow/btn_05_glow_04" },
+					{ "time": 0.2, "name": "hall_btn_glow/btn_05_glow_06" },
+					{ "time": 0.2667, "name": "hall_btn_glow/btn_05_glow_08" },
+					{ "time": 0.3333, "name": "hall_btn_glow/btn_05_glow_10" },
+					{ "time": 0.4, "name": "hall_btn_glow/btn_05_glow_12" },
+					{ "time": 0.4667, "name": "hall_btn_glow/btn_05_glow_14" },
+					{ "time": 0.5333, "name": "hall_btn_glow/btn_05_glow_16" },
+					{ "time": 0.6, "name": "hall_btn_glow/btn_05_glow_18" },
+					{ "time": 0.6667, "name": "hall_btn_glow/btn_05_glow_20" },
+					{ "time": 0.7333, "name": "hall_btn_glow/btn_05_glow_22" },
+					{ "time": 0.8, "name": "hall_btn_glow/btn_05_glow_24" },
+					{ "time": 0.8667, "name": "hall_btn_glow/btn_05_glow_26" },
+					{ "time": 0.9333, "name": "hall_btn_glow/btn_05_glow_28" },
+					{ "time": 1, "name": "hall_btn_glow/btn_05_glow_00" }
+				]
+			}
+		},
+		"bones": {
+			"hall_btn_glow": {
+				"translate": [
+					{ "x": -0.39, "y": 4.42 }
+				]
+			}
+		}
+	},
+	"btn_activity": {
+		"slots": {
+			"hall_btn": {
+				"attachment": [
+					{ "name": "btn_activity" }
+				]
+			},
+			"hall_btn_glow": {
+				"color": [
+					{ "color": "ffffff64", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.5, "color": "ffffff81", "curve": 0.25, "c3": 0.75 },
+					{ "time": 1, "color": "ffffff64" }
+				],
+				"attachment": [
+					{ "name": "hall_btn_glow/btn_01_00" },
+					{ "time": 0.0667, "name": "hall_btn_glow/btn_01_02" },
+					{ "time": 0.1333, "name": "hall_btn_glow/btn_01_04" },
+					{ "time": 0.2, "name": "hall_btn_glow/btn_01_06" },
+					{ "time": 0.2667, "name": "hall_btn_glow/btn_01_08" },
+					{ "time": 0.3333, "name": "hall_btn_glow/btn_01_10" },
+					{ "time": 0.4, "name": "hall_btn_glow/btn_01_12" },
+					{ "time": 0.4667, "name": "hall_btn_glow/btn_01_14" },
+					{ "time": 0.5333, "name": "hall_btn_glow/btn_01_16" },
+					{ "time": 0.6, "name": "hall_btn_glow/btn_01_18" },
+					{ "time": 0.6667, "name": "hall_btn_glow/btn_01_20" },
+					{ "time": 0.7333, "name": "hall_btn_glow/btn_01_22" },
+					{ "time": 0.8, "name": "hall_btn_glow/btn_01_24" },
+					{ "time": 0.8667, "name": "hall_btn_glow/btn_01_26" },
+					{ "time": 0.9333, "name": "hall_btn_glow/btn_01_28" },
+					{ "time": 1, "name": "hall_btn_glow/btn_01_00" }
+				]
+			}
+		},
+		"bones": {
+			"hall_btn_glow": {
+				"translate": [
+					{ "x": 2.22, "y": 6.29 }
+				]
+			}
+		}
+	},
+	"btn_email": {
+		"slots": {
+			"hall_btn": {
+				"attachment": [
+					{ "name": "btn_email" }
+				]
+			},
+			"hall_btn_glow": {
+				"color": [
+					{ "color": "ffa8a869", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.5, "color": "ffa8a886", "curve": 0.25, "c3": 0.75 },
+					{ "time": 1, "color": "ffa8a869" }
+				],
+				"attachment": [
+					{ "name": "hall_btn_glow/btn_02_00" },
+					{ "time": 0.0667, "name": "hall_btn_glow/btn_02_02" },
+					{ "time": 0.1333, "name": "hall_btn_glow/btn_02_04" },
+					{ "time": 0.2, "name": "hall_btn_glow/btn_02_06" },
+					{ "time": 0.2667, "name": "hall_btn_glow/btn_02_08" },
+					{ "time": 0.3333, "name": "hall_btn_glow/btn_02_10" },
+					{ "time": 0.4, "name": "hall_btn_glow/btn_02_12" },
+					{ "time": 0.4667, "name": "hall_btn_glow/btn_02_14" },
+					{ "time": 0.5333, "name": "hall_btn_glow/btn_02_16" },
+					{ "time": 0.6, "name": "hall_btn_glow/btn_02_18" },
+					{ "time": 0.6667, "name": "hall_btn_glow/btn_02_20" },
+					{ "time": 0.7333, "name": "hall_btn_glow/btn_02_22" },
+					{ "time": 0.8, "name": "hall_btn_glow/btn_02_24" },
+					{ "time": 0.8667, "name": "hall_btn_glow/btn_02_26" },
+					{ "time": 0.9333, "name": "hall_btn_glow/btn_02_28" },
+					{ "time": 1, "name": "hall_btn_glow/btn_02_00" }
+				]
+			}
+		},
+		"bones": {
+			"hall_btn_glow": {
+				"translate": [
+					{ "x": 1.58, "y": 0.68 }
+				]
+			}
+		}
+	},
+	"btn_rank": {
+		"slots": {
+			"hall_btn": {
+				"attachment": [
+					{ "name": "btn_rank" }
+				]
+			},
+			"hall_btn_glow": {
+				"color": [
+					{ "color": "b0eeff64", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.5, "color": "b0eeff81", "curve": 0.25, "c3": 0.75 },
+					{ "time": 1, "color": "b0eeff64" }
+				],
+				"attachment": [
+					{ "name": "hall_btn_glow/btn_03_00" },
+					{ "time": 0.0667, "name": "hall_btn_glow/btn_03_02" },
+					{ "time": 0.1333, "name": "hall_btn_glow/btn_03_04" },
+					{ "time": 0.2, "name": "hall_btn_glow/btn_03_06" },
+					{ "time": 0.2667, "name": "hall_btn_glow/btn_03_08" },
+					{ "time": 0.3333, "name": "hall_btn_glow/btn_03_10" },
+					{ "time": 0.4, "name": "hall_btn_glow/btn_03_12" },
+					{ "time": 0.4667, "name": "hall_btn_glow/btn_03_14" },
+					{ "time": 0.5333, "name": "hall_btn_glow/btn_03_16" },
+					{ "time": 0.6, "name": "hall_btn_glow/btn_03_18" },
+					{ "time": 0.6667, "name": "hall_btn_glow/btn_03_20" },
+					{ "time": 0.7333, "name": "hall_btn_glow/btn_03_22" },
+					{ "time": 0.8, "name": "hall_btn_glow/btn_03_24" },
+					{ "time": 0.8667, "name": "hall_btn_glow/btn_03_26" },
+					{ "time": 0.9333, "name": "hall_btn_glow/btn_03_28" },
+					{ "time": 1, "name": "hall_btn_glow/btn_03_00" }
+				]
+			}
+		},
+		"bones": {
+			"hall_btn_glow": {
+				"translate": [
+					{ "x": -1.77, "y": 5.13 }
+				]
+			}
+		}
+	},
+	"btn_set": {
+		"slots": {
+			"hall_btn": {
+				"attachment": [
+					{ "name": "btn_set" }
+				]
+			},
+			"hall_btn_glow": {
+				"color": [
+					{ "color": "b1e3e364", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.5, "color": "b1e3e381", "curve": 0.25, "c3": 0.75 },
+					{ "time": 1, "color": "b1e3e364" }
+				],
+				"attachment": [
+					{ "name": "hall_btn_glow/btn_06_00" },
+					{ "time": 0.0667, "name": "hall_btn_glow/btn_06_02" },
+					{ "time": 0.1333, "name": "hall_btn_glow/btn_06_04" },
+					{ "time": 0.2, "name": "hall_btn_glow/btn_06_06" },
+					{ "time": 0.2667, "name": "hall_btn_glow/btn_06_08" },
+					{ "time": 0.3333, "name": "hall_btn_glow/btn_06_10" },
+					{ "time": 0.4, "name": "hall_btn_glow/btn_06_12" },
+					{ "time": 0.4667, "name": "hall_btn_glow/btn_06_14" },
+					{ "time": 0.5333, "name": "hall_btn_glow/btn_06_16" },
+					{ "time": 0.6, "name": "hall_btn_glow/btn_06_18" },
+					{ "time": 0.6667, "name": "hall_btn_glow/btn_06_20" },
+					{ "time": 0.7333, "name": "hall_btn_glow/btn_06_22" },
+					{ "time": 0.8, "name": "hall_btn_glow/btn_06_24" },
+					{ "time": 0.8667, "name": "hall_btn_glow/btn_06_26" },
+					{ "time": 0.9333, "name": "hall_btn_glow/btn_06_28" },
+					{ "time": 1, "name": "hall_btn_glow/btn_06_00" }
+				]
+			}
+		},
+		"bones": {
+			"hall_btn_glow": {
+				"translate": [
+					{ "y": 4.19 }
+				]
+			}
+		}
+	},
+	"btn_share": {
+		"slots": {
+			"hall_btn": {
+				"attachment": [
+					{ "name": "btn_share" }
+				]
+			},
+			"hall_btn_glow": {
+				"color": [
+					{ "color": "ffffff64", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.5, "color": "ffffff81", "curve": 0.25, "c3": 0.75 },
+					{ "time": 1, "color": "ffffff64" }
+				],
+				"attachment": [
+					{ "name": "hall_btn_glow/btn_04_00" },
+					{ "time": 0.0667, "name": "hall_btn_glow/btn_04_02" },
+					{ "time": 0.1333, "name": "hall_btn_glow/btn_04_04" },
+					{ "time": 0.2, "name": "hall_btn_glow/btn_04_06" },
+					{ "time": 0.2667, "name": "hall_btn_glow/btn_04_08" },
+					{ "time": 0.3333, "name": "hall_btn_glow/btn_04_10" },
+					{ "time": 0.4, "name": "hall_btn_glow/btn_04_12" },
+					{ "time": 0.4667, "name": "hall_btn_glow/btn_04_14" },
+					{ "time": 0.5333, "name": "hall_btn_glow/btn_04_16" },
+					{ "time": 0.6, "name": "hall_btn_glow/btn_04_18" },
+					{ "time": 0.6667, "name": "hall_btn_glow/btn_04_20" },
+					{ "time": 0.7333, "name": "hall_btn_glow/btn_04_22" },
+					{ "time": 0.8, "name": "hall_btn_glow/btn_04_24" },
+					{ "time": 0.8667, "name": "hall_btn_glow/btn_04_26" },
+					{ "time": 0.9333, "name": "hall_btn_glow/btn_04_28" },
+					{ "time": 1, "name": "hall_btn_glow/btn_04_00" }
+				]
+			}
+		},
+		"bones": {
+			"hall_btn_glow": {
+				"translate": [
+					{ "x": 1.2, "y": 2.75 }
+				]
+			}
+		}
+	}
+}
+}

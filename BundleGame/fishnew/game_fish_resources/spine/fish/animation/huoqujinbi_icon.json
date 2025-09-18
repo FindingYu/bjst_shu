@@ -1,0 +1,40 @@
+{
+"skeleton": { "hash": "42mmwxvU9+3o/QZuN4vOm801OSc", "spine": "3.3.07", "width": 90, "height": 90, "images": "" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "btn", "parent": "root" }
+],
+"slots": [
+	{ "name": "btn_huoqujinbi", "bone": "btn", "attachment": "btn_huoqujinbi" }
+],
+"skins": {
+	"default": {
+		"btn_huoqujinbi": {
+			"btn_huoqujinbi": { "width": 90, "height": 90 }
+		}
+	}
+},
+"animations": {
+	"animation": {
+		"bones": {
+			"btn": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.3333, "x": 0, "y": 20.44 },
+					{ "time": 0.5, "x": 0, "y": 0 },
+					{ "time": 0.6666, "x": 0, "y": 10.57 },
+					{ "time": 0.8333, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 1.6666, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 },
+					{ "time": 0.3333, "x": 1, "y": 1.2 },
+					{ "time": 0.5, "x": 1, "y": 1 },
+					{ "time": 0.6666, "x": 1, "y": 1.1 },
+					{ "time": 0.8333, "x": 1, "y": 1 }
+				]
+			}
+		}
+	}
+}
+}

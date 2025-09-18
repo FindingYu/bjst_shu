@@ -1,0 +1,88 @@
+{
+"skeleton": {
+	"hash": "3hxGJPixK9IbdjYWk9u1+18xY3E",
+	"spine": "3.8.99",
+	"x": -94.07,
+	"y": -48.91,
+	"width": 180,
+	"height": 180,
+	"images": "./images/",
+	"audio": ""
+},
+"bones": [
+	{ "name": "root" },
+	{ "name": "hot", "parent": "root" },
+	{ "name": "fire", "parent": "root", "scaleX": 1.2, "scaleY": 1.2 }
+],
+"slots": [
+	{ "name": "fire", "bone": "fire", "attachment": "fire_14" },
+	{ "name": "hot", "bone": "hot", "attachment": "HOT" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"fire": {
+				"fire_00": { "x": -3.39, "y": 34.24, "width": 150, "height": 150 },
+				"fire_01": { "x": -3.39, "y": 34.24, "width": 150, "height": 150 },
+				"fire_02": { "x": -3.39, "y": 34.24, "width": 150, "height": 150 },
+				"fire_03": { "x": -3.39, "y": 34.24, "width": 150, "height": 150 },
+				"fire_04": { "x": -3.39, "y": 34.24, "width": 150, "height": 150 },
+				"fire_05": { "x": -3.39, "y": 34.24, "width": 150, "height": 150 },
+				"fire_06": { "x": -3.39, "y": 34.24, "width": 150, "height": 150 },
+				"fire_07": { "x": -3.39, "y": 34.24, "width": 150, "height": 150 },
+				"fire_08": { "x": -3.39, "y": 34.24, "width": 150, "height": 150 },
+				"fire_09": { "x": -3.39, "y": 34.24, "width": 150, "height": 150 },
+				"fire_10": { "x": -3.39, "y": 34.24, "width": 150, "height": 150 },
+				"fire_11": { "x": -3.39, "y": 34.24, "width": 150, "height": 150 },
+				"fire_12": { "x": -3.39, "y": 34.24, "width": 150, "height": 150 },
+				"fire_13": { "x": -3.39, "y": 34.24, "width": 150, "height": 150 },
+				"fire_14": { "x": -3.39, "y": 34.24, "width": 150, "height": 150 }
+			},
+			"hot": {
+				"HOT": { "width": 78, "height": 52 }
+			}
+		}
+	}
+],
+"animations": {
+	"hot": {
+		"slots": {
+			"fire": {
+				"attachment": [
+					{ "name": "fire_00" },
+					{ "time": 0.0667, "name": "fire_01" },
+					{ "time": 0.1333, "name": "fire_02" },
+					{ "time": 0.2, "name": "fire_03" },
+					{ "time": 0.2667, "name": "fire_04" },
+					{ "time": 0.3333, "name": "fire_05" },
+					{ "time": 0.4, "name": "fire_06" },
+					{ "time": 0.4667, "name": "fire_07" },
+					{ "time": 0.5333, "name": "fire_08" },
+					{ "time": 0.6, "name": "fire_09" },
+					{ "time": 0.6667, "name": "fire_10" },
+					{ "time": 0.7333, "name": "fire_11" },
+					{ "time": 0.8, "name": "fire_12" },
+					{ "time": 0.8667, "name": "fire_13" },
+					{ "time": 0.9333, "name": "fire_14" },
+					{ "time": 1, "name": "fire_00" }
+				]
+			}
+		},
+		"bones": {
+			"fire": {
+				"scale": [
+					{ "x": -1 }
+				]
+			},
+			"hot": {
+				"scale": [
+					{ "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.5, "x": 1.1, "y": 1.1, "curve": 0.25, "c3": 0.75 },
+					{ "time": 1 }
+				]
+			}
+		}
+	}
+}
+}

@@ -1,0 +1,43 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "xiao_ya",
+  "_objFlags": 0,
+  "_native": "",
+  "_duration": 0.2222222222222222,
+  "sample": 18,
+  "speed": 1,
+  "wrapMode": 1,
+  "curveData": {
+    "comps": {
+      "cc.Sprite": {
+        "spriteFrame": [
+          {
+            "frame": 0,
+            "value": {
+              "__uuid__": "ca91c9dc-d896-4395-b25d-f222d667761e"
+            }
+          },
+          {
+            "frame": 0.05555555555555555,
+            "value": {
+              "__uuid__": "8151bf5d-a751-44c2-ad25-b92d65ad5e2e"
+            }
+          },
+          {
+            "frame": 0.1111111111111111,
+            "value": {
+              "__uuid__": "ff04a400-2fa2-4767-8b99-62ad68648c74"
+            }
+          },
+          {
+            "frame": 0.16666666666666666,
+            "value": {
+              "__uuid__": "64a0171b-7e61-48b5-b649-6c800e3058d4"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "events": []
+}

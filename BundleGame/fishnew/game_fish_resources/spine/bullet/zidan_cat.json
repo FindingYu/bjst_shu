@@ -1,0 +1,27 @@
+{
+"skeleton": { "hash": "cTGZz8oXvE0CdvW6r5yLYwa0AkU", "spine": "3.6.53", "width": 0, "height": 0 },
+"bones": [
+	{ "name": "root", "scaleX": 0.8, "scaleY": 0.8 }
+],
+"slots": [
+	{ "name": "pao/CatCannon/Bullet", "bone": "root", "attachment": "pao/CatCannon/Bullet" }
+],
+"skins": {
+	"default": {
+		"pao/CatCannon/Bullet": {
+			"pao/CatCannon/Bullet": { "width": 52, "height": 126 }
+		}
+	}
+},
+"animations": {
+	"animation": {
+		"slots": {
+			"pao/CatCannon/Bullet": {
+				"attachment": [
+					{ "time": 0, "name": "pao/CatCannon/Bullet" }
+				]
+			}
+		}
+	}
+}
+}

@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "9cb7da63-f904-40e4-8580-42585102e3fe",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 1789,
+  "height": 894,
+  "platformSettings": {},
+  "subMetas": {
+    "赵云游戏背景2": {
+      "ver": "1.0.4",
+      "uuid": "ff9cddea-4491-41f2-8154-16ef084d1d0c",
+      "rawTextureUuid": "9cb7da63-f904-40e4-8580-42585102e3fe",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 1789,
+      "height": 894,
+      "rawWidth": 1789,
+      "rawHeight": 894,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

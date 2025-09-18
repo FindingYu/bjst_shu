@@ -1,0 +1,237 @@
+
+vfx_game.png
+size: 730,730
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+2/2_00004
+  rotate: false
+  xy: 548, 233
+  size: 96, 102
+  orig: 174, 167
+  offset: 36, 29
+  index: -1
+2/2_00005
+  rotate: false
+  xy: 548, 337
+  size: 100, 114
+  orig: 174, 167
+  offset: 35, 24
+  index: -1
+2/2_00006
+  rotate: true
+  xy: 537, 453
+  size: 111, 125
+  orig: 174, 167
+  offset: 30, 18
+  index: -1
+2/2_00007
+  rotate: false
+  xy: 444, 95
+  size: 122, 136
+  orig: 174, 167
+  offset: 25, 12
+  index: -1
+2/2_00008
+  rotate: false
+  xy: 157, 5
+  size: 131, 144
+  orig: 174, 167
+  offset: 21, 8
+  index: -1
+2/2_00009
+  rotate: true
+  xy: 2, 8
+  size: 141, 153
+  orig: 174, 167
+  offset: 15, 3
+  index: -1
+2/2_00010
+  rotate: false
+  xy: 290, 39
+  size: 152, 159
+  orig: 174, 167
+  offset: 9, 0
+  index: -1
+2/2_00011
+  rotate: false
+  xy: 387, 233
+  size: 159, 161
+  orig: 174, 167
+  offset: 5, 0
+  index: -1
+2/2_00012
+  rotate: true
+  xy: 227, 200
+  size: 166, 158
+  orig: 174, 167
+  offset: 1, 6
+  index: -1
+2/2_00013
+  rotate: false
+  xy: 537, 566
+  size: 170, 162
+  orig: 174, 167
+  offset: 0, 2
+  index: -1
+2/2_00014
+  rotate: false
+  xy: 364, 396
+  size: 170, 165
+  orig: 174, 167
+  offset: 0, 0
+  index: -1
+2/2_00015
+  rotate: false
+  xy: 364, 563
+  size: 171, 165
+  orig: 174, 167
+  offset: 0, 0
+  index: -1
+clock
+  rotate: true
+  xy: 444, 4
+  size: 89, 110
+  orig: 98, 118
+  offset: 4, 0
+  index: -1
+guangxiao
+  rotate: false
+  xy: 2, 368
+  size: 360, 360
+  orig: 360, 360
+  offset: 0, 0
+  index: -1
+guangyun_00
+  rotate: false
+  xy: 2, 151
+  size: 223, 215
+  orig: 256, 256
+  offset: 21, 19
+  index: -1
+huangguang1
+  rotate: true
+  xy: 568, 131
+  size: 100, 94
+  orig: 113, 104
+  offset: 6, 5
+  index: -1
+left
+  rotate: true
+  xy: 328, 2
+  size: 35, 36
+  orig: 35, 36
+  offset: 0, 0
+  index: -1
+meijin_00000
+  rotate: true
+  xy: 227, 153
+  size: 45, 59
+  orig: 46, 60
+  offset: 1, 1
+  index: -1
+meijin_00001
+  rotate: false
+  xy: 664, 505
+  size: 44, 59
+  orig: 46, 60
+  offset: 2, 1
+  index: -1
+meijin_00002
+  rotate: true
+  xy: 568, 90
+  size: 39, 59
+  orig: 46, 60
+  offset: 6, 1
+  index: -1
+meijin_00003
+  rotate: false
+  xy: 664, 173
+  size: 27, 58
+  orig: 46, 60
+  offset: 12, 1
+  index: -1
+meijin_00004
+  rotate: false
+  xy: 709, 672
+  size: 19, 56
+  orig: 46, 60
+  offset: 12, 2
+  index: -1
+meijin_00005
+  rotate: true
+  xy: 366, 4
+  size: 33, 58
+  orig: 46, 60
+  offset: 4, 1
+  index: -1
+meijin_00006
+  rotate: false
+  xy: 650, 322
+  size: 42, 59
+  orig: 46, 60
+  offset: 0, 1
+  index: -1
+meijin_00007
+  rotate: false
+  xy: 664, 444
+  size: 44, 59
+  orig: 46, 60
+  offset: 1, 1
+  index: -1
+meijin_00008
+  rotate: false
+  xy: 556, 29
+  size: 44, 59
+  orig: 46, 60
+  offset: 0, 1
+  index: -1
+meijin_00009
+  rotate: false
+  xy: 646, 261
+  size: 42, 59
+  orig: 46, 60
+  offset: 3, 1
+  index: -1
+meijin_00010
+  rotate: false
+  xy: 696, 384
+  size: 32, 58
+  orig: 46, 60
+  offset: 9, 1
+  index: -1
+meijin_00011
+  rotate: false
+  xy: 709, 614
+  size: 19, 56
+  orig: 46, 60
+  offset: 15, 2
+  index: -1
+meijin_00012
+  rotate: true
+  xy: 646, 233
+  size: 26, 58
+  orig: 46, 60
+  offset: 8, 1
+  index: -1
+meijin_00013
+  rotate: false
+  xy: 690, 261
+  size: 38, 59
+  orig: 46, 60
+  offset: 2, 1
+  index: -1
+meijin_00014
+  rotate: false
+  xy: 650, 383
+  size: 44, 59
+  orig: 46, 60
+  offset: 1, 1
+  index: -1
+right
+  rotate: true
+  xy: 290, 2
+  size: 35, 36
+  orig: 35, 36
+  offset: 0, 0
+  index: -1

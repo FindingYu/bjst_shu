@@ -1,0 +1,13 @@
+
+effect_guangling_di.png
+size: 197,194
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+di
+  rotate: false
+  xy: 2, 2
+  size: 193, 190
+  orig: 200, 200
+  offset: 0, 7
+  index: -1

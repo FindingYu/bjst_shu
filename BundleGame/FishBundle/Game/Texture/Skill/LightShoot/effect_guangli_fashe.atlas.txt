@@ -1,0 +1,125 @@
+
+effect_guangli_fashe.png
+size: 810,426
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a1
+  rotate: false
+  xy: 283, 30
+  size: 94, 94
+  orig: 94, 94
+  offset: 0, 0
+  index: -1
+a2
+  rotate: false
+  xy: 150, 13
+  size: 94, 94
+  orig: 94, 94
+  offset: 0, 0
+  index: -1
+b
+  rotate: true
+  xy: 420, 2
+  size: 123, 124
+  orig: 128, 128
+  offset: 3, 2
+  index: -1
+lizi1
+  rotate: true
+  xy: 682, 10
+  size: 133, 115
+  orig: 180, 180
+  offset: 27, 9
+  index: -1
+lizi11
+  rotate: true
+  xy: 681, 145
+  size: 136, 127
+  orig: 180, 180
+  offset: 24, 14
+  index: -1
+lizi13
+  rotate: false
+  xy: 167, 278
+  size: 153, 146
+  orig: 180, 180
+  offset: 14, 9
+  index: -1
+lizi15
+  rotate: false
+  xy: 322, 275
+  size: 150, 149
+  orig: 180, 180
+  offset: 12, 10
+  index: -1
+lizi17
+  rotate: false
+  xy: 628, 283
+  size: 148, 141
+  orig: 180, 180
+  offset: 20, 14
+  index: -1
+lizi19
+  rotate: false
+  xy: 2, 266
+  size: 163, 158
+  orig: 180, 180
+  offset: 10, 9
+  index: -1
+lizi21
+  rotate: false
+  xy: 2, 108
+  size: 146, 156
+  orig: 180, 180
+  offset: 14, 10
+  index: -1
+lizi23
+  rotate: true
+  xy: 474, 280
+  size: 144, 152
+  orig: 180, 180
+  offset: 16, 15
+  index: -1
+lizi25
+  rotate: true
+  xy: 548, 2
+  size: 136, 132
+  orig: 180, 180
+  offset: 24, 9
+  index: -1
+lizi3
+  rotate: false
+  xy: 420, 127
+  size: 126, 146
+  orig: 180, 180
+  offset: 30, 11
+  index: -1
+lizi5
+  rotate: false
+  xy: 283, 126
+  size: 135, 147
+  orig: 180, 180
+  offset: 28, 15
+  index: -1
+lizi7
+  rotate: false
+  xy: 150, 109
+  size: 131, 155
+  orig: 180, 180
+  offset: 27, 8
+  index: -1
+lizi9
+  rotate: true
+  xy: 548, 140
+  size: 138, 131
+  orig: 180, 180
+  offset: 21, 11
+  index: -1
+py
+  rotate: false
+  xy: 2, 37
+  size: 124, 69
+  orig: 124, 69
+  offset: 0, 0
+  index: -1

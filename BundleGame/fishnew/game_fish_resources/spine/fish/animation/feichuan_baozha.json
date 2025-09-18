@@ -1,0 +1,104 @@
+{
+"skeleton": { "hash": "UPpKKiCELBCvhduyOdY76do0SbM", "spine": "3.3.07", "width": 0, "height": 0, "images": "" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "ff", "parent": "root" }
+],
+"slots": [
+	{ "name": "Buyu_inside/luoxuanjiang/bz/zz_000", "bone": "ff", "attachment": "Buyu_inside/luoxuanjiang/bz/zz_036" },
+	{
+		"name": "Buyu_inside/luoxuanjiang/bz/zz_0",
+		"bone": "ff",
+		"color": "ffffff4a",
+		"attachment": "Buyu_inside/luoxuanjiang/bz/zz_036",
+		"blend": "additive"
+	}
+],
+"skins": {
+	"default": {
+		"Buyu_inside/luoxuanjiang/bz/zz_0": {
+			"Buyu_inside/luoxuanjiang/bz/zz_000": { "width": 350, "height": 350 },
+			"Buyu_inside/luoxuanjiang/bz/zz_006": { "width": 350, "height": 350 },
+			"Buyu_inside/luoxuanjiang/bz/zz_009": { "width": 350, "height": 350 },
+			"Buyu_inside/luoxuanjiang/bz/zz_015": { "width": 350, "height": 350 },
+			"Buyu_inside/luoxuanjiang/bz/zz_021": { "width": 350, "height": 350 },
+			"Buyu_inside/luoxuanjiang/bz/zz_024": { "width": 350, "height": 350 },
+			"Buyu_inside/luoxuanjiang/bz/zz_027": { "width": 350, "height": 350 },
+			"Buyu_inside/luoxuanjiang/bz/zz_033": { "width": 350, "height": 350 },
+			"Buyu_inside/luoxuanjiang/bz/zz_036": { "width": 450, "height": 450 }
+		},
+		"Buyu_inside/luoxuanjiang/bz/zz_000": {
+			"Buyu_inside/luoxuanjiang/bz/zz_000": { "width": 350, "height": 350 },
+			"Buyu_inside/luoxuanjiang/bz/zz_006": { "width": 350, "height": 350 },
+			"Buyu_inside/luoxuanjiang/bz/zz_009": { "width": 350, "height": 350 },
+			"Buyu_inside/luoxuanjiang/bz/zz_015": { "width": 350, "height": 350 },
+			"Buyu_inside/luoxuanjiang/bz/zz_021": { "width": 350, "height": 350 },
+			"Buyu_inside/luoxuanjiang/bz/zz_024": { "width": 350, "height": 350 },
+			"Buyu_inside/luoxuanjiang/bz/zz_027": { "width": 350, "height": 350 },
+			"Buyu_inside/luoxuanjiang/bz/zz_033": { "width": 350, "height": 350 },
+			"Buyu_inside/luoxuanjiang/bz/zz_036": { "width": 450, "height": 450 }
+		}
+	}
+},
+"animations": {
+	"animation": {
+		"slots": {
+			"Buyu_inside/luoxuanjiang/bz/zz_000": {
+				"color": [
+					{ "time": 0, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 0.4333, "color": "ffffffff" },
+					{ "time": 0.5333, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "time": 0, "name": "Buyu_inside/luoxuanjiang/bz/zz_000" },
+					{ "time": 0.0666, "name": "Buyu_inside/luoxuanjiang/bz/zz_006" },
+					{ "time": 0.1, "name": "Buyu_inside/luoxuanjiang/bz/zz_009" },
+					{ "time": 0.1666, "name": "Buyu_inside/luoxuanjiang/bz/zz_015" },
+					{ "time": 0.2, "name": "Buyu_inside/luoxuanjiang/bz/zz_021" },
+					{ "time": 0.2666, "name": "Buyu_inside/luoxuanjiang/bz/zz_024" },
+					{ "time": 0.3, "name": "Buyu_inside/luoxuanjiang/bz/zz_027" },
+					{ "time": 0.3666, "name": "Buyu_inside/luoxuanjiang/bz/zz_033" },
+					{ "time": 0.4333, "name": "Buyu_inside/luoxuanjiang/bz/zz_036" }
+				]
+			},
+			"Buyu_inside/luoxuanjiang/bz/zz_0": {
+				"color": [
+					{ "time": 0, "color": "ffffff15" },
+					{ "time": 0.1, "color": "ffffff4a" },
+					{ "time": 0.3, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "time": 0, "name": "Buyu_inside/luoxuanjiang/bz/zz_000" },
+					{ "time": 0.0666, "name": "Buyu_inside/luoxuanjiang/bz/zz_006" },
+					{ "time": 0.1, "name": "Buyu_inside/luoxuanjiang/bz/zz_009" },
+					{ "time": 0.1666, "name": "Buyu_inside/luoxuanjiang/bz/zz_015" },
+					{ "time": 0.2, "name": "Buyu_inside/luoxuanjiang/bz/zz_021" },
+					{ "time": 0.2666, "name": "Buyu_inside/luoxuanjiang/bz/zz_024" },
+					{ "time": 0.3, "name": "Buyu_inside/luoxuanjiang/bz/zz_027" },
+					{ "time": 0.3666, "name": "Buyu_inside/luoxuanjiang/bz/zz_033" },
+					{ "time": 0.4333, "name": "Buyu_inside/luoxuanjiang/bz/zz_036" },
+					{ "time": 0.5, "name": null }
+				]
+			}
+		},
+		"bones": {
+			"root": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.5333, "x": 0, "y": 0 }
+				]
+			},
+			"ff": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.4333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.4333, "x": 1, "y": 1 }
+				]
+			}
+		}
+	}
+}
+}

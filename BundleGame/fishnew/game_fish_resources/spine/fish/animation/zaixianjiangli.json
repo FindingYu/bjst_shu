@@ -1,0 +1,29 @@
+{
+"skeleton": { "hash": "LlAgS8jskk81X4I9tfZqn9MwPsU", "spine": "3.6.53", "width": 260, "height": 400 },
+"bones": [
+	{ "name": "root" }
+],
+"slots": [
+	{ "name": "zaixianjiangli/dk_000", "bone": "root", "attachment": "zaixianjiangli/dk_000", "blend": "additive" }
+],
+"skins": {
+	"default": {
+		"zaixianjiangli/dk_000": {
+			"zaixianjiangli/dk_000": { "width": 260, "height": 400 }
+		}
+	}
+},
+"animations": {
+	"animation": {
+		"slots": {
+			"zaixianjiangli/dk_000": {
+				"color": [
+					{ "time": 0, "color": "ffffff66" },
+					{ "time": 0.6667, "color": "ffffffff" },
+					{ "time": 1.3333, "color": "ffffff66" }
+				]
+			}
+		}
+	}
+}
+}

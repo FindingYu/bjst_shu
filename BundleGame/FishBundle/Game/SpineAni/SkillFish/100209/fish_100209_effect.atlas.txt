@@ -1,0 +1,118 @@
+
+fish_100209_effect.png
+size: 801,757
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baodian11
+  rotate: false
+  xy: 264, 223
+  size: 260, 260
+  orig: 260, 260
+  offset: 0, 0
+  index: -1
+baodian13
+  rotate: false
+  xy: 526, 233
+  size: 260, 260
+  orig: 260, 260
+  offset: 0, 0
+  index: -1
+baodian3
+  rotate: true
+  xy: 526, 5
+  size: 226, 231
+  orig: 260, 260
+  offset: 18, 14
+  index: -1
+baodian5
+  rotate: false
+  xy: 2, 223
+  size: 260, 260
+  orig: 260, 260
+  offset: 0, 0
+  index: -1
+baodian7
+  rotate: false
+  xy: 276, 495
+  size: 260, 260
+  orig: 260, 260
+  offset: 0, 0
+  index: -1
+baodian9
+  rotate: false
+  xy: 538, 495
+  size: 260, 260
+  orig: 260, 260
+  offset: 0, 0
+  index: -1
+glow
+  rotate: false
+  xy: 2, 8
+  size: 213, 213
+  orig: 256, 256
+  offset: 19, 21
+  index: -1
+l1
+  rotate: false
+  xy: 217, 87
+  size: 158, 68
+  orig: 180, 90
+  offset: 14, 0
+  index: -1
+l2
+  rotate: false
+  xy: 217, 157
+  size: 163, 64
+  orig: 180, 90
+  offset: 11, 9
+  index: -1
+l3
+  rotate: false
+  xy: 217, 30
+  size: 165, 55
+  orig: 180, 90
+  offset: 8, 18
+  index: -1
+l4
+  rotate: true
+  xy: 384, 53
+  size: 168, 46
+  orig: 180, 90
+  offset: 7, 26
+  index: -1
+l5
+  rotate: true
+  xy: 432, 52
+  size: 169, 41
+  orig: 180, 90
+  offset: 6, 37
+  index: -1
+l6
+  rotate: true
+  xy: 759, 58
+  size: 173, 40
+  orig: 180, 90
+  offset: 6, 42
+  index: -1
+l7
+  rotate: true
+  xy: 759, 2
+  size: 54, 27
+  orig: 180, 90
+  offset: 46, 49
+  index: -1
+l8
+  rotate: false
+  xy: 384, 30
+  size: 27, 21
+  orig: 180, 90
+  offset: 57, 58
+  index: -1
+q4
+  rotate: false
+  xy: 2, 485
+  size: 272, 270
+  orig: 512, 512
+  offset: 119, 120
+  index: -1

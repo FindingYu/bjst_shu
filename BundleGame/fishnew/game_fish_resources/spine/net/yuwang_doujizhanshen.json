@@ -1,0 +1,73 @@
+{
+"skeleton": { "hash": "FbYZjLpWFmmR42CLzejJ+PpPGoY", "spine": "3.6.53", "width": 280, "height": 280 },
+"bones": [
+	{ "name": "root", "scaleX": 0.8, "scaleY": 0.8 }
+],
+"slots": [
+	{ "name": "0000", "bone": "root", "attachment": "0007" },
+	{ "name": "0", "bone": "root", "attachment": "0007", "blend": "additive" }
+],
+"skins": {
+	"default": {
+		"0": {
+			"0000": { "width": 350, "height": 350 },
+			"0001": { "width": 350, "height": 350 },
+			"0002": { "width": 350, "height": 350 },
+			"0003": { "width": 350, "height": 350 },
+			"0004": { "width": 350, "height": 350 },
+			"0005": { "width": 350, "height": 350 },
+			"0006": { "width": 350, "height": 350 },
+			"0007": { "width": 350, "height": 350 }
+		},
+		"0000": {
+			"0000": { "width": 350, "height": 350 },
+			"0001": { "width": 350, "height": 350 },
+			"0002": { "width": 350, "height": 350 },
+			"0003": { "width": 350, "height": 350 },
+			"0004": { "width": 350, "height": 350 },
+			"0005": { "width": 350, "height": 350 },
+			"0006": { "width": 350, "height": 350 },
+			"0007": { "width": 350, "height": 350 }
+		}
+	}
+},
+"animations": {
+	"animation": {
+		"slots": {
+			"0": {
+				"color": [
+					{ "time": 0, "color": "ffffff00" },
+					{ "time": 0.1667, "color": "ffffff70" },
+					{ "time": 0.6, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "time": 0, "name": null },
+					{ "time": 0.0667, "name": "0000" },
+					{ "time": 0.1333, "name": "0001" },
+					{ "time": 0.2, "name": "0002" },
+					{ "time": 0.2667, "name": "0003" },
+					{ "time": 0.3333, "name": "0004" },
+					{ "time": 0.4, "name": "0005" },
+					{ "time": 0.4667, "name": "0006" },
+					{ "time": 0.5333, "name": "0007" },
+					{ "time": 0.6, "name": null }
+				]
+			},
+			"0000": {
+				"attachment": [
+					{ "time": 0, "name": null },
+					{ "time": 0.0667, "name": "0000" },
+					{ "time": 0.1333, "name": "0001" },
+					{ "time": 0.2, "name": "0002" },
+					{ "time": 0.2667, "name": "0003" },
+					{ "time": 0.3333, "name": "0004" },
+					{ "time": 0.4, "name": "0005" },
+					{ "time": 0.4667, "name": "0006" },
+					{ "time": 0.5333, "name": "0007" },
+					{ "time": 0.6, "name": null }
+				]
+			}
+		}
+	}
+}
+}

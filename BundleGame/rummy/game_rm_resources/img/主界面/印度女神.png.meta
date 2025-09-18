@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "1048d7a5-0a50-4fae-b23a-4d702d131298",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 195,
+  "height": 184,
+  "platformSettings": {},
+  "subMetas": {
+    "印度女神": {
+      "ver": "1.0.4",
+      "uuid": "0f7a5339-9114-4609-b2ff-3215c81906a8",
+      "rawTextureUuid": "1048d7a5-0a50-4fae-b23a-4d702d131298",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -3.5,
+      "offsetY": 5,
+      "trimX": 1,
+      "trimY": 5,
+      "width": 186,
+      "height": 164,
+      "rawWidth": 195,
+      "rawHeight": 184,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

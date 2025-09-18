@@ -1,0 +1,2539 @@
+package proto;
+
+// 获取充值兑换记录
+message C2SExchangeRecord { // RecordExchange
+    optional int32 type                     = 1;                        // 类型 1-充值 2-兑换
+}
+message S2CExchangeRecord {
+    optional int32 type                     = 1;                        // 类型 1-充值 2-兑换
+    repeated ExchangeRecord exchanges       = 2;                        // 兑换记录
+    repeated OrderRecord orders             = 3;                        // 充值记录
+}
+
+message ExchangeRecord {
+    optional int32 playerId                 = 1;                        // 玩家Id
+    optional string transId                 = 2;                        // 订单id
+    optional int32 payNum                   = 3;                        // 支付金额
+    optional int32 rewardNum                = 4;                        // 提现金额
+    optional int64 createTime               = 5;                        // 记录时间
+    optional int32 state                    = 6;                        // 状态 0-正在处理 1-成功 2-审核中 -1-失败
+    optional string message                 = 7;                        // 原因
+}
+
+message OrderRecord {
+    optional int32 playerId                 = 1;                        // 玩家Id
+    optional string transId                 = 2;                        // 订单id
+    optional int32 type                     = 3;                        // 通道类型 3-个人银行 4-扫码 5-momo 6-直连 7-zalo 8-vtpay 9-点卡
+    optional int32 payNum                   = 4;                        // 支付金额
+    optional int32 rewardNum                = 5;                        // 到账金额
+    optional int64 createTime               = 6;                        // 记录时间
+    optional int32 state                    = 7;                        // 状态 0-正在支付 1-成功
+}
+
+// 签到活动
+message C2SActiveLogin { // ActiveLogin
+    optional int32 type                     = 1[default=0];            // 类型 0-获取数据 1-签到
+}
+message S2CActiveLogin {
+    optional int32 type                     = 1;                        // 类型 0-获取数据 1-签到
+    optional int32 curDay                   = 2;                        // 当前天数
+    optional int32 sign                     = 3;                        // 是否签到 0-否 1-是
+    repeated RewardInfo reward              = 4;                        // 奖品数据
+}
+
+// 每日礼包
+message C2SActiveDailyGift { // ActiveDailyGift
+    optional int32 type                     = 1[default=0];            // 类型 0-获取数据 1-领取奖励
+    optional int32 id                       = 2;                       // 任务id
+}
+message S2CActiveDailyGift {
+    optional int32 type                     = 1;                        // 类型 0-获取数据 1-领取奖励
+    optional int32 id                       = 2;                        // 任务id
+    repeated TaskData data                  = 3;                        // 任务列表
+    repeated RewardInfo reward              = 4;                        // 奖品数据
+}
+
+
+
+// 创建房间
+message C2SChessCreateRoom { // proto=ChessCreateRoom
+     required ChessSetting setting                  = 1;                        // 游戏设置
+     required ChessOption option                    = 2;                        // 开房选项
+}
+message S2CChessCreateRoom {
+    optional int32 roomId                           = 1[default=0];             // 房间Id
+}
+
+// 进入房间
+message C2SChessEnterRoom { // proto=ChessEnterRoom
+    optional int32 roomId                           = 1[default=0];             // 房间Id >0-自己选房间 <0 排除房间Id
+    optional int32 gameType                         = 2[default=0];             // 游戏类型
+    optional int32 playType                         = 3[default=0];             // 玩法类型
+    optional int64 goldCarry                        = 4[default=0];             // 携带金币
+}
+message S2CChessEnterRoom {
+    optional RoomInfo roomInfo                      = 1;                        // 房间信息
+}
+
+// 同步棋牌房间
+message C2SChessSyncRoom { // proto= ChessSyncRoom
+}
+message S2CChessSyncRoom {
+    optional ChessSetting setting                   = 2;                        // 桌子设置
+    optional ChessOption option                     = 3;                        // 开房选项
+    optional ChessDeskInfo deskInfo                 = 4;                        // 桌子数据
+    repeated ChessPlayerInfo players                = 5;                        // 玩家列表
+}
+
+// 通知其他玩家有玩家加入
+message S2CChessEnterNotice { // proto=ChessEnterNotice
+     optional ChessPlayerInfo playerInfo            = 1;                        // 加入房间的玩家信息
+}
+
+// 玩家同步状态
+message C2SChessSyncState { // proto=ChessSyncState
+    optional int32 state                            = 1[default=0];             // 状态 0-在线 1-离线 2-忙碌
+}
+message S2CChessSyncState {
+    optional int32 playerId                         = 1;                        // 玩家Id
+    optional int32 state                            = 2;                        // 状态 0-在线 1-离线 2-忙碌
+    optional int64 offlineTime                      = 3;                        // 离线时间
+}
+
+// 离开房间
+message C2SChessQuitRoom { // proto=ChessQuitRoom
+    optional int32 playerId                         = 1[default=0];             // 离开玩家Id 0-自己 >0 踢人玩家Id
+}
+message S2CChessQuitRoom {
+    required int32 roomId                           = 1;                        // 房间id
+    required int32 playerId                         = 2;                        // 玩家ID
+    optional int32 reason                           = 3[default=0];             // 离开原因 0-自己离开 1-系统维护 2-长时间挂机 3-破产 4-换桌 5-被踢出 6-游戏结束 7-长时间未操作 8-金币过多 9-比赛
+}
+
+// 玩家准备
+message C2SChessReady { // proto=ChessReady
+    optional int32 readyState                       = 1[default=1];             // 准备状态 0-不准备 1-准备
+}
+message S2CChessReady {
+    optional int32 playerId                         = 1;                        // 玩家Id
+    optional int32 readyState                       = 2;                        // 准备状态 0-不准备 1-准备
+}
+
+// 玩家增加携带金币
+message C2SChessGoldCarry { // proto=ChessGoldCarry
+    optional int64 goldCarry                        = 1;                        // 携带金币
+}
+message S2CChessGoldCarry {
+    optional int32 playerId                         = 1;                        // 玩家Id
+    optional int64 goldCarry                        = 2;                        // 携带金币
+}
+
+// 玩家抢庄
+message C2SChessGrabBank { // proto=ChessGrabBank
+    optional int32 grabMulti                        = 1[default=0];             // 抢庄倍数 0-不抢 >0 抢庄倍数
+}
+message S2CChessGrabBank {
+    optional int32 playerId                         = 1;                        // 玩家Id
+    optional int32 grabMulti                        = 2;                        // 抢庄倍数 0-不抢 >0 抢庄倍数
+}
+
+// 玩家押注
+message C2SChessBet { // proto=ChessBet
+    optional int64 betNum                           = 1[default=0];             // 投注数量 -1-弃牌 0-过牌 >0 投注数量
+}
+message S2CChessBet {
+    optional int32 playerId                         = 1;                        // 玩家Id
+    optional int64 betNum                           = 2;                        // 投注数量 -1-弃牌 0-过牌 >0 投注数量
+    optional int32 type                             = 3;                        // 类型 1-跟注 2-加注
+}
+
+// 玩家出牌
+message C2SChessOutCard { // proto=ChessOutCard
+    repeated CardInfo outCards                      = 1;                        // 出牌列表
+    optional int32 type                             = 2;                        // 类型
+}
+message S2CChessOutCard {
+    optional int32 playerId                         = 1;                        // 玩家Id
+    repeated CardInfo outCards                      = 2;                        // 出牌列表
+    optional CardType cardType                      = 3;                        // 牌型
+    optional int32 type                             = 4;                        // 类型
+}
+
+// 玩家看手牌
+message C2SChessShowCard { // proto=ChessShowCard
+    optional int32 isShow                           = 1;                        // 是否展示 0-否 1-是
+}
+message S2CChessShowCard {
+    optional int32 playerId                         = 1;                        // 玩家Id
+    optional int32 isShow                           = 2;                        // 是否展示 0-否 1-是
+
+}
+
+// TeenPatti桌子数据
+message TeenPattiDeskInfo {
+    optional int64 bigBetNum                        = 1;                        // 最大押注数量
+    optional int64 totalBetNum                      = 2;                        // 总押注金额
+    optional int32 bankerSeat                       = 3;                        // 庄家的座位号
+}
+
+// teenPatti玩家数据
+message TeenPattiPlayerInfo {
+    optional int64 betNum                           = 1;                        // 押注数量
+    optional int64 totalBetNum                      = 2;                        // 总押注数量
+    optional int32 fightId                          = 3;                        // 请求比牌玩家id
+    optional CardType bigType                       = 4;                        // 玩家牌型
+}
+
+// 玩家打赏
+message C2SChessGiveReward { // proto=ChessGiveReward
+    optional int32 playerId                         = 4[default=0];             // 玩家Id 0-自己
+}
+message S2CChessGiveReward {
+    optional int32 playerId                         = 1;                        // 玩家Id
+    optional int64 giveNum                          = 2;                        // 打赏金额
+}
+
+// 玩家托管
+message C2SChessTrust { // proto=ChessTrust
+    optional int32 isTrust                          = 1[default=0];             // 托管状态 0-取消托管 1-托管
+}
+message S2CChessTrust {
+    optional int32 playerId                         = 1;                        // 玩家Id
+    optional int32 isTrust                          = 2;                        // 托管状态 0-取消托管 1-托管
+}
+
+// 换桌
+message C2SChessChangeRoom { // proto=ChessChangeRoom
+    optional int32 type                             = 1[default=0];             // 类型 0-正常换房
+    optional int32 gameType                         = 2[default=0];             // 游戏类型
+    optional int32 playType                         = 3[default=0];             // 玩法类型
+}
+message S2CChessChangeRoom {
+    optional int32 type                             = 1;                        // 类型 0-正常换房
+    optional RoomInfo roomInfo                      = 2;                        // 房间信息
+}
+
+// 房间数据变化
+message S2CChessRoomChange { // proto=ChessRoomChanger
+    // ChessGameStart              = 5100;         // 游戏开始
+    // ChessRoundEnd               = 5101;         // 游戏回合结束
+    // ChessGameEnd                = 5102;         // 游戏结束
+    // ChessGameTurn               = 5103;         // 游戏下一回合
+    optional int32 protoId                          = 1;                        // 变化的协议
+    optional ChessDeskChange changeDesk             = 2;                        // 桌子变化数据
+    repeated ChessPlayerChange changePlayer         = 3;                        // 玩家变化数据
+}
+
+// 游戏记录
+message C2SRecordRoom { // RecordRoom
+    optional string state                   = 1;                        // 状态 空-所有 -1-取消 0-未完成 1-已完成
+    optional string gameType                = 2;                        // 游戏类型 slots fish
+    optional string platform                = 3;                        // vn888 JDB
+    optional string startDate               = 4;                        // 开始日期 2025-09-10
+    optional string endDate                 = 5;                        // 结束日期
+    optional int32 page                     = 6;                        // 页数 0-第一页
+}
+message S2CRecordRoom {
+    optional string state                   = 1;                        // 状态 空-所有 -1-取消 0-未完成 1-已完成
+    optional string gameType                = 2;                        // 游戏类型 slots fish
+    optional string platform                = 3;                        // vn888 JDB
+    optional string startDate               = 4;                        // 开始日期
+    optional string endDate                 = 5;                        // 结束日期
+    optional int32 page                     = 6;                        // 页数 0-第一页
+    repeated RecordRoomInfo record          = 7;                        // 押注记录
+}
+
+message RecordRoomInfo {
+    optional string round                   = 2;                        // 唯一id
+    optional string gameType                = 3;                        // 游戏类型 slots fish
+    optional string platform                = 4;                        // 平台 vn888 JDB PG
+    optional string gameId                  = 6;                        // 游戏id
+    optional int32 state                    = 7;                        // 状态 -1-取消 0-未完成 1-完成
+    optional string currency                = 8;                        // 货币名称
+    optional int64 betAmount                = 9;                        // 押注金额
+    optional int64 validAmount              = 10;                       // 有效押注金额
+    optional int64 winLoseAmount            = 11;                       // 派彩金额
+    optional int64 time                     = 12;                       // 结算时间
+}
+
+// 游戏报表
+message C2SRecordReport { // RecordReport
+    optional string gameType                = 1;                        // 游戏类型 slots fish
+    optional string platform                = 2;                        // vn888 JDB
+    optional string startDate               = 3;                        // 开始日期
+    optional string endDate                 = 4;                        // 结束日期
+    optional int32 page                     = 5;                        // 页数 0-第一页
+}
+
+message S2CRecordReport {
+    optional string gameType                = 1;                        // 游戏类型 slots fish
+    optional string platform                = 2;                        // vn888 JDB
+    optional string startDate               = 3;                        // 开始日期
+    optional string endDate                 = 4;                        // 结束日期
+    optional int32 page                     = 5;                        // 页数 0-第一页
+    repeated ReportRoomInfo report          = 6;                        // 战报记录
+}
+
+message ReportRoomInfo {
+    optional string dateTeg                 = 1;                        // 日期
+    optional string gameType                = 3;                        // 游戏类型 slots fish
+    optional string platform                = 4;                        // 平台 vn888 JDB PG
+    optional string gameId                  = 5;                        // 游戏id
+    optional string currency                = 6;                        // 货币名称
+    optional int64 betAmount                = 7;                        // 押注金额
+    optional int64 validAmount              = 8;                        // 有效押注金额
+    optional int64 winLoseAmount            = 9;                        // 派彩金额
+    optional int32 betCount                 = 10;                       // 押注次数
+}
+
+// 支付订单记录
+message C2SRecordOrder { // RecordOrder
+    optional string startDate               = 1;                        // 开始日期
+    optional string endDate                 = 2;                        // 结束日期
+    optional string type                    = 3;                        // 通道类型
+    optional string state                   = 4;                        // 支付状态 0-正在支付 1-成功
+    optional int32 page                     = 5;                        // 页数
+}
+message S2CRecordOrder {
+    optional string startDate               = 1;                        // 开始日期
+    optional string endDate                 = 2;                        // 结束日期
+    optional string type                    = 3;                        // 通道类型
+    optional string state                   = 4;                        // 支付状态 0-正在支付 1-成功
+    optional int32 page                     = 5;                        // 页数
+    repeated OrderRecord record             = 6;                        // 充值记录
+}
+
+// 提现记录
+message C2SRecordExchange { // RecordExchange2
+    optional string startDate               = 1;                        // 开始日期
+    optional string endDate                 = 2;                        // 结束日期
+    optional int32 page                     = 3;                        // 页数
+}
+message S2CRecordExchange {
+    optional string startDate               = 1;                        // 开始日期
+    optional string endDate                 = 2;                        // 结束日期
+    optional int32 page                     = 3;                        // 页数
+    repeated ExchangeRecord record          = 4;                        // 兑换记录
+}
+
+
+
+// 随机奖励
+message S2CChessRollReward { // proto=ChessRollReward
+    optional int32 type                             = 1;                        // 类型 1-展示 2-发放
+    optional int32 playType                         = 2;                        // 玩法类型
+    optional RewardInfo reward                      = 3;                        // 奖品
+    optional int32 rank                             = 4;                        // 名次
+}
+
+// 房间内人数
+message C2SRecordPlayerNum { // RecordPlayerNum
+    optional int32 gameType                 = 1;                        // 游戏类型
+}
+message S2CRecordPlayerNum {
+    repeated PlayerNumInfo playerNums       = 1;                        // 房间内人数列表
+}
+message PlayerNumInfo {
+    optional int32 gameType                 = 1;                        // 游戏类型
+    optional int32 playType                 = 2;                        // 玩法类型
+    optional int32 playerNum                = 3;                        // 玩家人数
+}
+
+// 桌子数据
+message ChessDeskInfo {
+    optional int32 roundNum                         = 1;                        // 当前局数
+    optional int32 phase                            = 2;                        // 当前阶段 1-等待加入 2-游戏前阶段 3-回合阶段 4-结算阶段 5-游戏结束 6-展示阶段 7-比牌阶段 8-游戏倒计时
+    optional int32 turnId                           = 3;                        // 回合玩家Id
+    optional int32 firstId                          = 4;                        // 庄家Id
+    optional int32 stepNum                          = 5;                        // 当前步数
+    optional int32 serial                           = 6;                        // 当前流水号
+    optional int64 turnTime                         = 7;                        // 本轮时间
+    optional int64 createTime                       = 8;                        // 创建时间
+    optional int64 lastWinId                        = 9;                        // 上轮胜者
+
+    repeated CardInfo bottomCards                   = 51;                       // 底牌
+    repeated CardInfo remainCards                   = 52;                       // 留牌
+    repeated ScoreResult scoreResult                = 53;                       // 上一局结果
+
+    optional YNPDKDeskInfo ynPDKDeskInfo            = 100;                      // 越南跑得快桌子数据
+    optional TexasDeskInfo texasDeskInfo            = 101;                      // 德州桌子数据
+    optional TeenPattiDeskInfo teenPattiDeskInfo    = 102;                      // TeenPatti桌子数据
+}
+
+// 越南跑得快桌子数据
+message YNPDKDeskInfo {
+    optional int32 biggestId                        = 1;                        // 最大牌玩家Id
+    optional CardType biggestType                   = 2;                        // 最大玩家牌型
+}
+
+// 德州桌子数据
+message TexasDeskInfo {
+    optional int32 stage                            = 1;                        // 当前轮数 1-4轮下注
+    optional int64 bigBetNum                        = 2;                        // 最大押注数量
+    optional int64 totalBetNum                      = 3;                        // 总押注金额
+    optional int32 bankerSeat                       = 4;                        // 庄家的座位号
+    optional int32 bind                             = 5;                        // 盲注大小
+    optional RewardInfo reward                      = 6;                        // 奖品
+}
+
+// 玩家数据
+message ChessPlayerInfo {
+    optional PlayerIcon playerIcon                  = 1;                        // 玩家头像信息
+    optional int64 gold                             = 4;                        // 玩家货币数量
+    optional int32 seat                             = 5;                        // 玩家座位号
+    optional int64 goldCarry                        = 6;                        // 携带货币
+    optional int64 totalMoney                       = 7;                        // 总输赢
+    optional int32 state                            = 8;                        // 状态 0-默认 1-已准备 2-游戏中 3-弃牌 4-全压 5-比牌失败
+    optional int32 syncState                        = 9;                        // 同步状态 0-在线 1-离线 2-忙碌
+    optional int64 offlineTime                      = 10;                       // 离线时间
+    optional int32 isTrust                          = 11;                       // 是否托管 0-否 1-是
+    optional int32 isShow                           = 12;                       // 是否展示牌 -1-闷牌 0-否 1-是
+    optional bool isReboot                          = 14;                       // 是否机器人
+
+    optional int32 outCardTimes                     = 50;                       // 出牌次数
+    repeated CardInfo handCards                     = 51;                       // 玩家手牌列表
+    repeated CardInfo outCards                      = 52;                       // 玩家出牌列表
+    repeated CardListInfo historyCards              = 53;                       // 玩家历史出牌信息
+
+    optional TexasPlayerInfo texasPlayerInfo        = 101;                      // 德州玩家数据
+    optional TeenPattiPlayerInfo tpPlayerInfo       = 102;                      // teenPatti玩家数据
+}
+
+// 德州玩家数据
+message TexasPlayerInfo {
+    optional int64 betNum                           = 1;                        // 押注数量
+    optional int64 stageBetNum                      = 2;                        // 本轮押注数量
+    optional CardType bigType                       = 3;                        // 玩家最大牌型
+    optional int32 select                           = 4;                        // 是否选择 0-未选择
+    optional int32 operateType                      = 5;                        // 操作类型 0-弃牌 1-过牌 2-跟注 3-加注 4-全押
+    optional int32 winStreak                        = 6;                        // 连胜次数
+    optional int32 roundTotal                       = 7;                        // 历史累计轮数
+}
+
+// 游戏开房选项
+message ChessOption {
+    optional int32 optionType                       = 1;                        // 开房类型 0-系统 1-自己 2-AA 3-大赢家
+    optional int32 groupType                        = 2;                        // 群组类型 0-普通
+    optional int32 ownerId                          = 3;                        // 房主Id
+    optional int32 imRoomId                         = 4[default=0];             // 语音聊天室Id
+}
+// 游戏设置
+message ChessSetting {
+    required int32 gameType                         = 1;                        // 游戏类型
+    required int32 playType                         = 2;                        // 玩法类型
+    required int32 playerNum                        = 3;                        // 玩家人数
+    optional int32 inningNum                        = 4[default=1];             // 总局数
+    optional int32 multi                            = 5[default=1];             // 游戏倍数
+    optional int32 trust                            = 6[default=0];             // 是否托管 0-否 >0 托管等待时间
+    optional int32 goldMin                          = 7[default=0];             // 最低买入金币
+    optional int32 goldMax                          = 8[default=0];             // 金币上限
+    optional int32 limit                            = 9[default=0];             // 限制数
+    optional int32 pump                             = 10[default=0];            // 房间手续费
+    optional int32 pool                             = 11[default=0];            // 奖池
+    optional int32 startTime                        = 12[default=0];            // 开始倒计时
+    optional int32 limitTimes                       = 13[default=0];            // 限制次数
+    optional int32 rechargeTime                     = 14[default=0];            // 充值时间
+}
+
+// 比牌信息
+message FightInfo {
+    optional int32 playerId                         = 1;                        // 玩家Id
+    optional CardType cardType                      = 2;                        // 牌型
+    optional int32 result                           = 3;                        // 结果 0-输 1-赢
+}
+
+// 玩家比牌
+message C2SChessFighting { // proto=ChessFighting
+    optional int32 type                             = 1;                        // 类型 1-发起 2-同意 3-拒绝
+}
+message S2CChessFighting {
+    optional int32 type                             = 1;                        // 类型 0-自动 1-发起 2-同意 3-拒绝
+    optional int32 playerId                         = 2;                        // 发起玩家id 0-系统自动
+    optional int32 fightId                          = 3;                        // 比牌玩家id
+    repeated FightInfo fightInfo                    = 4;                        // 比牌结果
+    optional int64 betNum                           = 5;                        // 投注数量
+}
+
+// 牌列表信息
+message CardListInfo {
+    repeated CardInfo cards                         = 1;                        // 牌列表信息
+    optional int32 type                             = 2;                        // 牌组类型
+}
+
+// 牌的信息
+message CardInfo {
+    optional int32 point                            = 1[default=0];             // 点数
+    optional int32 suit                             = 2[default=0];             // 花色
+    optional int32 from                             = 3[default=0];             // 牌的来源 0-底牌 >0-玩家Id
+}
+
+// 牌的类型
+message CardType {
+    optional int32 type                             = 1[default=0];             // 类型
+    optional int32 weight                           = 2[default=0];             // 权重
+    optional int32 lianNum                          = 3[default=1];             // 连对数
+    repeated CardInfo cards                         = 4;                        // 牌列表
+}
+
+// 游戏桌子变化
+message ChessDeskChange {
+    repeated string index                           = 1;                        // 变化的索引号
+    repeated string subIndex                        = 2;                        // 变化玩法子项的索引号
+    optional ChessDeskInfo deskInfo                 = 3;                        // 变化索引的值
+    optional string subName                         = 4;                        // sub子项名字
+}
+
+// 桌子玩家变化
+message ChessPlayerChange {
+    optional int32 playerId                         = 1;                        // 玩家Id
+    repeated string index                           = 2;                        // 变化的索引号
+    repeated string subIndex                        = 3;                        // 变化玩法子项的索引号
+    optional ChessPlayerInfo playerInfo             = 4;                        // 变化索引的值
+    optional string subName                         = 5;                        // sub子项名字
+}
+
+// 玩家得分详情
+message ScoreDetail {
+    optional int32 type                             = 1;                        // 参数
+    optional int64 score                            = 2;                        // 分数
+}
+
+// 得分结果
+message ScoreResult {
+    optional int32 playerId                         = 1;                        // 玩家Id
+    optional int64 totalScore                       = 2;                        // 总分数
+    optional CardType cardType                      = 3;                        // 玩家牌型
+    repeated CardInfo handCards                     = 4;                        // 手牌
+    repeated ScoreDetail detail                     = 5;                        // 得分详情
+    optional int32 isShow                           = 6;                        // 是否展示手牌
+    optional int64 showScore                        = 7;                        // 展示分数
+    repeated CardListInfo groupCards                = 8;                        // 牌组
+}
+
+// 回放记录
+message PlayBackRecord {
+    optional int32 roomId                           = 1;                        // 房间号
+    optional int32 roundNum                         = 2;                        // 当前局数
+    optional string playBackNo                      = 3;                        // 回放码
+    optional int64 createTime                       = 4;                        // 记录时间
+    optional ChessSetting setting                   = 5;                        // 桌子设置
+    optional ChessOption option                     = 6;                        // 开房选项
+    optional ChessDeskInfo deskInfo                 = 7;                        // 桌子数据
+    repeated PlayBackStep step                      = 8;                        // 回放步数
+}
+
+// 回放步数
+message PlayBackStep {
+    optional int32 stepNum                          = 1;                        // 步数
+    repeated PlayBackData data                      = 2;                        // 回放数据列表
+}
+
+// 回放数据
+message PlayBackData {
+    optional int32 protoCode                        = 1;                        // 协议号
+    optional int64 recordTime                       = 2;                        // 协议发送时间
+    optional bytes data                             = 3;                        // 回放数据
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+enum RoomState {
+    WaitJoin                                        = 1;                        // 等待加入
+    GamePreTurn                                     = 2;                        // 回合开始前准备阶段
+    GameTurn                                        = 3;                        // 回合阶段
+    RoundReport                                     = 4;                        // 回合结算
+    GameEnd                                         = 5;                        // 游戏结束
+    GameShow                                        = 6;                        // 展示阶段
+    GameFight                                       = 7;                        // 比牌阶段
+    WaitGame                                        = 8;                        // 游戏倒计时
+    WaitRecharge                                    = 9;                        // 等待充值
+}
+
+// 扑克牌花色
+enum PokeSuit {
+    Diamond                                         = 1;                        // 方块
+    Club                                            = 2;                        // 梅花
+    Heart                                           = 3;                        // 红桃
+    Spade                                           = 4;                        // 黑桃
+}
+
+enum TexasType {
+    OffSuit                                         = 1;                        // 杂牌
+    Pair                                            = 2;                        // 一对
+    PairTwo                                         = 3;                        // 二对
+    Three                                           = 4;                        // 三条
+    Straight                                        = 5;                        // 顺子
+    Suited                                          = 6;                        // 同花
+    FullHouse                                       = 7;                        // 葫芦
+    Four                                            = 8;                        // 四条
+    StraightFlush                                   = 9;                        // 同花顺
+    RoyalFlush                                      = 10;                       // 皇家同花顺
+}
+
+
+
+
+
+
+
+
+
+ 
+
+message C2SBeat {
+}
+message S2CBeat {
+    required int64 serverTime   = 1;	        // 返回系统时间
+}
+
+enum ProtoCodeMsg {
+    // 公共协议
+    HeartBeat                   = 1001;         // 心跳
+
+    // 用户中心
+    UserLogin                   = 1003;         // 玩家登陆
+    UserRepeatedLogin           = 1004;         // 玩家被顶号
+    UserModifyPlayerIcon        = 1005;         // 修改玩家头像
+    UserGetPlayerInfo           = 1007;         // 获取玩家信息
+    UserMarqueeNotice           = 1009;         // 走马灯通知
+    UserGMTool                  = 1011;         // GM工具
+    UserGetItemList             = 1013;         // 获取玩家道具列表
+    UserUseItem                 = 1014;         // 玩家使用物品
+    UserBuyItem                 = 1015;         // 玩家购买物品
+    UserPlayerBankrupt          = 1016;         // 玩家破产补助
+    UserPlayerSign              = 1017;         // 玩家签到
+    UserUseBox                  = 1019;         // 玩家使用宝箱
+    UserBindAccount             = 1021;         // 玩家绑定账号
+    UserPlayerShop              = 1022;         // 玩家商店
+    UserPlayerEmail             = 1024;         // 玩家邮件
+    UserCurrentItem             = 1029;         // 玩家当前炮台翅膀变化
+    UserPlayerShare             = 1030;         // 玩家分享
+    UserItemCompose             = 1031;         // 玩家物品合成
+    UserPlayerSet               = 1035;         // 玩家设置
+    UserCheckRoom               = 1036;         // 检测房间可加入
+    UserNoticeGift              = 1037;         // 通知礼包
+    UserMatchRoom               = 1038;         // 玩家匹配房间
+    UserLogout                  = 1039;         // 玩家注销
+    UserPlayerInvite            = 1040;         // 玩家邀请
+    UserPlayerState             = 1041;         // 玩家状态变化
+    UserInviteList              = 1042;         // 玩家邀请列表
+    UserInviteReward            = 1043;         // 玩家累计邀请奖励
+    UserGoldVault               = 1044;         // 玩家保险箱
+    UserGoldVaultRecord         = 1045;         // 玩家保险箱记录
+    UserConfirmPay              = 1052;         // 补单
+    UserPlayerTransfer          = 1053;         // 玩家转账交易
+    UserPlayerProfile           = 1054;         // 玩家个人信息
+    RecordTransfer              = 2309;         // 转账记录
+    ActiveInviteReward          = 2209;
+    ActiveRound                 = 2210;         // 充值转盘活动
+    
+    // 其他相关协议
+    PlayerItemChange            = 2001;         // 玩家道具变化
+    GetExchangeRecord           = 2216;         // 兑换记录
+    RankList                    = 2303;         // 排行榜列表
+
+    BetKuaiSan                  = 2401;         // 快三投注
+    BetKuaiSanDetail            = 2402;         // 快三投注记录
+    BetKuaiSanOpen              = 2403;         // 快三开奖记录
+    BetKuaiSanOpenNotice        = 2404;         // 快三开奖通知
+
+    FriendApply                 = 2501;         // 好友申请
+    FriendRelation              = 2502;         // 好友关系
+    FriendChatList              = 2503;         // 好友聊天记录
+    FriendChatSend              = 2504;         // 好友发送聊天
+    FriendForbidInvite          = 2505;         // 好友禁止邀请
+    FriendChatGift              = 2506;         // 好友聊天福袋
+
+    // 小游戏相关协议
+    MiniEnterRoom               = 3001;         // 进入房间
+    MiniCrashGet                = 3002;         // 火箭坠毁获取数据
+    MiniCrashBet                = 3003;         // 火箭坠毁押注
+    MiniCrashGreat              = 3004;         // 火箭坠毁彩池
+    MiniSlotBet                 = 3005;         // Slot押注
+    MiniSlotGet                 = 3006;         // Slot获取数据进入房间
+    MiniQuitRoom                = 3007;         // 离开房间
+    MiniBigSmallBet             = 3008;         // 大小游戏
+    MiniShaiZiBet               = 3014;         // 骰子
+
+    RocketProRoom             = 3015;         // 火箭游戏
+    
+    // 棋牌相关协议
+    ChessCreateRoom             = 5000;         // 创建房间
+    ChessEnterRoom              = 5001;         // 进入房间1
+    ChessQuitRoom               = 5002;         // 离开房间1
+    ChessEnterNotice            = 5003;         // 其他玩家加入通知1
+    ChessRoomChanger            = 5004;         // 房间数据变化1
+    ChessSyncState              = 5005;         // 玩家状态1
+    ChessReady                  = 5006;         // 玩家准备1
+    ChessGrabBank               = 5007;         // 玩家抢庄
+    ChessOutCard                = 5008;         // 玩家出牌1
+    ChessPlayerBet              = 5009;         // 玩家押注
+    ChessSyncRoom               = 5010;         // 同步棋牌房间1
+    ChessBet                    = 5011;         // 玩家投注
+    ChessGoldCarry              = 5012;         // 增加携带金币1
+    ChessShowCard               = 5013;         // 玩家展示手牌
+    ChessGiveReward             = 5014;         // 玩家打赏
+    ChessRollReward             = 5015;         // 随机奖励
+    ChessTrust                  = 5016;         // 玩家托管
+    ChessChangeRoom             = 5017;         // 玩家换桌1
+
+    ChessGameStart              = 5100;         // 游戏开始1
+    ChessRoundEnd               = 5101;         // 游戏回合结束1
+    ChessGameEnd                = 5102;         // 游戏结束1
+    ChessGameTurn               = 5103;         // 游戏下一回合1
+
+    // 捕鱼相关协议
+    FishEnterRoom               = 6001;         // 进入房间
+    FishQuitRoom                = 6002;         // 离开房间
+    FishSyncRoom                = 6003;         // 同步房间
+    FishChangeMulti             = 6004;         // 更换炮倍
+    FishShootBullet             = 6005;         // 发射子弹
+    FishHitFish                 = 6006;         // 子弹击中鱼
+    FishNewNotice               = 6007;         // 产生新鱼通知
+    FishChangeMapNotice         = 6008;         // 切换地图通知
+    FishDeadNotice              = 6009;         // 鱼死亡通知
+    FishUselessBullet           = 6010;         // 同步无用子弹
+    FishEnterNotice             = 6011;         // 玩家进入房间通知
+    FishSyncState               = 6012;         // 同步玩家状态
+    FishUseFrozen               = 6013;         // 玩家使用冰冻
+    FishUseLock                 = 6014;         // 玩家使用锁定
+    FishUseFrenzy               = 6015;         // 玩家使用狂暴
+    FishUseSummon               = 6016;         // 玩家使用召唤
+    FishUseBomb                 = 6017;         // 玩家使用核弹
+    FishWarningNotice           = 6019;         // 鱼来了通知
+    FishHighMulti               = 6020;         // 高倍提示通知
+    FishSkillFishHit            = 6021;         // 功能鱼击中鱼
+    FishUseSkillFish            = 6023;         // 玩家使用功能鱼(比如 钻头蟹之类)
+    FishSkillFishOver           = 6024;         // 技能鱼结束通知
+    FishSyncFrame               = 6026;         // 玩家帧同步
+    FishSkillFishChange         = 6027;         // 技能鱼变化通知
+    FishBreakNotice             = 6028;         // 鱼击破通知
+    FishInfoChange              = 6031;         // 鱼信息变化
+    FishGuidance                = 6032;         // 新手引导
+    FishChangeRoom              = 6039;         // 玩家换桌
+    FishUseSkillWing            = 6033;         // 玩家使用翅膀技能
+    FishWingSkillHit            = 6034;         // 翅膀技能击中鱼
+    FishSkillWingOver           = 6035;         // 通知翅膀技能结束
+    FishSkillWingReport         = 6036;         // 翅膀技能上报
+    FishGoldCarry               = 6040;         // 玩家携带货币
+}
+
+enum ErrorCodeMsg {
+   	eFailure				            = 0;			      // 失败
+   	eSucceed				            = 1;			      // 成功
+   	ePermissionDenied		        = 100001;		    // 没有权限
+   	eProtocolParse		          = 100002;		    // 协议解析失败
+   	eParamInvalid               = 100003;       // 参数错误
+   	eRepeatedOperator           = 100004;       // 重复操作，已经操作过了
+   	eOperatorError              = 100005;       // 操作错误
+   	eRequestTimeTooLong         = 100006;       // 请求时间过长
+   	eRequestTimeTooShort        = 100007;       // 请求时间过短
+   	eRequestLoginErr            = 100008;       // 登录异常,重新登录
+   	ePlayerNotExist             = 100009;       // 玩家不存在
+   	eRoomNotExist               = 100010;       // 房间不存在
+   	eDiamondNotEnough           = 100011;       // 钻石不足
+   	eGoldNotEnough              = 100012;       // 金币不足
+   	eGoldTooMany                = 100013;       // 金币过多
+   	eRequestRoomErr             = 100014;       // 进入房间异常,重新加入
+    eGameConfErr                = 100015;       // 游戏配置错误
+    eItemNotEnough              = 100016;       // 物品数量不足
+    eParamFormatErr             = 100017;       // 参数格式错误
+    eItemNotExist               = 100018;       // 物品不存在
+    eEnergyNotEnough            = 100019;       // 能量不足
+    eRoomNotQuit                = 100020;       // 房间不能退出
+    eCouponNotEnough            = 100021;       // 点券不足
+    ePeriodNotBet               = 100022;       // 期次不能投注
+    eFriendSelfLimit            = 100023;       // 自己好友达到上限
+    eFriendOtherLimit           = 100024;       // 对方好友达到上限
+    eFriendAlready              = 100025;       // 已经是好友关系
+    eFriendNotExist             = 100026;       // 不是好友关系
+    eLimitBuyCount              = 100028;       // 物品已限购次数
+    eChatGiftOver               = 100029;       // 聊天福袋Đã nhận hết
+
+    // 用户中心错误码
+    eUserAccountErr             = 101001;       // 用户账号为空
+    eUserVerifyCodeErr          = 101002;       // 验证码错误
+    eUserTokenErr               = 101003;       // 手机token验证失败
+    eUserBindRepeated           = 101004;       // 重复绑定
+    eUserItemMutex              = 101005;       // 道具互斥(有翅膀,不能装备炮台 有炮台,不能装备翅膀)
+    eUserFingerPosErr           = 101006;       // 金手指位置错误
+    eUserExchangeStock          = 101007;       // 鱼券兑换库存不够
+    eUserRealCertCardErr        = 101008;       // 实名认证身份证号码错误
+    eUserRealCertErr            = 101009;       // 实名认证认证失败
+    eUserLoginBlack             = 101010;       // 玩家在黑名单内
+    eUserNotRealCert            = 101011;       // 玩家没有实名
+    eUserInviteErr              = 101012;       // 玩家邀请码错误
+    eUserBindDevice             = 101013;       // 玩家绑定设备过多
+    eUserBindTelephone          = 101014;       // 玩家绑定手机过多
+    eUserBindBank               = 101015;       // 玩家绑定银行卡号过多
+    eUserExchangeFail           = 101016;       // 玩家提交代付失败
+    eUserLoginIPFail            = 101017;       // ip登录玩家过多
+
+   	// 房间服错误码
+   	eRoomPlayerInGame           = 105001;       // 玩家已经在房间内
+   	eRoomCreateOption           = 105002;       // 创建游戏设置错误
+   	eRoomPlayerNotExist         = 105003;       // 玩家不在牌桌上
+   	eRoomCreateInternal         = 105004;       // 创建房间内部错误
+   	eRoomAlreadyInGame          = 105005;       // 房间已经在游戏中
+   	eRoomFullPlayer             = 105006;       // 房间已满员
+   	eRoomState                  = 105007;       // 房间状态不对
+   	eRoomQuitOffline            = 105008;       // 房间踢人离线时间不够
+   	eRoomTurn                   = 105009;       // 不是自己回合
+   	eRoomNotCard                = 105010;       // 没有找到牌
+   	eRoomCardType               = 105011;       // 出牌牌型不对
+   	eRoomBetNum                 = 105012;       // 押注金额不对
+
+   	// 捕鱼服错误码
+    eFishMultiErr               = 106001;       // 炮台倍率不一致
+    eFishRepeatedBullet         = 106002;       // 玩家打鱼重复的子弹Id
+    eFishLockCDErr              = 106003;       // 玩家打鱼锁定CD错误
+    eFishLockFishErr            = 106004;       // 玩家打鱼锁定鱼错误
+    eFishHitFishErr             = 106005;       // 玩家击中鱼上报错误
+    eFishRepeatedBomb           = 106006;       // 玩家重复使用核弹错误
+    eFishEnterConfErr           = 106007;       // 玩家进入房间配置错误
+    eFishEnterGoldErr           = 106008;       // 玩家进入房间金币不对
+    eFishEnterLevelErr          = 106009;       // 玩家进入房间等级不对
+    eFishBombNotEnough          = 106010;       // 玩家使用核弹数量不足
+    eFishDisableFrozen          = 106011;       // 切地图禁止使用冰冻卡
+    eFishSummonMax              = 106012;       // 达到房间最大召唤数量
+    eFishSkillFishNotExist      = 106013;       // 玩家使用功能鱼不存在
+    eFishSkillFishNotWait       = 106014;       // 玩家使用功能鱼不需要使用
+
+    // 小游戏错误码
+    eMiniStageBetErr            = 107001;       // 当前阶段不能押注
+    eMiniStageGetErr            = 107002;       // 当前阶段不能提现
+    eMiniCountNotEnoughErr      = 107003;       // 次数不足
+    eMiniNotOpenErr             = 107004;       // 活动未开启
+
+    // 棋牌错误码
+    eChessPhaseErr              = 108001;       // 游戏阶段不对
+}
+
+
+// 游戏类型
+enum GameType {
+    BETS                                            = 1;                        // 押注类
+    FISH                                            = 2;                        // 捕鱼
+    TEXAS                                           = 3;                        // 德州扑克
+}
+
+enum GameBetsType {
+    BIG_SMALL                                       = 1;                        // 大小游戏
+}
+
+
+
+// 转账记录
+message C2SRecordTransfer { // RecordTransfer
+    optional int32 page                     = 1;                        // 页数
+    optional string startDate               = 2;                        // 开始日期
+    optional string endDate                 = 3;                        // 结束日期
+}
+message S2CRecordTransfer {
+    optional int32 page                     = 1;                        // 页数
+    optional string startDate               = 2;                        // 开始日期
+    optional string endDate                 = 3;                        // 结束日期
+    repeated TransferRecord record          = 4;                        // 转账记录
+}
+
+
+message TransferRecord {
+    optional PlayerIcon sendPlayer          = 1;                        // 发起玩家
+    optional PlayerIcon revPlayer           = 2;                        // 收款玩家
+    optional string transId                 = 3;                        // 转账id
+    optional int32 gold                     = 4;                        // 转账金额
+    optional int64 createTime               = 5;                        // 记录时间
+}
+
+
+// 玩家转账
+message C2SPlayerTransfer { // UserPlayerTransfer
+    optional int32 type                     = 1;                    // 类型 0-获取数据 1-转账 2-查找
+    optional string params                  = 2;                    // 参数
+}
+message S2CPlayerTransfer {
+    optional int32 type                     = 1;                    // 类型 0-获取数据 1-转账 2-查找
+    optional string params                  = 2;                    // 参数
+    repeated TransferInfo info              = 3;                    // 可转账玩家信息
+    optional TransferRecord record          = 4;                    // 转账记录
+}
+
+message TransferInfo {
+    optional PlayerIcon sendPlayer          = 1;                    // 玩家头像信息
+    optional int64 goldTransfer             = 2;                    // 可转账金币数量
+    optional string telephone               = 3;                    // 手机号码
+    optional string telegram                = 4;                    // telegram账号
+}
+
+message UserRepeatedLogin{}
+
+
+
+// 骰子游戏
+message C2SMiniShaiZiBet { // proto=MiniShaiZiBet
+    optional int32 type                     = 1;                        // 0-获取 1-押注 2-获取记录 6-排行榜 9-单机押注
+    optional string param                   = 2;                        // 参数(1-押注类型_金额 6-(1赢金_页数- 2彩金_页数 3投注_页数))
+}
+message S2CMiniShaiZiBet {
+    optional int32 playerId                 = 1;                        // 玩家id
+    optional int32 type                     = 2;                        // 0-获取 1-押注 2-获取记录 3-下一期 5-通知中奖结果 6-排行榜 9-单机押注
+    optional string param                   = 3;                        // 参数(1-押注类型_金额)
+    optional BetGameInfo gameInfo           = 4;                        // 游戏信息
+    repeated BetInfo betInfo                = 5;                        // 押注信息
+    optional BetResult result               = 6;                        // 开奖结果
+    repeated BetReward rewards              = 8;                        // 投注中奖
+    repeated BetInfo selfBet                = 9;                        // 自己押注信息
+    repeated BetRank ranks                  = 10;                       // 排行榜记录
+    repeated BetRecord records              = 11;                       // 投注记录
+    repeated BetPoolData poolData           = 12;                       // 彩金记录
+    optional int64 poolTool                 = 13;                       // 总奖池奖励
+}
+
+
+
+// 火箭坠毁
+message C2SMiniRocketCrash { // proto=MiniRocketCrash
+    optional int32 type                     = 1;                        // 0-获取 1-押注 2-提现 6-彩金记录 10-排行榜 11-自动提现 12-获取记录
+    optional string param                   = 2;                        // 参数(1-金额 2-倍数 11-提现倍数)
+}
+message S2CMiniRocketCrash {
+    optional int32 playerId                 = 1;                        // 玩家id
+    optional int32 type                     = 2;                        // 0-获取 1-押注 2-提现 3-推送状态 6-彩金记录 7-人数变化 10-排行榜 11-自动提现 12-获取记录
+    optional string param                   = 3;                        // 参数(1-金额 2-倍数)
+    optional BetGameInfo gameInfo           = 4;                        // 游戏信息
+    optional int32 playerNum                = 5;                        // 玩家人数
+    repeated BetRank ranks                  = 8;                        // 排行榜记录
+    repeated BetRecord record               = 9;                        // 押注记录
+    optional double autoMulti               = 10;                       // 自动提现倍数 >=1.01 提现倍数
+}
+
+// 火箭2
+message C2SMiniRocketCrash2 { // proto=MiniRocketCrash2
+    optional int32 type                     = 1;                        // 0-获取 1-押注 2-提现 10-排行榜 11-自动提现 12-获取记录 13-取消
+    optional string param                   = 2;                        // 参数(1-金额 2-倍数 11-提现倍数)
+}
+message S2CMiniRocketCrash2 {
+    optional int32 playerId                 = 1;                        // 玩家id
+    optional int32 type                     = 2;                        // 0-获取 1-押注 2-提现 3-推送状态 7-人数变化 10-排行榜 11-自动提现 12-获取记录 13-取消
+    optional string param                   = 3;                        // 参数(1-金额 2-倍数)
+    optional BetGameInfo gameInfo           = 4;                        // 游戏信息
+    optional int32 playerNum                = 5;                        // 玩家人数
+    repeated BetRank ranks                  = 8;                        // 排行榜记录
+    repeated BetRecord record               = 9;                        // 押注记录
+    optional double autoMulti               = 10;                       // 自动提现倍数 >=1.01 提现倍数
+    optional double autoMulti2              = 11;                       // 自动提现2倍数 >=1.01 提现倍数2
+}
+
+
+// 进入房间
+message C2SFishEnterRoom { // proto=FishEnterRoom
+    required int32 roomType                 = 1;                        // 房间类型 11-16
+    optional int32 reqType                  = 2[default=1];             // 类型 0-获取数据 1-加入
+    optional int32 reqPos                   = 3[default=0];             // 请求位置 >0 选座位置
+    optional int32 roomId                   = 4[default=0];             // 房间Id(好友邀请)
+}
+message S2CFishEnterRoom {
+    optional RoomInfo roomInfo              = 1;                        // 房间信息
+    optional int32 roomType                 = 2;                        // 房间类型 11-16
+    optional int32 reqType                  = 3;                        // 类型 0-获取数据 1-加入
+    repeated SeatInfo seatInfo              = 4;                        // 位置信息
+}
+
+// 通知其他玩家有玩家加入
+message S2CFishEnterNotice { // FishEnterNotice
+     optional FishPlayerInfo playerInfo      = 5;                        // 加入房间的玩家信息
+}
+
+// 换桌
+message C2SFishChangeRoom { // proto=FishChangeRoom
+}
+message S2CFishChangeRoom {
+    optional RoomInfo roomInfo               = 1;                        // 房间信息
+}
+
+// 请求同步房间
+message C2SFishSyncRoom { // proto= FishSyncRoom
+    optional int32 type                     = 1;                        // 进入房间方式
+}
+message S2CFishSyncRoom {
+    repeated FishPlayerInfo playerInfo      = 1;                        // 房间内玩家信息
+    repeated FishInfo fishInfo              = 2;                        // 房间内鱼的信息
+    optional FishMapInfo mapInfo            = 3;                        // 地图信息
+    optional int32 type                     = 4;                        // 进入房间方式
+    optional int32 machineNo                = 5;                        // 房号后3位
+}
+
+// 同步玩家状态
+message C2SFishSyncState { // proto= FishSyncState
+    optional int32 state                    = 1[default=1];             // 同步玩家状态 0-暂停 1-正常 其他-客户端自定义
+}
+message S2CFishSyncState {
+    optional int32 state                    = 1[default=1];             // 同步玩家状态 0-暂停 1-正常 其他-客户端自定义
+    optional int32 playerId                 = 2;                        // 玩家ID
+}
+
+// 离开房间
+message C2SFishQuitRoom { // proto=FishQuitRoom
+}
+message S2CFishQuitRoom {
+    required int32 playerId                 = 1;                        // 玩家ID
+    optional int32 roomId                   = 2;                        // 房间Id
+    optional int32 reason                   = 3[default=0];             // 离开原因 0-自己离开 1-系统维护 2-长时间挂机 3-破产 4-换桌
+}
+
+// 更换炮倍
+message C2SFishChangeMulti { // proto=FishChangeMulti
+    required int32 multi                    = 1;                        // 炮台倍数
+    optional int32 playerId                 = 2[default=0];             // 玩家Id 0-自己 >0 其他玩家
+}
+message S2CFishChangeMulti {
+    required int32 playerId                 = 1;                        // 玩家Id
+    required int32 multi                    = 2;                        // 炮台倍数
+}
+
+// 发射子弹
+message C2SFishShootBullet { // FishShootBullet
+    required int64 bulletId                 = 1;                        // 子弹id
+    required float angle                    = 3;                        // 角度
+    optional int32 fishId                   = 5;                        // 锁定鱼的Id
+    optional int32 playerId                 = 6[default=0];             // 玩家Id 0-自己 >0 其他玩家
+}
+message S2CFishShootBullet {
+    required int32 playerId                 = 1;                        // 玩家Id
+    required int64 bulletId                 = 2;                        // 子弹Id
+    optional float angle                    = 4;                        // 角度
+    optional int32 fishId                   = 6;                        // 锁定鱼的Id
+    optional int32 costGold                 = 7;                        // 消耗金币 0-破产 <0-实际消耗
+    optional int32 frenzy                   = 9[default=1];             // 狂暴等级 默认 1
+}
+
+// 捕鱼上报金币
+message C2SFishUploadGold { // proto=FishUploadGold
+    optional string context                 = 1;                        // 内容
+}
+
+// 玩家使用冰冻
+message C2SFishUseFrozen { // proto=FishUseFrozen
+    optional int32 playerId                 = 1[default=0];             // 玩家Id 0-自己 >0 其他玩家
+}
+message S2CFishUseFrozen {
+    optional int32 playerId                 = 1;                        // 玩家Id
+    repeated FishInfo fishInfo              = 3;                        // 冰冻的鱼
+}
+
+// 玩家使用锁定
+message C2SFishUseLock { // proto=FishUseLock
+    optional int32 playerId                 = 1[default=0];             // 玩家Id 0-自己 >0 其他玩家
+    optional int32 state                    = 2[default=1];
+}
+message S2CFishUseLock {
+    optional int32 playerId                 = 1;                        // 玩家Id
+    optional int64 startTime                = 2;                        // 锁定开始时间
+}
+
+// 玩家使用狂暴
+message C2SFishUseFrenzy { // proto=FishUseFrenzy
+    optional int32 playerId                 = 1[default=0];             // 玩家Id 0-自己 >0 其他玩家
+    optional int32 state                    = 2[default=1];
+}
+message S2CFishUseFrenzy {
+    optional int32 playerId                 = 1;                        // 玩家Id
+    optional int64 startTime                = 2;                        // 狂暴开始时间
+}
+
+// 玩家使用召唤卡
+message C2SFishUseSummon { // proto=FishUseSummon
+    optional int32 width                    = 1;                        // 屏幕宽度
+    optional int32 height                   = 2;                        // 屏幕高度
+    optional int32 foodId                   = 3;                        // 美食召唤 >0 召唤美食Id
+    optional int32 playerId                 = 4[default=0];             // 玩家Id 0-自己 >0 其他玩家
+}
+message S2CFishUseSummon {
+    optional int32 playerId                 = 1;                        // 玩家Id
+    optional FishInfo fish                  = 2;                        // 召唤的鱼
+}
+
+// 玩家使用核弹
+message C2SFishUseBomb { // proto=FishUseBomb
+    optional int32 state                    = 1;                        // 使用状态 1-准备 2-发射 3-击杀鱼 4-取消
+    optional int32 bombId                   = 2[default=0];             // 核弹id
+    optional int32 num                      = 3[default=1];             // 数量
+    repeated int32 fishId                   = 4;                        // 击杀鱼的Id
+    optional int32 playerId                 = 5[default=0];             // 玩家Id 0-自己 >0 其他玩家
+}
+message S2CFishUseBomb {
+    optional int32 playerId                 = 1;                        // 玩家Id
+    optional int32 state                    = 2;                        // 使用状态 1-准备 2-发射 3-击杀鱼 4-取消
+    optional int32 bombId                   = 3;                        // 核弹id
+    optional int32 num                      = 4;                        // 数量
+    repeated int64 totalGold                = 5;                        // 总金额
+    repeated int64 realGold                 = 6;                        // 实际增加金额
+    optional int32 fishNum                  = 7[default=0];             // 杀死鱼的个数
+}
+
+// 玩家帧同步
+message C2SFishSyncFrame { // proto=FishSyncFrame
+    optional string context                 = 1;                        // 内容
+    optional int32 playerId                 = 2[default=0];             // 玩家Id 0-自己 >0 其他玩家
+}
+message S2CFishSyncFrame {
+    optional int32 playerId                 = 1;                        // 玩家Id
+    optional string context					        = 2;			                  // 内容
+}
+
+// 玩家使用技能鱼
+message C2SFishUseSkillFish { // proto=FishUseSkillFish
+    optional int32 id                       = 1;                        // 技能鱼唯一Id
+    optional float angle                    = 2;                        // 角度
+    optional int32 playerId                 = 3[default=0];             // 玩家Id 0-自己 >0 其他玩家
+}
+message S2CFishUseSkillFish {
+    optional int32 playerId                 = 1;                        // 玩家Id
+    optional int32 id                       = 2;                        // 技能鱼唯一Id
+    optional int32 fishId                   = 3;                        // 鱼的Id
+    optional float angle                    = 4;                        // 角度
+    optional int64 state                    = 5;                        // 开始时间 0-未开始
+}
+
+// 玩家携带货币
+message C2SFishGoldCarry { // proto=FishGoldCarry
+    optional int32 type                     = 1;                        // 类型 0-查询 1-增加
+}
+message S2CFishGoldCarry {
+    optional int32 type                     = 1;                        // 类型 0-查询 1-增加
+    optional int32 playerId                 = 2;                        // 玩家Id
+    optional int64 goldCarry                = 3;                        // 携带货币
+}
+
+// 通知技能鱼结束
+message S2CFishSkillFishOver { // proto=FishSkillFishOver
+    optional int32 playerId                 = 1;                        // 玩家Id
+    optional int32 skillFishId              = 2;                        // 技能鱼唯一Id
+    optional int64 totalGold                = 3;                        // 技能鱼总金额
+    optional int64 rewardGold               = 4;                        // 保底奖励金额
+    optional int32 betNum                   = 5;                        // 子弹倍数
+}
+
+// 通知技能鱼变化
+message S2CFishSkillFishChange { // proto=FishSkillFishChange
+    optional int32 playerId                 = 1;                        // 玩家Id
+    optional int32 skillFishId              = 2;                        // 技能鱼唯一Id
+    repeated PropertyChange playerProp      = 3;                        // 变化数据
+}
+
+// 玩家破产修正金额
+message S2CFishBankruptNotice {
+    optional int32 playerId                 = 1;                        // 玩家Id
+    optional int32 correct                  = 2;                        // 修正金额
+}
+
+// 击中鱼
+message C2SFishHitFish { // proto=FishHitFish
+    optional int64 bulletId                 = 1[default=0];             // 子弹Id
+    repeated int32 fishId                   = 2;                        // 鱼的Id
+    optional int32 playerId                 = 3[default=0];             // 玩家Id 0-自己 >0 其他玩家
+}
+message S2CFishHitFish {
+    optional int32 playerId                 = 1;                        // 玩家Id
+    optional int32 costGold                 = 2;                        // 消耗金币 0-破产 <0-实际消耗
+}
+// 功能鱼击中鱼
+message C2SFishSkillFishHit { // proto=FishSkillFishHit
+    optional int32 playerId                 = 1[default=0];             // 上报拥有者玩家Id 0-自己
+    optional int32 attackNum                = 2[default=1];             // 上报攻击次数
+    optional int32 id                       = 3;                        // 技能鱼唯一Id
+    repeated int32 fishId                   = 5;                        // 击杀鱼的Id
+}
+
+// 通知鱼死亡
+message S2CFishDeadNotice { // proto=FishDeadNotice
+    required int32 playerId                 = 1;                        // 打死鱼的玩家Id
+    repeated FishBonusInfo bonusInfo        = 3;                        // 鱼的金额信息
+    optional int32 weaponType               = 4;                        // 武器类型 0-普通子弹
+    repeated FishSkillFishInfo skillFish    = 5;                        // 打死技能鱼的信息
+    optional int32 attackNum                = 6[default=0];             // 攻击次数
+}
+
+// 玩家使用翅膀技能
+message C2SFishUseSkillWing { // proto=FishUseSkillWing
+    optional int32 playerId                 = 1[default=0];             // 玩家Id 0-自己 >0 其他玩家
+}
+message S2CFishUseSkillWing {
+    optional int32 playerId                 = 1;                        // 玩家Id
+    optional WingSkillInfo wingSkill        = 2;                        // 翅膀技能信息
+}
+
+// 翅膀技能击中鱼
+message C2SFishWingSkillHit { // proto=FishWingSkillHit
+    optional int32 playerId                 = 1[default=0];             // 上报拥有者玩家Id 0-自己
+    optional int32 attackNum                = 2[default=1];             // 上报攻击次数
+    repeated int32 fishId                   = 3;                        // 击杀鱼的Id
+    repeated int32 hitPlayerId              = 4;                        // 击中玩家Id
+}
+
+// 通知翅膀技能结束
+message S2CFishSkillWingOver { // proto=FishSkillWingOver
+    optional int32 playerId                 = 1;                        // 玩家Id
+    optional int64 totalGold                = 2;                        // 技能鱼总金额
+    optional int64 rewardGold               = 3;                        // 保底奖励金额
+    optional int32 wingId                   = 4;                        // 翅膀Id
+}
+
+// 玩家上报翅膀技能
+message C2SFishSkillWingReport { // proto=FishSkillWingReport
+    optional int32 playerId                 = 1[default=0];             // 上报拥有者玩家Id 0-自己
+    optional int32 attackNum                = 2[default=1];             // 上报攻击次数
+    repeated int32 fishId                   = 3;                        // 范围内鱼Id
+    repeated int32 hitPlayerId              = 4;                        // 击中玩家Id
+}
+message S2CFishSkillWingReport {
+    optional int32 playerId                 = 1;                        // 玩家Id
+    optional int32 attackNum                = 2;                        // 攻击次数
+    repeated int32 fishId                   = 3;                        // 可攻击鱼Id
+    optional int32 wingId                   = 4;                        // 翅膀Id
+}
+
+// 通知鱼击破
+message S2CFishBreakNotice { // FishBreakNotice
+    required int32 playerId                 = 1;                        // 打死鱼的玩家Id
+    optional FishBonusInfo bonusInfo        = 3;                        // 鱼的金额信息
+}
+
+// 产生新鱼通知
+message S2CFishNewNotice { // FishNewNotice
+    repeated FishInfo fishInfo              = 1;                        // 出生鱼信息
+}
+
+message S2CFishUselessBullet { // FishUselessBullet
+    optional int32 playerId                 = 1;                        // 玩家Id
+    optional int32 costGold                 = 2;                        // 未消耗子弹金币
+}
+
+// 切换地图通知
+message S2CChangeMapNotice { // FishChangeMapNotice
+    optional FishMapInfo mapInfo            = 1;                        // 地图信息
+}
+
+// 鱼来了通知
+message S2CFishWarningNotice { // FishWarningNotice
+    optional int32 fishId                   = 1;                        // 通知鱼来了Id
+}
+
+// 鱼信息变化
+message S2CFishInfoChange { // FishInfoChange
+    optional int32 id                       = 1;                        // 鱼唯一Id
+    optional int32 type                     = 2;                        // 类型 1-血量 2-显示倍率
+    optional int32 value                    = 3;                        // 值
+}
+
+// 高倍提示
+message S2CFishHighMulti { // FishHighMulti
+    optional string name                    = 1;                        // 玩家昵称
+    optional string icon                    = 2;                        // 玩家头像
+    optional int32 multi                    = 4;                        // 倍率
+    optional int64 gainGold                 = 5;                        // 获取的金币
+    optional int32 fishType                 = 6;                        // 鱼的类型
+    optional int32 playerId                 = 8;                        // 玩家Id
+}
+
+// 玩家新手引导
+message C2SFishGuidance { // proto= FishGuidance
+    optional int32 step                     = 1;                        // 步骤
+    optional string trigger                 = 2[default=""];            // 目标引导数据
+}
+message S2CFishGuidance {
+    optional int32 step                     = 1;                        // 步骤
+    repeated RewardInfo reward              = 2;                        // 奖品数据
+}
+
+// 捕鱼破产补助
+message C2SFishBankrupt { // proto=FishBankrupt
+    optional int32 type                     = 1[default=0];        // 类型 1-领取
+}
+message S2CFishBankrupt {
+    optional int32 type                     = 1;                    // 类型 1-领取 2-通知领取
+    optional int32 playerId                 = 2;                    // 玩家Id
+    optional int32 gold                     = 3;                    // 金币数
+    repeated RewardInfo reward              = 5;                    // 奖品数据
+}
+
+message FishPlayerInfo {
+    optional PlayerIcon playerIcon          = 1;                        // 玩家头像信息
+    optional int32 position                 = 5;                        // 玩家座位 0-3
+    optional int32 bulletMulti              = 6;                        // 炮台倍率
+    optional double gold                    = 7;                        // 玩家金币数
+    optional int32 frozen                   = 11;                       // 冰冻数量
+    optional int32 lock                     = 12;                       // 锁定数量
+    optional int32 summon                   = 13;                       // 召唤卡数量
+    optional int32 frenzy                   = 14;                       // 狂暴数量
+    optional int32 showId                   = 15;                       // 展示Id
+    optional int64 lockTime                 = 19;                       // 锁定时间
+    optional int64 frenzyTime               = 20;                       // 狂暴时间
+    optional int32 bombId                   = 21;                       // 核弹Id
+    optional int32 gunId                    = 22;                       // 当前炮台Id
+    repeated FishSkillFishInfo skillFish    = 23;                       // 玩家拥有的技能鱼
+    optional int32 wingId                   = 24;                       // 当前翅膀Id
+    optional string context                 = 25;                       // 帧同步内容
+    optional int32 bombState                = 26;                       // 核弹状态
+    optional int32 bombNum                  = 27;                       // 核弹数量
+    optional bool isReboot                  = 34;                       // 是否机器人
+    optional int32 bankrupt                 = 35;                       // 破产奖励 0-否 1-是
+}
+
+// 鱼的信息
+message FishInfo {
+    required int32 id                       = 1;                        // 鱼唯一Id
+    required int32 fishId                   = 2;                        // 鱼的Id
+    required int32 pathId                   = 3;                        // 鱼的路径
+    optional int64 createTime               = 4;                        // 生成时间
+    optional int64 frozenTime               = 5[default=0];             // 冰冻开始时间
+    optional int64 historyFrozen            = 6[default=0];             // 历史冰冻时间
+    optional int32 foodId                   = 7[default=0];             // 鱼挂载Id
+    optional string route                   = 9[default=""];            // 鱼线规则 (召唤鱼才有)
+    optional FishGameItem gameItem          = 10;                       // 鱼的游戏道具信息
+    optional int32 ratio                    = 11;                       // 鱼的倍率
+}
+
+// 鱼的游戏道具信息
+message FishGameItem {
+    optional int32 totalBlood               = 1;                        // 总血量
+    optional int32 curBlood                 = 2;                        // 当前血量
+    optional int32 totalTime                = 3;                        // 存活时间
+    optional FishInfo fishInfo              = 4;                        // 鱼的信息
+    optional int32 itemId                   = 5;                        // 道具Id
+}
+
+// 鱼的金额信息
+message FishBonusInfo {
+    required int32 id                       = 1;                        // 鱼唯一Id
+    optional int64 bonus                    = 3[default=0];             // 获得金额
+    repeated PropertyChange items           = 4;                        // 玩家道具变化
+    optional int32 multi                    = 5;                        // 暴击倍率
+    optional int32 betNum                   = 6;                        // 子弹倍数
+    optional int32 type                     = 7[default=0];             // 类型 0-鱼 1-玩家
+    optional int32 ratio                    = 8;                        // 鱼的倍率
+}
+
+// 地图信息
+message FishMapInfo {
+    optional int32 mapId                    = 1;                        // 地图Id
+    optional int32 duration                 = 2;                        // 持续时间
+    optional int32 removeFish               = 3;                        // 是否赶走上一场的鱼
+    optional int32 preWarning               = 4;                        // 是否提前预警
+    optional float preWarningTime           = 5;                        // 提前预警时间
+    optional int32 disableFrozenTime        = 6;                        // 切换场景前多少秒冰冻技能不能使用
+    optional int64 createTime               = 8;                        // 地图创建时间
+}
+
+message FishSkillFishInfo {
+    optional int32 id                       = 1;                        // 鱼的唯一Id
+    optional int32 fishId                   = 2;                        // 鱼的Id
+    optional int32 curAttackNum             = 3;                        // 当前攻击次数
+    optional int32 totalAttackNum           = 4;                        // 总攻击次数
+    optional float angle                    = 5;                        // 攻击角度
+    optional int64 updateTime               = 6;                        // 更新时间
+    optional int64 state                    = 7;                        // 开始时间 0-未开始
+    optional int64 totalGold                = 8;                        // 累计金额
+    repeated int32 ratio                    = 9;                        // 倍率
+    optional FishInfo fishInfo              = 10;                       // 鱼的信息
+    optional string regionArray             = 11;                       // 区域列表 x,y;x,y
+    optional int32 addTime                  = 12[default=0];            // 增加时长
+    optional int32 power                    = 13[default=1];            // 奖励倍数
+    optional int64 deadTime                 = 14;                       // 死亡时间
+    repeated int32 regionNum                = 15;                       // 区域次数
+    optional int64 realGold                 = 16;                       // 实际金额
+}
+
+// 翅膀技能信息
+message WingSkillInfo {
+    optional int32 wingId                   = 1;                        // 翅膀Id
+    optional int32 curAttackNum             = 2;                        // 当前攻击次数
+    optional int32 totalAttackNum           = 3;                        // 总攻击次数
+    optional int64 updateTime               = 4;                        // 更新时间
+    optional int64 beginTime                = 5;                        // 开始时间
+    optional string regionArray             = 6;                        // 区域列表 x,y;x,y
+    optional int64 totalGold                = 7;                        // 累计金额
+    repeated int32 fishIds                  = 8;                        // 可攻击鱼id
+    repeated int32 regionNum                = 9;                        // 区域次数
+}
+
+
+
+
+
+
+
+
+
+
+
+// 好友申请
+message C2SFriendApply { // FriendApply
+    optional int32 type                     = 1[default=0];             // 类型 0-获取 1-申请 2-查找 4-删除
+    optional int32 applyId                  = 2[default=0];             // 申请玩家Id
+}
+message S2CFriendApply {
+    optional int32 type                     = 1;                        // 类型 0-获取 1-申请 2-查找 3-通知好友申请
+    optional int32 applyId                  = 2;                        // 申请玩家Id
+    repeated FriendInfo friends             = 4;                        // 好友信息
+}
+
+// 好友关系
+message C2SFriendRelation { // FriendRelation
+    optional int32 type                     = 1[default=0];             // 类型 0-获取 1-删除
+    repeated int32 friendId                 = 2;                        // 好友玩家Id
+}
+message S2CFriendRelation {
+    optional int32 type                     = 1;                        // 类型 0-获取 1-删除 2-增加 3-上线 4-离线
+    repeated int32 friendId                 = 2;                        // 好友玩家Id
+    repeated FriendInfo friends             = 3;                        // 好友信息
+}
+
+// 获取聊天记录
+message C2SFriendChatList { // FriendChatList
+    optional int32 type                     = 1[default=0];             // 类型 0-世界聊天 -1-房间内聊天 >0-好友id
+    optional int32 num                      = 2;                        // 聊天记录数量
+}
+message S2CFriendChatList {
+    optional int32 type                     = 1;                        // 类型 0-世界聊天 -1-房间内聊天 >0-好友id
+    repeated ChatInfo chats                 = 2;                        // 聊天信息
+}
+
+// 发送聊天
+message C2SFriendChatSend { // FriendChatSend
+    optional int32 type                     = 1[default=0];             // 类型 0-世界聊天 -1-房间内聊天 >0-好友id
+    optional int32 chatType                 = 2;                        // 聊天类型 0-普通 1-邀请捕鱼 3-福袋
+    optional string context                 = 3;                        // 聊天类容
+    optional int32 playerId                 = 4[default=0];             // 玩家Id 0-自己
+}
+message S2CFriendChatSend {
+    optional int32 type                     = 1;                        // 类型 0-世界聊天 -1-房间内聊天 >0-好友id
+    optional ChatInfo chatInfo              = 2;                        // 聊天信息
+    optional bool isForbid                  = 3;                        // 是否禁止邀请
+}
+
+// 好友禁止邀请
+message C2SFriendForbidInvite { // FriendForbidInvite
+    optional int32 friendId                 = 1[default=0];              // 禁止邀请好友Id
+}
+
+// 好友聊天福袋
+message C2SFriendChatGift { // FriendChatSend
+    optional int32 type                     = 1[default=0];             // 类型 0-获取数据 1-发送福袋 2-抢福袋 3-退福袋
+    optional string id                      = 2;                        // 福袋id
+    optional int32 gold                     = 3;                        // 数量
+    optional int32 userNum                  = 4;                        // 人数
+}
+message S2CFriendChatGift {
+    optional int32 type                     = 1;                        // 类型 0-获取数据 1-发送福袋 2-抢福袋 3-退福袋 4-推送福卡抢完
+    repeated ChatGiftInfo chatGiftInfo      = 2;                        // 福袋信息
+}
+
+// 好友信息
+message FriendInfo {
+    optional PlayerIcon playerIcon          = 1;                        // 玩家头像
+    optional int32 state                    = 5;                        // 状态 0-离线 1-在线
+    optional int32 relation                 = 6;                        // 关系 -2-对方已申请 -1-自己已申请 0-可申请 1-好友
+    optional int32 unread                   = 7;                        // 未读消息数量
+    optional int32 level                    = 8;                        // 等级
+    optional int64 forbidTime               = 9;                        // 禁止邀请时间
+    optional int64 lastLoginOutTime         = 10;                       // 最近退出时间
+}
+
+// 聊天信息
+message ChatInfo {
+    optional PlayerIcon playerIcon          = 1;                        // 玩家头像
+    optional int32 chatType                 = 2;                        // 聊天类型 0-普通 1-邀请捕鱼
+    optional string context                 = 3;                        // 聊天类容
+    optional int64 createTime               = 7;                        // 创建时间
+}
+
+// 聊天福袋信息
+message ChatGiftInfo {
+    optional string id                      = 1;                        // 红包id
+    optional int32 playerId                 = 2;                        // 发送玩家Id
+    repeated ChatGiftDetail detail          = 3;                        // 领取详情
+    optional int32 totalNum                 = 4;                        // 总个数
+    optional int64 forbidTime               = 5;                        // 截止时间
+    optional string nikeName                = 6;                        // 发送玩家昵称
+}
+
+// 聊天福袋玩家记录
+message ChatGiftDetail {
+    optional PlayerIcon playerIcon          = 1;                        // 玩家头像
+    optional int32 gold                     = 2;                        // 领取金额
+    optional int64 getTime                  = 3;                        // 领取时间
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+// 进入房间
+message C2SMiniEnterRoom { // proto=MiniEnterRoom
+    optional int32 gameType                 = 1;                        // 游戏类型
+    optional int32 playType                 = 2;                        // 玩法类型
+}
+message S2CMiniEnterRoom {
+    optional RoomInfo roomInfo              = 1;                        // 房间信息
+}
+
+// 离开房间
+message C2SMiniQuitRoom { // proto=MiniQuitRoom
+}
+message S2CMiniQuitRoom {
+    required int32 playerId                 = 1;                        // 玩家ID
+    optional int32 roomId                   = 2;                        // 房间Id
+    optional int32 reason                   = 3[default=0];             // 离开原因 0-自己离开 1-维护换桌
+}
+
+// 大小游戏
+message C2SMiniBigSmallBet { // proto=MiniBigSmallBet
+    optional int32 type                     = 1;                        // 0-获取 1-押注 2-获取记录 6-排行榜 10奖池记录
+    optional string param                   = 2;                        // 参数(1-押注类型_金额 2-页数 6-(1赢金_页数- 2彩金_页数 3投注_页数))
+}
+message S2CMiniBigSmallBet {
+    optional int32 type                     = 1;                        // 0-获取 1-押注 2-获取记录 3-推送下一期 4-通知中奖 5-通知结果 6-排行榜
+    optional string param                   = 2;                        // 参数(1-押注类型_金额 2-页数)
+    optional BetGameInfo bigSmallInfo       = 3;                        // 大小游戏信息
+    repeated BetInfo betInfo                = 4;                        // 押注信息
+    optional string curResult               = 5;                        // 当前开奖结果
+    repeated BetRecord records              = 6;                        // 投注记录
+    repeated BetReward rewards              = 7;                        // 投注中奖
+    repeated BetInfo selfBet                = 8;                        // 自己押注信息
+    repeated BetRank ranks                  = 9;                        // 排行榜记录
+    repeated BetPoolData poolData           = 10;                       // 彩金记录
+}
+
+// 余额宝活动
+message C2SActiveDeposit { // proto=ActiveDeposit
+    optional int32 type                     = 1;                    // 类型 0-获取 1-存入 2-取出 3-领取奖励 4-记录
+    optional string param                   = 2;                    // 参数
+}
+message S2CActiveDeposit {
+    optional int32 type                     = 1;                    // 类型
+    optional string param                   = 2;                    // 参数
+    optional int64 goldDeposit              = 3;                    // 存入金币
+    optional int64 claimValue               = 4;                    // 可领取收益
+    optional int64 totalValue               = 5;                    // 累计已领取
+    optional int64 lastValue                = 6;                    // 结算收益(每小时一次)
+    repeated RewardInfo reward              = 7;                    // 奖品数据
+    repeated GoldVaultRecord record         = 8;                    // 存取记录
+}
+
+// 每日首充活动
+message C2SActiveTodayPay { // ActiveTodayPay
+    optional int32 type                     = 1[default=0];            // 类型 0-获取数据 1-领取奖励
+}
+message S2CActiveTodayPay {
+    optional int32 type                     = 1;                        // 类型 0-获取数据 1-领取奖励
+    optional int32 payValue                 = 2;                        // 充值金额
+    optional int32 activeValue              = 3;                        // 活动流水
+    optional int32 rewardRatio              = 4;                        // 奖励百分比
+    optional int32 state                    = 5;                        // 状态 0-未完成 1-可领取 2-已领取
+    repeated RewardInfo reward              = 6;                        // 奖品数据
+    optional int32 needValue                = 7;                        // 需要流水
+}
+
+// 找回密码
+message C2SFindPassword { // proto=UserFindPassword
+    optional int32 type                     = 1;                    // 类型 0-核对验证码 1-发送短信
+    optional string telephone               = 2;                    // 手机号码
+    optional string verifyCode              = 3;                    // 验证码
+    optional string newPassword             = 4;                    // 新密码
+}
+message S2CFindPassword {
+    optional int32 type                     = 1;                    // 类型 0-核对验证码 1-发送短信
+    optional string telephone               = 2;                    // 手机号码
+    optional string password                = 3;                    // 密码
+}
+
+// 礼品码 兑换码
+message C2SActiveGiftCode { // ActiveGiftCode
+    optional string key                    = 1;                         // 礼品码key
+}
+message S2CActiveGiftCode {
+    optional string key                     = 1;                        // 礼品码key
+    repeated RewardInfo reward              = 2;                        // 奖品数据
+}
+
+// 彩池记录
+message BetPoolData {
+    optional string period                  = 1;                        // 期次
+    optional int64 time                     = 2;                        // 时间
+    optional int32 playerNum                = 3;                        // 玩家人数
+    optional string result                  = 4;                        // 结果
+    repeated BetRank rank                   = 5;                        // 中奖详情
+    optional int64 totalPool                = 6;                        // 总彩金
+}
+// 鱼虾蟹游戏
+message C2SMiniFishCrabBet { // proto=MiniFishCrabBet
+    optional int32 type                     = 1;                        // 0-获取 1-押注 2-获取记录 6-排行榜 8-获取人数 10-彩金记录
+    optional string param                   = 2;                        // 参数(1-押注类型_金额 6-(1赢金_页数- 2彩金_页数 3投注_页数))
+}
+message S2CMiniFishCrabBet {
+    optional int32 playerId                 = 1;                        // 玩家id
+    optional int32 type                     = 2;                        // 0-获取 1-押注 2-获取记录 3-推送下一期 4-通知中奖 5-通知结果 6-排行榜 7-人数变化
+    optional string param                   = 3;                        // 参数(1-押注类型_金额)
+    optional BetGameInfo gameInfo           = 4;                        // 游戏信息
+    repeated BetInfo betInfo                = 5;                        // 押注信息
+    optional BetResult result               = 6;                        // 开奖结果
+    optional int32 playerNum                = 7;                        // 玩家人数
+    repeated BetReward rewards              = 8;                        // 投注中奖
+    repeated BetInfo selfBet                = 9;                        // 自己押注信息
+    repeated BetPlayerInfo playerInfo       = 10;                       // 所有玩家数据
+    repeated BetPlayerInfo seatInfo         = 11;                       // 座位上玩家数据
+    repeated BetPlayerInfo biggestInfo      = 12;                       // 上一局大赢家数据
+    repeated BetRecord records              = 13;                       // 投注记录
+    repeated BetRank ranks                  = 14;                       // 排行榜记录
+    repeated BetDetail detail               = 15;                       // 房间押注详情
+    repeated BetPoolData poolData           = 16;                       // 彩金记录
+    optional int64 poolTool                 = 17;                       // 总奖池奖励
+}
+
+// 龙虎游戏
+message C2SMiniDragonTigerBet { // proto=MiniDragonTigerBet
+    optional int32 type                     = 1;                        // 0-获取 1-押注 2-获取记录 6-排行榜 8-获取人数
+    optional string param                   = 2;                        // 参数(1-押注类型_金额 6-(1赢金_页数- 2彩金_页数 3投注_页数))
+}
+message S2CMiniDragonTigerBet {
+    optional int32 playerId                 = 1;                        // 玩家id
+    optional int32 type                     = 2;                        // 0-获取 1-押注 2-获取记录 3-推送下一期 4-通知中奖 5-通知结果 6-排行榜 7-人数变化
+    optional string param                   = 3;                        // 参数(1-押注类型_金额)
+    optional BetGameInfo gameInfo           = 4;                        // 游戏信息
+    repeated BetInfo betInfo                = 5;                        // 押注信息
+    optional BetResult result               = 6;                        // 开奖结果
+    optional int32 playerNum                = 7;                        // 玩家人数
+    repeated BetReward rewards              = 8;                        // 投注中奖
+    repeated BetInfo selfBet                = 9;                        // 自己押注信息
+    repeated BetPlayerInfo playerInfo       = 10;                       // 所有玩家数据
+    repeated BetPlayerInfo seatInfo         = 11;                       // 座位上玩家数据
+    repeated BetDetail detail               = 12;                       // 房间押注详情
+    repeated BetRank ranks                  = 13;                       // 排行榜记录
+    repeated BetRecord records              = 14;                       // 投注记录
+}
+// 单双游戏
+message C2SMiniSingleDoubleBet { // proto=MiniSingleDoubleBet
+    optional int32 type                     = 1;                        // 0-获取 1-押注 2-获取记录 6-排行榜 8-获取人数
+    optional string param                   = 2;                        // 参数(1-押注类型_金额)
+}
+message S2CMiniSingleDoubleBet {
+    optional int32 playerId                 = 1;                        // 玩家id
+    optional int32 type                     = 2;                        // 0-获取 1-押注 2-获取记录 3-推送下一期 4-通知中奖 5-通知结果 6-排行榜 7-人数变化
+    optional string param                   = 3;                        // 参数(1-押注类型_金额)
+    optional BetGameInfo gameInfo           = 4;                        // 游戏信息
+    repeated BetInfo betInfo                = 5;                        // 押注信息
+    optional BetResult result               = 6;                        // 开奖结果
+    optional int32 playerNum                = 7;                        // 玩家人数
+    repeated BetReward rewards              = 8;                        // 投注中奖
+    repeated BetInfo selfBet                = 9;                        // 自己押注信息
+    repeated BetPlayerInfo playerInfo       = 10;                       // 玩家数据
+    repeated BetPlayerInfo seatInfo         = 11;                       // 座位上玩家数据
+    repeated BetPlayerInfo biggestInfo      = 12;                       // 上一局大赢家数据
+    repeated BetRecord records              = 13;                       // 投注记录
+    repeated BetRank ranks                  = 14;                       // 排行榜记录
+    repeated BetDetail detail               = 15;                       // 房间押注详情
+    repeated BetPoolData poolData           = 16;                       // 彩金记录
+    optional int64 poolTool                 = 17;                       // 总奖池奖励
+}
+// mini扑克游戏
+message C2SMiniPukeBet { // proto=MiniPukeBet
+    optional int32 type                     = 1;                        // 0-获取 1-押注
+    optional string param                   = 2;                        // 参数(1-线路_金额)
+}
+message S2CMiniPukeBet {
+    optional int32 playerId                 = 1;                        // 玩家id
+    optional int32 type                     = 2;                        // 0-获取 1-押注 2-通知彩池变化
+    optional string param                   = 3;                        // 参数(1-线路_金额)
+    repeated BetPoolInfo poolInfo           = 4;                        // 奖池信息
+    repeated BetResult results              = 6;                        // 开奖结果
+    repeated BetRecord records              = 7;                        // 投注记录
+    repeated BetRank ranks                  = 8;                        // 排行榜记录
+    optional int64 totalMoney               = 9;                        // 总赢金
+}
+// 赵云游戏
+message C2SMiniZhaoYunBet { // proto=MiniZhaoYunBet
+    optional int32 type                     = 1;                        // 0-获取 1-押注 3-获取记录 6-排行榜
+    optional string param                   = 2;                        // 参数(1-金额)
+}
+message S2CMiniZhaoYunBet {
+    optional int32 playerId                 = 1;                        // 玩家id
+    optional int32 type                     = 2;                        // 0-获取 1-押注 2-通知彩池变化
+    optional string param                   = 3;                        // 参数(1-金额)
+    repeated BetPoolInfo poolInfo           = 4;                        // 奖池信息
+    optional string curResult               = 5;                        // 当前结果
+    repeated string winLine                 = 6;                        // 中奖线数
+    repeated BetRecord records              = 7;                        // 投注记录
+    repeated BetRank ranks                  = 8;                        // 排行榜记录
+    optional int64 totalMoney               = 9;                        // 总赢金
+}
+// 押注游戏信息
+message BetGameInfo {
+    optional string period                  = 1;                        // 本期期次
+    optional int64 endTime                  = 2;                        // 结束时间
+    optional int64 forbidTime               = 3;                        // 截止投注时间
+    optional int32 pool                     = 4;                        // 奖池
+    repeated string results                 = 5;                        // 历史开奖结果
+    optional int32 stage                    = 6;                        // 当前阶段 1-押注 2-准备飞行 3-飞行 4-结束
+    optional double multi                   = 7;                        // 倍数
+    optional int32 upTime                   = 8;                        // 截止开奖时间(ms)
+}
+
+// 押注信息
+message BetInfo {
+    optional int32 type                     = 1;                        // 类型
+    optional int64 value                    = 2;                        // 金额
+    optional int32 playerNum                = 3;                        // 押注人数
+}
+
+// 投注中奖
+message BetReward {
+    optional int32 gameId                   = 1;                        // 玩法id
+    optional int32 betTypeId                = 2;                        // 押注类型
+    optional int64 money                    = 3;                        // 投注金额
+    optional int64 winMoney                 = 4;                        // 赢金
+    optional string result                  = 5;                        // 开奖结果
+    optional int32 playerId                 = 6;                        // 玩家Id
+    optional double multi                   = 7;                        // 倍数
+    optional int64 pool                     = 8;                        // 彩池奖励
+}
+
+// 投注记录
+message BetRecord {
+    optional int32 gameId                   = 1;                        // 玩法id
+    optional string period                  = 2;                        // 期次
+    optional int32 betType                  = 3;                        // 投注类型
+    optional int64 money                    = 4;                        // 投注金额
+    optional int64 winMoney                 = 5;                        // 赢金
+    optional int32 fee                      = 6;                        // 手续费
+    optional string result                  = 7;                        // 开奖结果
+    optional int64 time                     = 8;                        // 时间
+    optional int32 playerId                 = 9;                        // 玩家Id
+    optional string nickName                = 10;                       // 玩家昵称
+    optional double multi                   = 11;                       // 倍数
+}
+// 投注详情
+message BetDetail {
+    optional int32 playerId                 = 1;                        // 玩家Id
+    optional int32 betType                  = 2;                        // 投注类型
+    optional int64 money                    = 3;                        // 投注金额
+}
+// 排行榜记录
+message BetRank {
+    optional int32 rank                     = 1;                        // 名次
+    optional string nickName                = 2;                        // 昵称
+    optional int64 value                    = 3;                        // 金额
+    optional int64 time                     = 4;                        // 时间
+    optional string period                  = 5;                        // 期次
+    optional string result                  = 6;                        // 结果
+    optional int64 poolTotal                = 7;                        // 总彩金
+}
+// 押注玩家信息
+message BetPlayerInfo {
+    optional PlayerIcon player              = 1;                        // 玩家头像信息
+    optional int64 gold                     = 2;                        // 金币数量
+}
+
+// 开奖结果
+message BetResult {
+    optional string curResult               = 1;                        // 当前开奖结果
+    repeated int32 betTypeId                = 2;                        // 中奖类型
+    optional int64 winMoney                 = 3;                        // 中奖金币数
+    optional string poolResult              = 4;                        // 彩池开奖结果
+}
+
+// 奖池
+message BetPoolInfo {
+    optional int32 type                     = 1;                        // 类型
+    optional int64 vale                     = 2;                        // 数量
+}
+
+
+
+
+
+
+// 输钱返利活动
+message C2SActiveLoseMoney { // ActiveLoseMoney
+    optional int32 type                     = 1[default=0];            // 类型 0-获取数据 1-领取奖励
+}
+message S2CActiveLoseMoney {
+    optional int32 type                     = 1;                        // 类型 0-获取数据 1-领取奖励
+    optional int32 rewardValue              = 2;                        // 奖励金额
+    optional int32 state                    = 3;                        // 状态 0-未完成 1-可领取 2-已领取
+    repeated RewardInfo reward              = 4;                        // 奖品数据
+    optional int64 winLoseValue             = 5;                        // 输赢金额
+}
+
+
+
+// 属性变化
+message PropertyChange {
+    optional int32 changeIndex              = 1;                        // 改变的属性索引
+    optional string changeValue             = 2;                        // 改变的属性值
+    optional string value                   = 3;                        // 变化后的值
+}
+
+// 道具信息
+message ItemInfo {
+    optional int32 itemId                   = 1;                        // 物品Id
+    optional int64 num                      = 2;                        // 数量
+
+}
+
+// 任务数据
+message TaskData {
+    optional int32 id                       = 1;                        // 任务id
+    optional int64 completeNum              = 2;                        // 已完成数量
+    optional int32 state                    = 3;                        // 完成状态 0-未完成 1-已完成 2-已领取 3-已结束 4-未解锁
+}
+
+// 礼包信息
+message GiftInfo {
+    optional int32 id                       = 1;                        // 礼包Id
+    optional int32 num                      = 2;                        // 已使用数量
+    optional int64 updateTime               = 3;                        // 更新时间 限时礼包-有效时间
+}
+
+// 奖励信息
+message RewardInfo {
+    optional int32 id                       = 1;                        // Id
+    optional int64 num                      = 2;                        // 数量
+}
+
+// 座位信息
+message SeatInfo {
+    optional int32 pos                      = 1;                        // 位置
+    optional int32 num                      = 2;                        // 人数
+}
+
+// 多语言信息
+message LangInfo {
+    optional int32 type                     = 1[default=0];             // 类型 0-原始值 1-多语言表
+    optional string value                   = 2;                        // 值
+}
+
+// 协议数据
+message ProtoData {
+    optional int32 protoCode                = 1;                        // 协议号
+    optional bytes data                     = 2;                        // 数据
+}
+
+// 房间数据
+message RoomInfo {
+    optional int32 roomId                   = 1;                        // 房间Id
+    optional int32 gameType                 = 2;                        // 游戏类型
+    optional int32 playType                 = 3;                        // 玩法类型
+}
+message PlayerIcon {
+    optional int32 playerId                 = 1;                    // 玩家Id
+    optional string name                    = 2;                    // 玩家名字
+    optional string icon                    = 3;                    // 玩家头像
+    optional int32 sex                      = 4;                    // 玩家性别
+    optional int32 showId                   = 5;                    // 展示Id
+    optional int32 vip                      = 6;                    // vip等级
+    optional int32 titleId                  = 7;                    // 玩家头像框
+}
+
+
+// 玩家vip
+message C2SPlayerVip { // proto=UserPlayerVip
+    optional int32 type                     = 1;                    // 0-获取数据 1-领取晋级奖励 2-领取周奖励 3-领取头像框 5-领取流水奖励
+    optional string param                   = 2;                    // 参数
+}
+message S2CPlayerVip {
+    optional int32 type                     = 1;                    // 0-获取数据 1-领取晋级奖励 2-领取周奖励 3-领取头像框 4-通知vip数据变化 5-领取流水奖励
+    optional string param                   = 2;                    // 参数
+    repeated int32 upgrades                 = 3;                    // 可领取晋级奖励
+    repeated int32 titleIds                 = 4;                    // 可领取晋级奖励
+    optional int32 weekState                = 5;                    // 周奖励状态 1-可领取 2-已领取 3-已过期
+    repeated RewardInfo reward              = 6;                    // 奖品数据
+    optional int64 rewardMoney              = 7;                    // 可提取奖励
+    optional int64 todayMoney               = 8;                    // 今日预估奖励
+}
+
+
+
+
+
+// 排行榜
+message C2SRankList { // RankList
+    optional int32 type                     = 1;                        // 排行榜类型 1-赢金日榜
+    optional int32 mode                     = 2;                        // 模式 0-今日 1-昨日
+}
+message S2CRankList {
+    optional int32 type                     = 1;                        // 排行榜类型 1-赢金日榜
+    optional int32 mode                     = 2;                        // 模式 0-今日 1-昨日
+    repeated RankListInfo ranks             = 3;                        // 排行榜信息
+    optional RankListInfo rankSelf          = 4;                        // 自己的排名
+}
+message RankListInfo {
+    optional PlayerIcon playerIcon          = 1;                        // 玩家头像
+    optional int32 rank                     = 5;                        // 名次
+    optional int64 score                    = 6;                        // 分数
+}
+
+
+// 押注游戏记录
+message C2SRecordBet { // RecordBet
+    optional int32 playType                 = 1;                        // 玩法类型
+    optional int32 page                     = 2;                        // 页数
+}
+message S2CRecordBet {
+    optional int32 playType                 = 1;                        // 玩法类型
+    optional int32 page                     = 2;                        // 页数
+    repeated RecordBetInfo record           = 3;                        // 押注记录
+}
+
+message RecordBetInfo {
+    optional int32 playerId                 = 1;                        // 玩家Id
+    optional string period                  = 2;                        // 期次
+    optional int64 money                    = 3;                        // 投入
+    optional int64 winMoney                 = 4;                        // 赢金
+    optional int32 fee                      = 5;                        // 手续费
+    optional int64 time                     = 6;                        // 开奖时间
+}
+
+
+
+
+
+
+
+
+
+
+// 用户登录
+message C2SUserLogin { // proto=UserLogin
+    required string account                 = 1;                    // 用户账号
+    required int32 loginType                = 2[default=1];         // 登陆方式 按位取值 1-游客 2-微信 4-手机 8-FB 16-谷歌
+    optional string deviceType              = 3[default=""];        // 登陆设备类型
+    optional string deviceId                = 4[default=""];        // 登陆设备Id
+    optional string token                   = 5[default=""];        // 验证token
+    optional string verifyCode              = 6[default=""];        // 手机验证码
+    optional string nickName                = 7[default=""];        // 玩家昵称
+    optional string icon                    = 8[default=""];        // 玩家头像
+    optional int32 sex                      = 9[default=0];         // 玩家性别
+    optional string param                   = 11[default=""];       // 定义json参数
+    optional string deviceNetwork           = 12[default=""];       // 设备网络
+    optional string deviceVer               = 13[default=""];       // 设备版本号
+    optional string lastVer                 = 14[default=""];       // 客户端版本号
+    optional string deviceDetail            = 17[default=""];       // 设备详情
+    optional int32 type                     = 19;                   // 登录类型 0-默认 1-重连 2-注册
+    optional string attribute               = 20;                   // 归因
+    optional string attrUid                 = 21;                   // 归因唯一Id
+    optional string lang                    = 22;                   // 玩家使用语言
+    optional string agentId                 = 23;                   // 代理Id
+    optional string h5Param                 = 24;                   // h5上报参数
+    optional string telephone               = 25;                   // 手机号码
+}
+message S2CUserLogin {
+    required string account                 = 1;                    // 用户账号
+    required int32 loginType                = 2[default=1];         // 登陆方式 按位取值 1-游客 2-账号 4-手机 8-FB 16-谷歌 32-邮箱 64-showId
+    optional PlayerInfo playerInfo          = 3;                    // 用户信息
+    optional string telephone               = 4;                    // 手机号码
+    optional string token                   = 5;                    // token
+    optional int32 roomId                   = 6;                    // 玩家所在房间Id
+    optional int32 bankruptNum              = 7;                    // 今日领取破产次数
+    optional string deviceId                = 8;                    // 登陆设备Id
+    optional int32 totalTime                = 12;                   // 累计在线时长
+    optional int32 isFirst                  = 13;                   // 是否首次登录
+    optional string lang                    = 18;                   // 玩家使用语言
+    optional int32 friendState              = 19;                   // 好友状态 0-正常 1-隐身
+    optional int32 type                     = 20;                   // 登录类型 0-默认 1-重连
+    repeated ProtoData protoData            = 21;                   // 重连协议数据
+    optional string region                  = 22;                   // 地区
+    optional string attribute               = 23;                   // 归因
+    optional string ip                      = 24;                   // ip地址
+    optional int32 agentId                  = 25;                   // 代理Id
+    optional int32 state                    = 27;                   // 状态 0-正常 1-黑名单 2-测试 3-老用户
+    optional int32 exState                  = 28;                   // 兑换状态
+    optional int32 remarkState              = 31[default=0];        // 是否发放好评奖励 0-否 1-是
+    optional int32 regState                 = 32;                   // 注册状态 0-广告新用户 1-自然新用户 2-老用户新注册
+    optional ABTestInfo abTest              = 33;                   // AB测试数据
+    optional int32 firstPayState            = 34;                   // 首充活动状态 0-未充值 1-已充值 3-已结束
+    repeated int32 popupList                = 35;                   // 弹窗列表 1-代理 2-首充 3-每日首充 4-红包 5-公告
+    optional RoomInfo roomInfo              = 36;                   // 房间信息
+}
+
+// 确认订单
+message C2SUserConfirmPay { // proto=UserConfirmPay
+    optional string orderId                 = 1;                        // 订单id
+}
+message S2CUserConfirmPay {
+    optional string orderId                 = 1;                        // 订单id
+    optional int64 payNum                   = 2;                        // 支付金额
+}
+
+// 绑定账号
+message C2SUserBindAccount { // proto=UserBindAccount
+    required string account                 = 1;                    // 用户账号
+    required int32 loginType                = 2;                    // 绑定方式 4-手机
+    optional string nickname                = 3[default=""];        // 玩家昵称
+    optional string icon                    = 4[default=""];        // 玩家头像
+    optional int32 sex                      = 5[default=0];         // 玩家性别
+    optional string verifyCode              = 6[default=""];        // 手机验证码
+    optional string password                = 7[default=""];        // 密码
+}
+message S2CUserBindAccount {
+    optional string account                 = 1;                    // 用户账号
+    optional int32 loginType                = 2;                    // 绑定方式 2-微信 4-手机 -1-失败
+    repeated RewardInfo reward              = 3;                    // 奖品数据
+}
+
+
+// 充值转盘活动
+message C2SActiveRound { // ActiveRound
+    optional int32 type                     = 1[default=0];            // 类型 0-获取数据 1-抽奖
+    optional string param                   = 2;                       // 参数
+}
+message S2CActiveRound {
+    optional int32 type                     = 1;                        // 类型 0-获取数据 1-抽奖
+    optional string param                   = 2;                        // 参数
+    optional int32 payValue                 = 3;                        // 充值金额
+    repeated RoundInfo roundInfo            = 4;                        // 转盘信息
+    repeated RewardInfo reward              = 5;                        // 奖品数据
+    repeated RoundRecord record             = 6;                        // 抽奖记录
+}
+
+message RoundInfo {
+    optional int32 id                       = 1;                         // 转盘编号
+    optional int32 position                 = 2;                         // 中奖位置
+    optional int32 value                    = 3;                         // 中奖金额
+    optional int32 state                    = 4;                         // 状态 0-未完成 1-可领取 2-已领取
+}
+
+// 转盘抽奖记录
+message RoundRecord {
+    optional int32 type                     = 1;                         // 转盘类型
+    optional int32 value                    = 2;                         // 中奖金额 <0 实物奖励 -1-xiaomi15 -2-iphone16pro -3-iphone16max
+    optional int32 playerId                 = 3;                         // 玩家Id
+    optional string nickName                = 4;                         // 玩家昵称
+    optional string icon                    = 5;                         // 玩家头像
+    optional int64 createTime               = 6;                         // 时间
+}
+
+// 获取玩家信息
+message C2SGetPlayerInfo { // proto=UserGetPlayerInfo
+    optional int32 playerId                 = 1[default=0];         // 玩家Id 0-自己 >0 其他玩家
+}
+message S2CGetPlayerInfo {
+    optional PlayerInfo playerInfo          = 1;                    // 用户信息
+}
+
+// 玩家道具
+message C2SGetItemList { // proto=UserGetItemList
+    optional int32 type                     = 1;                    // 道具类型 2-普通 3-炮台 4-翅膀 5-核弹 6-表情
+    optional int32 id                       = 2[default=-1];        // 装备(兑换)道具Id
+}
+message S2CGetItemList {
+    optional int32 type                     = 1;                    // 道具类型 2-普通 3-炮台 4-翅膀 5-核弹 6-表情
+    repeated ItemInfo itemList              = 2;                    // 道具列表
+    repeated RewardInfo reward              = 3;                    // 奖品数据
+    optional int32 curId                    = 4;                    // 当前过期Id
+}
+
+// 通知玩家当前炮台和翅膀变化
+message S2CCurrentItem { // UserCurrentItem
+    optional int32 playerId                 = 1;                    // 玩家Id
+    optional int32 type                     = 2;                    // 道具类型 3-炮台 4-翅膀 11-称号 55-护盾
+    optional int32 curId                    = 3;                    // 当前id
+    optional int64 energy                   = 4;                    // 技能能量值
+}
+
+// 玩家礼包
+message C2SBuyGift { // proto=UserBuyGift
+    optional int32 type                     = 1;                    // 0-获取数据 1-购买
+    optional int32 id                       = 2[default=0];         // 礼包Id
+}
+message S2CBuyGift {
+    optional int32 type                     = 1;                    // 0-获取数据 1-购买
+    optional int32 id                       = 2;                    // 礼包Id
+    repeated GiftInfo gifts                 = 3;                    // 礼包信息
+    repeated RewardInfo reward              = 4;                    // 奖品数据
+}
+
+// 通知礼包
+message S2CNoticeGift { // UserNoticeGift
+    optional int32 type                     = 1;                    // 礼包类型 1-限时 2-巨亏
+    optional GiftInfo giftInfo              = 2;                    // 礼包信息
+}
+
+// 玩家使用宝箱
+message C2SUseBox { // proto=UserUseBox
+    optional int32 id                       = 1;                    // 宝箱id
+}
+message S2CUseBox {
+    optional int32 playerId                 = 1;                    // 玩家Id
+    optional int32 id                       = 2;                    // 宝箱id
+    repeated RewardInfo reward              = 3;                    // 奖品数据
+}
+
+
+// 玩家商店
+message C2SPlayerShop { // proto=UserPlayerShop
+    optional int32 type                     = 1;                    // 0-获取数据 1-购买
+    optional int32 id                       = 2[default=0];         // 商品Id
+}
+message S2CPlayerShop {
+    optional int32 type                     = 1;                    // 0-获取数据 1-购买
+    optional int32 id                       = 2;                    // 商品Id
+    repeated int32 buys                     = 3;                    // 已购买商品id
+    repeated RewardInfo reward              = 4;                    // 奖品数据
+    optional string orderId                 = 5;                    // 订单Id
+    optional int32 state                    = 7;                    // 充值状态 0-已完成 1-未首充 12-今日未首充
+    repeated int32 payTypes                 = 8;                    // 支付通道状态
+}
+
+// 玩家道具兑换
+message C2SItemExchange { // proto=UserItemExchange
+    optional int32 id                       = 1;                    // 道具Id
+    optional int32 num                      = 2;                    // 道具数量
+}
+message S2CItemExchange {
+    repeated RewardInfo reward              = 1;                    // 奖品数据
+}
+
+// 玩家兑换
+message C2SPlayerExchange { // UserPlayerExchange
+    optional int32 type                     = 1;                    // 类型 0-获取数据 1-兑换 2-绑卡 3-兑换任务 4-验证密码 5-设置密码
+    optional int32 value                    = 2;                    // 提现金额
+    optional string params                  = 3;                    // 提现参数 JSON格式
+    optional string password                = 4;                    // 玩家密码
+}
+message S2CPlayerExchange {
+    optional int32 type                     = 1;                    // 类型 0-获取数据 1-兑换 2-绑卡
+    optional string params                  = 2;                    // 参数 JSON格式
+    optional int64 goldWin                  = 3;                    // 可兑换金币
+    repeated RewardInfo reward              = 4;                    // 奖品数据
+    optional int32 rewardNum                = 5;                    // 提现金额
+    optional int64 createTime               = 6;                    // 创建时间
+    optional int32 count                    = 7;                    // 剩余次数    
+    optional int64 exValue                  = 8;                    // 已提取金额
+    optional int32 state                    = 9;                    // 提取状态 0-任务未完成 1-已完成
+    repeated ExchangeTask tasks             = 10;                   // 任务数据
+    repeated int32 payTypes                 = 11;                   // 代付通道状态
+    optional int32 checkState               = 12;                   // 验证密码状态 -1-需设置密码 0-需校验 1-已校验
+    repeated OutPayInfo payInfos            = 13;                   // 玩家绑定卡号
+}
+
+// 兑换任务
+message ExchangeTask {
+    optional int32 reason                   = 1;                        // 任务来源类型
+    optional string desc                    = 2;                        // 任务来源描述
+    optional int64 money                    = 3;                        // 订单号
+    optional double multi                   = 4;                        // 倍数
+    optional int64 curValue                 = 5;                        // 当前流水值
+    optional int32 state                    = 6;                        // 状态 0-未开始 1-进行中 2-已完成 3-放弃
+    optional int64 createTime               = 7;                        // 记录时间
+}
+
+// 兑换任务
+message OutPayInfo {
+    optional string bankName                = 1;                        // 银行名称
+    optional string cardNo                  = 2;                        // 卡号
+    optional string name                    = 3;                        // 持卡人
+    optional string email                   = 4;                        // 邮箱或验证id
+}
+
+// 玩家在线奖励
+message C2SOnlineReward { // proto=UserOnlineReward
+    optional int32 type                     = 1;                    // 0-获取数据 1-领取
+}
+message S2COnlineReward {
+    optional int32 type                     = 1;                    // 0-获取数据 1-领取
+    optional int32 curId                    = 2;                    // 当前Id
+    optional int32 total                    = 3;                    // 累计时长
+    optional int32 state                    = 4;                    // 状态 0-未完成 1-已完成 3-已结束
+    optional int64 updateTime               = 5;                    // 更新时间
+    repeated RewardInfo reward              = 6;                    // 奖品数据
+}
+
+// 玩家分享
+message C2SPlayerShare { // proto=UserPlayerShare
+    optional int32 type                     = 1;                    // 0-获取 1-分享
+    optional string content                 = 2;                    // 分享内容 fish-房间内邀请
+}
+message S2CPlayerShare {
+    optional int32 type                     = 1;                    // 0-获取 1-分享
+    optional int32 count                    = 2;                    // 今日分享次数
+    repeated RewardInfo reward              = 3;                    // 奖品数据
+    optional string content                 = 4;                    // 分享内容
+}
+
+// 玩家邀请
+message C2SPlayerInvite { // proto=UserPlayerInvite
+    optional int32 type                     = 1;                    // 0-获取数据 1-领取佣金奖励 2-领取充值奖励 3-代理详情 4-领取邀请奖励
+    optional string param                   = 2;                    // 参数 (3-分页)
+}
+message S2CPlayerInvite {
+    optional int32 type                     = 1;                    // 0-获取数据 1-领取佣金奖励 2-领取充值奖励 3-代理详情 4-领取邀请奖励
+    optional string param                   = 2;                    // 参数
+    repeated RewardInfo reward              = 3;                    // 奖励物品
+    optional AgentInfo agentInfo            = 4;                    // 代理数据
+    repeated AgentDetail detail             = 5;                    // 代理详情
+    optional AgentReward agentReward        = 6;                    // 代理奖励数据
+}
+
+// 代理奖励数据
+message AgentReward {
+    optional int64 yesterday                = 1;                    // 直属昨日流水
+    optional int32 totalMoney               = 2;                    // 累计佣金
+    optional int32 rewardMoney              = 3;                    // 已领取佣金
+    optional int32 recharge                 = 4;                    // 直属昨日充值
+    optional int32 totalRecharge            = 5;                    // 累计充值奖励
+    optional int32 rewardRecharge           = 6;                    // 已领取充值奖励
+    optional int32 validNum                 = 7;                    // 有效邀请人数
+    optional int32 totalInvite              = 8;                    // 累计邀请奖励
+    optional int32 rewardInvite             = 9;                    // 已领取邀请奖励
+    optional int32 inviteFinish             = 10;                   // 累计邀请奖励
+    optional int32 inviteIndex              = 11;                   // 已领取邀请奖励
+}
+
+// 玩家代理数据
+message AgentInfo {
+    optional int32 totalNum                 = 1;                    // 团队总人数
+    optional int32 belowNum                 = 2;                    // 直属下级人数
+    optional int64 totalDirectTurnover      = 3;                    // 直属总流水
+    optional int64 totalOtherTurnover       = 4;                    // 二级下级总流水
+    optional int32 totalReward              = 5;                    // 总佣金奖励
+    optional int32 totalDirectPay           = 6;                    // 直属总充值
+    optional int32 totalRewardPay           = 7;                    // 总充值奖励
+    optional int32 totalRewardInvite        = 8;                    // 总邀请奖励
+
+    optional int32 paramNum                 = 20;                   // 选择日期内新增
+    optional int32 paramPay                 = 21;                   // 选择日期内充值
+    optional int64 paramTurnover            = 22;                   // 选择日期内流水
+}
+
+// 修改用户头像
+message C2SModifyPlayerIcon { // proto=UserModifyPlayerIcon
+    required string nickName                = 1;                    // 玩家昵称
+    required string icon                    = 2;                    // 玩家头像
+}
+message S2CModifyPlayerIcon {
+    optional int32 playerId                 = 1;                    // 玩家Id
+    optional string nickName                = 2;                    // 玩家昵称
+    optional string icon                    = 3;                    // 玩家头像
+    optional int32 sex                      = 4;                    // 玩家性别
+    optional int32 updateInfo               = 5;                    // 修改状态 按位取值 0-未修改 1-修改头像 2-修改昵称
+}
+// 修改密码
+message C2SModifyPassword { // proto=UserModifyPassword
+    optional string oldPassword             = 1;                    // 旧的密码
+    optional string newPassword             = 2;                    // 新的密码
+}
+message S2CModifyPassword {
+    optional int32 playerId                 = 1;                    // 玩家Id
+    optional string password                = 2;                    // 新的密码
+}
+// 短信验证码
+message C2SUserVerifyCode { // proto=UserVerifyCode
+    optional string telephone               = 1;                    // 手机号码
+}
+message S2CUserVerifyCode {
+    optional string telephone               = 1;                    // 手机号码
+}
+
+// 邀请奖励
+message C2SActiveInviteReward { // ActiveInviteReward
+    optional int32 type                     = 1[default=0];            // 类型 0-获取数据 1-上报数据 2-抽奖 3-领奖
+    optional string param                   = 2;                       // 参数
+    optional string paramApp                = 3;                       // 参数App
+    optional string paramComm               = 4;                       // 公共参数
+}
+message S2CActiveInviteReward {
+    optional int32 type                     = 1;                        // 类型 0-获取数据 1-领取奖励
+    optional string param                   = 2;                        // 参数
+    optional InviteInfo invite              = 3;                        // 邀请信息
+    repeated RewardInfo reward              = 4;                        // 奖品数据
+    optional string paramApp                = 5;                        // 参数App
+    optional string paramComm               = 6;                        // 公共参数
+    repeated AgentDetail detail             = 7;                        // 代理详情
+}
+
+// 玩家代理明细
+message AgentDetail {
+    optional PlayerIcon playerIcon          = 1;                    // 玩家头像信息
+    optional int64 betValue                 = 2;                    // 下注流水
+    optional int32 totalMoney               = 3;                    // 累计奖励
+    optional int64 createTime               = 5;                    // 创建时间
+}
+
+message InviteInfo {
+    optional int32 totalMoney              = 1;                         // 总奖励金币
+    optional double curMoney               = 2;                         // 当前金币
+    optional int32 drawNum                 = 3;                         // 抽奖次数
+    optional int32 state                   = 4;                         // 状态 -1-未开始 0-未完成 1-可领取
+    repeated string confData               = 5;                         // 邀请抽奖数据（前3次展示用）
+}
+
+// 请求支付
+message C2SUserPlayerPay { // proto=UserPlayerPay
+    optional int32 goodId                   = 1;                    // 商品id
+    optional int32 type                     = 2;                    // 支付类型
+    optional string param                   = 3;                    // 支付参数
+}
+message S2CUserPlayerPay {
+    optional string result                  = 1;                    // 结果
+}
+// 请求加入第三方游戏
+message C2SUserThirdGame { // proto=UserThirdGame
+    optional int32 type                     = 1;                    // 类型 1-JiLi 2-JDB 3-PG
+    optional int32 gameId                   = 2;                    // 游戏Id
+    optional string lang                    = 3;                    // 语言
+    optional int32 gameType                 = 4;                    // 游戏类型
+    optional int32 gameListId               = 5;                    // 游戏列表id
+}
+message S2CUserThirdGame {
+    optional int32 type                     = 1;                    // 类型 1-JiLi 2-JDB
+    optional int32 gameId                   = 2;                    // 游戏Id
+    optional string result                  = 3;                    // 结果
+}
+// 玩家设置
+message C2SPlayerSet { // proto=UserPlayerSet
+    optional int32 type                     = 1;                    // 设置类型 1-语音 2-好友状态
+    optional string value                   = 2;                    // 设置的值
+}
+message S2CPlayerSet {
+    optional int32 type                     = 1;                    // 设置类型 1-语音 2-好友状态
+    optional string value                   = 2;                    // 设置的值
+}
+
+// 玩家保险箱
+message C2SGoldVault { // proto=UserGoldVault
+    optional int32 type                     = 1;                    // 类型 0-获取 1-校验密码 2-修改密码 3-存入金币 4-取出金币
+    optional string value                   = 2;                    // 值
+}
+message S2CGoldVault {
+    optional int32 type                     = 1;                    // 类型
+    optional string value                   = 2;                    // 值
+    optional int32 state                    = 3;                    // 状态 0-需校验 1-已校验
+    optional int64 gold                     = 4;                    // 金币
+    optional int64 goldVault                = 5;                    // 保险箱金币
+}
+
+// 玩家保险箱记录
+message C2SGoldVaultRecord { // proto=UserGoldVaultRecord
+    optional int32 type                     = 1;                    // 0-所有 >0 页数(每页20条)
+}
+message S2CGoldVaultRecord {
+    optional int32 type                     = 1;
+    repeated GoldVaultRecord record         = 2;                    // 保险箱记录
+}
+
+// 用户道具变化通知
+message S2CPlayerItemChange { // proto=PlayerItemChange
+    optional int32 playerId                 = 1;                     // 玩家Id
+    repeated PropertyChange change          = 2;                     // 变化道具数据
+}
+// 配置更新通知
+message S2CGameConfNotice { // proto=UserGameConfNotice
+}
+
+// 玩家破产补助
+message C2SPlayerBankrupt { // proto=UserPlayerBankrupt
+    optional int32 type                     = 1[default=0];        // 类型 0-获取数据 1-领取 2-获取福卡金币
+}
+message S2CPlayerBankrupt {
+    optional int32 type                     = 1;                    // 类型 0-获取数据 1-领取
+    optional int32 playerId                 = 2;                    // 玩家Id
+    optional int64 gold                     = 3;                    // 金币数
+    optional int64 bankruptTime             = 4;                    // 破产截止时间 -1-无次数
+    repeated RewardInfo reward              = 5;                    // 奖品数据
+    optional double fokka                   = 6;                    // 福卡数
+}
+
+// 玩家邮件
+message C2SPlayerEmail { // proto=UserPlayerEmail
+    optional int32 type                     = 1[default=0];         // 类型 0-获取数据 1-读邮件 2-领取奖励 3-删除邮件
+    repeated string emailId                 = 2;                    // 邮件id
+}
+message S2CPlayerEmail {
+    optional int32 playerId                 = 1;                    // 玩家Id
+    optional int32 type                     = 2;                    // 类型 0-获取数据 1-读邮件 2-领取奖励 3-删除邮件 4-推送新邮件
+    repeated EmailInfo email                = 3;                    // 邮件信息
+    repeated RewardInfo reward              = 4;                    // 奖品数据
+}
+
+// 检测房间是否可加入
+message C2SCheckRoom { // proto=UserCheckRoom
+    optional int32 type                     = 1;                    // 房间类型 1-捕鱼 2-棋牌
+    optional int32 roomId                   = 2;                    // 房间id
+}
+message S2CCheckRoom {
+    optional int32 type                     = 1;                    // 房间类型 1-捕鱼 2-棋牌
+    optional int32 roomId                   = 2;                    // 房间id
+}
+
+// 房间匹配房间
+message C2SMatchRoom { // proto=UserMatchRoom
+    optional int32 type                     = 1;                    // 类型 1-加入 2-退出 3-推送
+    optional int32 gameType                 = 2;                    // 游戏类型
+    optional int32 playType                 = 3;                    // 玩法类型
+}
+message S2CMatchRoom {
+    optional int32 type                     = 1;                    // 类型 1-加入 2-退出 3-推送
+    optional int32 gameType                 = 2;                    // 游戏类型
+    optional int32 playType                 = 3;                    // 玩法类型
+    optional int32 playerId                 = 4;                    // 玩家Id
+    repeated PlayerIcon player              = 5;                    // 玩家信息
+}
+
+// 通知走马灯
+message S2CMarqueeNotice { // proto=UserMarqueeNotice
+    optional int32 id                       = 1;                    // Id
+    repeated string params                  = 2;                    // 参数列表(兼容后删)
+    repeated LangInfo langParams            = 3;                    // 多语言参数列表
+    optional int32 time                     = 4[default=0];         // 延时几秒显示
+}
+
+// GM工具
+message C2SGMTool {
+    optional int32 type                     = 1;                    // 类型 1-切地图 2-召唤指定鱼 3-召唤鱼+路径 4-调整击杀概率 5-鸿福巨奖进度
+                                                                    // 21-获得道具
+    optional string param                   = 2;                    // 参数
+}
+
+// 用户注销
+message C2SUserLogout { // proto=UserLogout
+    optional int32 loginType                = 1[default=1];         // 登陆方式 按位取值 1-游客 2-微信 4-手机 8-FB 16-谷歌
+}
+message S2CUserLogout {
+    optional int32 loginType                = 1[default=1];         // 登陆方式 按位取值 1-游客 2-微信 4-手机 8-FB 16-谷歌
+}
+
+// 玩家状态变化
+message C2SUserPlayerState { // proto=UserPlayerState
+    optional int32 exState                  = 1;                    // 玩家兑换状态
+}
+message S2CUserPlayerState {
+    optional int32 exState                  = 1;                    // 玩家状态
+    optional int32 type                     = 2;                    // 类型 0-兑换 1-新手保护
+}
+
+// 个人信息
+message C2SPlayerProfile { // proto=UserPlayerProfile
+    optional int32 type                     = 1;                    // 0-获取数据 1-修改
+    optional string param                   = 2;                    // 参数
+}
+message S2CPlayerProfile {
+    optional int32 type                     = 1;                    // 0-获取数据 1-修改
+    optional string param                   = 2;                    // 参数
+}
+
+message PlayerPropChange {
+    repeated PropertyChange change          = 2;                     // 变化道具数据
+}
+
+message PlayerInfo {
+    optional PlayerIcon playerIcon          = 1;                    // 玩家头像信息
+    optional int64 gold                     = 2;                    // 金币数量
+    optional int64 createTime               = 3;                    // 创建时间
+    optional int64 goldVault                = 4;                    // 保险箱金币
+    optional int32 roundTotal               = 5;                    // 累计游戏局数
+    optional double winRate                 = 6;                    // 胜率
+    optional int64 vipExperience            = 7;                    // vip经验
+    optional string telephone               = 8;                    // 手机号码
+    optional int64 goldWin                  = 9;                    // 可兑换金币
+}
+
+
+// 新用户登录红包
+message C2SActiveRedPacket { // ActiveRedPacket
+    optional int32 type                     = 1[default=0];            // 类型 0-获取数据 1-领取奖励
+}
+message S2CActiveRedPacket {
+    optional int32 type                     = 1;                        // 类型 0-获取数据 1-领取奖励
+    optional int32 state                    = 2;                        // 状态 0-未完成 1-可领取 2-已领取 3-已结束
+    repeated RewardInfo reward              = 3;                        // 奖品数据
+    optional int64 time                     = 4;                        // 当前截至时间
+}
+
+
+
+message EmailInfo {
+    optional string id                      = 1;                    // 邮件Id
+    optional int32 state                    = 2;                    // 邮件状态 0-未读 1-已读 2-已领取 3-已删除
+    optional string title                   = 3;                    // 邮件标题
+    optional string fromName                = 4;                    // 发件人
+    optional string text                    = 6;                    // 文本内容
+    optional int64 createTime               = 7;                    // 邮件时间
+    repeated RewardInfo reward              = 8;                    // 奖励物品
+    optional int32 emailId                  = 9;                    // 邮件索引Id
+    optional string params                  = 10;                   // 邮件多语言参数
+}
+
+message ABTestInfo {
+    optional int32 type                     = 1;                    // 测试类型 0-数值测试
+    optional int32 state                    = 2;                    // 测试状态 0-无命中(默认) 1-A组 2-B组
+}
+
+// 存取记录
+message GoldVaultRecord {
+    optional int32 type                     = 1;                    // x-保险箱 1x-余额宝  x: 1-存入 2-取出 3-利息收益
+    optional int64 value                    = 2;                    // 金额
+    optional int64 time                     = 3;                    // 操作时间
+    optional string param                   = 4;                    // 展示参数
+}
+
+
+// 首充活动
+message C2SActiveFirstPay { // ActiveFirstPay
+    optional int32 type                     = 1[default=0];            // 类型 0-获取数据 1-领取奖励
+    optional string param                   = 2;                       // 参数
+}
+message S2CActiveFirstPay {
+    optional int32 type                     = 1;                        // 类型 0-获取数据 1-领取奖励
+    optional string param                   = 2;                        // 参数
+    optional int32 payValue                 = 3;                        // 首充金额
+    repeated FirstPayInfo payInfo           = 4;                        // 活动信息
+    optional string activeValue             = 5;                        // 活动流水 当前流水_总流水
+    repeated RewardInfo reward              = 6;                        // 奖品数据
+}
+
+message FirstPayInfo {
+    optional int32 id                      = 1;                         // 活动id
+    optional int32 activeValue             = 2;                         // 活动流水
+    optional int32 rewardRatio             = 3;                         // 奖励百分比
+    optional int32 rewardValue             = 4;                         // 奖励金额
+    optional int32 state                   = 5;                         // 状态 0-未完成 1-可领取 2-已领取
+}
+
+// 流水任务活动
+message C2SActiveTurnover { // ActiveTurnover
+    optional int32 type                     = 1[default=0];            // 类型 0-获取数据 1-领取奖励
+    optional string param                   = 2;                       // 参数
+}
+message S2CActiveTurnover {
+    optional int32 type                     = 1;                        // 类型 0-获取数据 1-领取奖励
+    optional string param                   = 2;                        // 参数
+    optional int32 activeValue              = 3;                        // 活动流水
+    repeated FirstPayInfo activeInfo        = 4;                        // 活动信息
+    repeated RewardInfo reward              = 6;                        // 奖品数据
+}
+
+
+
+
+
+
+

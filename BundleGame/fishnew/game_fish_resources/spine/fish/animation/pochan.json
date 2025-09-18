@@ -1,0 +1,40 @@
+{
+"skeleton": { "hash": "W+mx2Zrx5InJl5azruDRafePUi4", "spine": "3.3.07", "width": 198.4, "height": 93.6, "images": "" },
+"bones": [
+	{ "name": "root", "scaleX": 0.8, "scaleY": 0.8 }
+],
+"slots": [
+	{ "name": "pochan", "bone": "root", "attachment": "pochan" }
+],
+"skins": {
+	"default": {
+		"pochan": {
+			"pochan": { "width": 248, "height": 117 }
+		}
+	}
+},
+"animations": {
+	"animation": {
+		"bones": {
+			"root": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.1, "x": 3, "y": 3 },
+					{ "time": 0.1666, "x": 1, "y": 1 },
+					{ "time": 0.2333, "x": 0.96, "y": 0.96 },
+					{ "time": 1.3333, "x": 1, "y": 1 }
+				]
+			}
+		}
+	},
+	"animation2": {
+		"bones": {
+			"root": {
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 }
+				]
+			}
+		}
+	}
+}
+}

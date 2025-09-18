@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "a13d7db5-45c8-46e0-ac4d-974944dc010d",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 163,
+  "height": 48,
+  "platformSettings": {},
+  "subMetas": {
+    "Sports": {
+      "ver": "1.0.4",
+      "uuid": "4f521559-be18-4ba2-b340-31703d0dcb4e",
+      "rawTextureUuid": "a13d7db5-45c8-46e0-ac4d-974944dc010d",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -18,
+      "offsetY": -1.5,
+      "trimX": 1,
+      "trimY": 3,
+      "width": 125,
+      "height": 45,
+      "rawWidth": 163,
+      "rawHeight": 48,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

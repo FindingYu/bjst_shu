@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "14cec7f5-05ea-4db6-a35c-3cc99fb920e3",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 1789,
+  "height": 894,
+  "platformSettings": {},
+  "subMetas": {
+    "大小迷你扑克背景2": {
+      "ver": "1.0.4",
+      "uuid": "d7dede03-fc57-46f9-bb6a-3f365add9d7e",
+      "rawTextureUuid": "14cec7f5-05ea-4db6-a35c-3cc99fb920e3",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 1789,
+      "height": 894,
+      "rawWidth": 1789,
+      "rawHeight": 894,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

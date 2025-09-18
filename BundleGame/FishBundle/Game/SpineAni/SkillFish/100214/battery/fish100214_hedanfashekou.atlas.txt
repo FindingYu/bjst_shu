@@ -1,0 +1,27 @@
+
+fish100214_hedanfashekou.png
+size: 477,138
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+pk1
+  rotate: false
+  xy: 262, 3
+  size: 101, 133
+  orig: 101, 133
+  offset: 0, 0
+  index: -1
+pk2
+  rotate: false
+  xy: 2, 2
+  size: 258, 134
+  orig: 258, 134
+  offset: 0, 0
+  index: -1
+pk3
+  rotate: false
+  xy: 365, 19
+  size: 110, 117
+  orig: 110, 117
+  offset: 0, 0
+  index: -1

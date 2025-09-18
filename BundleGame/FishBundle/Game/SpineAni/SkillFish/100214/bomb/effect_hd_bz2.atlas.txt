@@ -1,0 +1,111 @@
+
+effect_hd_bz2.png
+size: 970,572
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: true
+  xy: 828, 48
+  size: 66, 102
+  orig: 66, 102
+  offset: 0, 0
+  index: -1
+2
+  rotate: true
+  xy: 504, 215
+  size: 111, 187
+  orig: 111, 187
+  offset: 0, 0
+  index: -1
+3
+  rotate: true
+  xy: 753, 232
+  size: 122, 203
+  orig: 122, 203
+  offset: 0, 0
+  index: -1
+4
+  rotate: true
+  xy: 256, 193
+  size: 124, 186
+  orig: 124, 186
+  offset: 0, 0
+  index: -1
+5
+  rotate: false
+  xy: 440, 26
+  size: 125, 165
+  orig: 125, 165
+  offset: 0, 0
+  index: -1
+6
+  rotate: false
+  xy: 567, 63
+  size: 125, 150
+  orig: 125, 150
+  offset: 0, 0
+  index: -1
+7
+  rotate: false
+  xy: 828, 116
+  size: 124, 114
+  orig: 124, 114
+  offset: 0, 0
+  index: -1
+8
+  rotate: false
+  xy: 694, 2
+  size: 116, 94
+  orig: 116, 94
+  offset: 0, 0
+  index: -1
+a
+  rotate: true
+  xy: 253, 10
+  size: 181, 185
+  orig: 256, 256
+  offset: 43, 40
+  index: -1
+c
+  rotate: false
+  xy: 504, 328
+  size: 247, 242
+  orig: 256, 256
+  offset: 4, 9
+  index: -1
+d
+  rotate: false
+  xy: 753, 356
+  size: 215, 214
+  orig: 215, 215
+  offset: 0, 1
+  index: -1
+e
+  rotate: false
+  xy: 2, 314
+  size: 252, 256
+  orig: 256, 256
+  offset: 4, 0
+  index: -1
+f
+  rotate: false
+  xy: 256, 319
+  size: 246, 251
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+g
+  rotate: false
+  xy: 2, 63
+  size: 249, 249
+  orig: 249, 249
+  offset: 0, 0
+  index: -1
+glow01
+  rotate: false
+  xy: 694, 98
+  size: 132, 132
+  orig: 132, 132
+  offset: 0, 0
+  index: -1

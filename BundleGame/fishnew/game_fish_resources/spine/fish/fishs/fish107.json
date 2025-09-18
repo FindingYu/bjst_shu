@@ -1,0 +1,97 @@
+{
+"skeleton": { "hash": "j9VH6WvvgbUa4H74g2NNxTh3fOk", "spine": "3.3.07", "width": 0, "height": 0, "images": "" },
+"bones": [
+	{ "name": "root", "scaleX": 0.95, "scaleY": 0.95 },
+	{ "name": "all", "parent": "root" },
+	{ "name": "dz", "parent": "all" },
+	{ "name": "jinchan", "parent": "all" },
+	{ "name": "yanjing", "parent": "all", "y": 5.36 },
+	{ "name": "yanpi", "parent": "all" }
+],
+"slots": [
+	{ "name": "H5Newfishes/招财金蟾/dz", "bone": "dz", "attachment": "H5Newfishes/招财金蟾/dz" },
+	{ "name": "jinchan", "bone": "jinchan", "attachment": "H5Newfishes/招财金蟾/jinchan" },
+	{ "name": "H5Newfishes/招财金蟾/jinchan3", "bone": "yanjing", "attachment": "H5Newfishes/招财金蟾/jinchan3" },
+	{ "name": "H5Newfishes/招财金蟾/jinchan2", "bone": "yanpi" }
+],
+"skins": {
+	"default": {
+		"H5Newfishes/招财金蟾/dz": {
+			"H5Newfishes/招财金蟾/dz": { "width": 510, "height": 508 }
+		},
+		"H5Newfishes/招财金蟾/jinchan2": {
+			"H5Newfishes/招财金蟾/jinchan2": { "y": -13.64, "rotation": -90, "width": 75, "height": 203 }
+		},
+		"H5Newfishes/招财金蟾/jinchan3": {
+			"H5Newfishes/招财金蟾/jinchan3": { "y": -15, "rotation": -90, "width": 44, "height": 170 }
+		},
+		"jinchan": {
+			"H5Newfishes/招财金蟾/jinchan": { "x": 0.25, "rotation": -90, "width": 339, "height": 304 }
+		}
+	}
+},
+"animations": {
+	"anim": {
+		"slots": {
+			"H5Newfishes/招财金蟾/dz": {
+				"attachment": [
+					{ "time": 0, "name": "H5Newfishes/招财金蟾/dz" }
+				]
+			},
+			"H5Newfishes/招财金蟾/jinchan2": {
+				"attachment": [
+					{ "time": 0, "name": null },
+					{ "time": 0.1666, "name": "H5Newfishes/招财金蟾/jinchan2" },
+					{ "time": 0.3333, "name": null },
+					{ "time": 2.5, "name": "H5Newfishes/招财金蟾/jinchan2" },
+					{ "time": 2.6666, "name": null }
+				]
+			},
+			"H5Newfishes/招财金蟾/jinchan3": {
+				"attachment": [
+					{ "time": 0, "name": "H5Newfishes/招财金蟾/jinchan3" }
+				]
+			},
+			"jinchan": {
+				"attachment": [
+					{ "time": 0, "name": "H5Newfishes/招财金蟾/jinchan" }
+				]
+			}
+		},
+		"bones": {
+			"dz": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.6666, "angle": -90 },
+					{ "time": 1.3333, "angle": -180 },
+					{ "time": 2, "angle": -270 },
+					{ "time": 2.6666, "angle": -360 }
+				]
+			},
+			"yanpi": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			}
+		}
+	},
+	"die": {
+		"bones": {
+			"all": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.3333, "angle": 240 },
+					{ "time": 0.6666, "angle": 120 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 },
+					{ "time": 0.1666, "x": 1.2, "y": 1.2 },
+					{ "time": 0.3333, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.6666, "x": 1, "y": 1 },
+					{ "time": 0.8333, "x": 0, "y": 0 }
+				]
+			}
+		}
+	}
+}
+}

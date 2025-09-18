@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "09340673-03d1-4ce6-8ee8-15ad2ef04221",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 138,
+  "height": 72,
+  "platformSettings": {},
+  "subMetas": {
+    "G2001_BG_Hall_BG": {
+      "ver": "1.0.4",
+      "uuid": "ab920868-a847-42d4-9d81-ee4958fa3aee",
+      "rawTextureUuid": "09340673-03d1-4ce6-8ee8-15ad2ef04221",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0.5,
+      "offsetY": 0,
+      "trimX": 1,
+      "trimY": 0,
+      "width": 137,
+      "height": 72,
+      "rawWidth": 138,
+      "rawHeight": 72,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

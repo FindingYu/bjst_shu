@@ -1,0 +1,32 @@
+{
+  "ver": "1.1.2",
+  "uuid": "c7103390-c0eb-4945-ac28-51c9b30afeaf",
+  "isBundle": true,
+  "bundleName": "",
+  "priority": 1,
+  "compressionType": {
+    "web-mobile": "merge_all_json",
+    "fb-instant-games": "default",
+    "android": "merge_all_json",
+    "ios": "merge_all_json"
+  },
+  "optimizeHotUpdate": {
+    "web-mobile": false,
+    "fb-instant-games": false,
+    "android": false,
+    "ios": false
+  },
+  "inlineSpriteFrames": {
+    "web-mobile": false,
+    "fb-instant-games": true,
+    "android": false,
+    "ios": false
+  },
+  "isRemoteBundle": {
+    "web-mobile": false,
+    "fb-instant-games": false,
+    "android": true,
+    "ios": true
+  },
+  "subMetas": {}
+}

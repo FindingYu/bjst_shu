@@ -1,0 +1,286 @@
+
+fish100214_fashe.png
+size: 992,847
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a0
+  rotate: false
+  xy: 714, 393
+  size: 100, 172
+  orig: 110, 180
+  offset: 5, 2
+  index: -1
+a1
+  rotate: false
+  xy: 840, 681
+  size: 99, 164
+  orig: 110, 180
+  offset: 6, 10
+  index: -1
+a2
+  rotate: true
+  xy: 820, 277
+  size: 98, 170
+  orig: 110, 180
+  offset: 6, 4
+  index: -1
+a3
+  rotate: true
+  xy: 816, 478
+  size: 99, 170
+  orig: 110, 180
+  offset: 6, 4
+  index: -1
+a4
+  rotate: false
+  xy: 682, 63
+  size: 99, 164
+  orig: 110, 180
+  offset: 6, 10
+  index: -1
+a5
+  rotate: true
+  xy: 772, 579
+  size: 100, 171
+  orig: 110, 180
+  offset: 5, 3
+  index: -1
+a6
+  rotate: false
+  xy: 783, 11
+  size: 99, 164
+  orig: 110, 180
+  offset: 6, 10
+  index: -1
+a7
+  rotate: true
+  xy: 820, 177
+  size: 98, 170
+  orig: 110, 180
+  offset: 6, 4
+  index: -1
+a8
+  rotate: true
+  xy: 816, 377
+  size: 99, 170
+  orig: 110, 180
+  offset: 6, 4
+  index: -1
+a9
+  rotate: false
+  xy: 884, 11
+  size: 99, 164
+  orig: 110, 180
+  offset: 6, 10
+  index: -1
+b0
+  rotate: true
+  xy: 657, 229
+  size: 113, 161
+  orig: 120, 170
+  offset: 4, 6
+  index: -1
+b1
+  rotate: false
+  xy: 378, 681
+  size: 114, 164
+  orig: 120, 170
+  offset: 3, 3
+  index: -1
+b2
+  rotate: false
+  xy: 374, 343
+  size: 114, 164
+  orig: 120, 170
+  offset: 3, 3
+  index: -1
+b3
+  rotate: false
+  xy: 488, 515
+  size: 114, 164
+  orig: 120, 170
+  offset: 3, 3
+  index: -1
+b4
+  rotate: false
+  xy: 374, 176
+  size: 113, 165
+  orig: 120, 170
+  offset: 4, 2
+  index: -1
+b5
+  rotate: false
+  xy: 567, 65
+  size: 113, 162
+  orig: 120, 170
+  offset: 4, 5
+  index: -1
+b6
+  rotate: false
+  xy: 452, 9
+  size: 113, 165
+  orig: 120, 170
+  offset: 4, 2
+  index: -1
+b7
+  rotate: false
+  xy: 494, 681
+  size: 114, 164
+  orig: 120, 170
+  offset: 3, 3
+  index: -1
+b8
+  rotate: false
+  xy: 610, 681
+  size: 113, 164
+  orig: 120, 170
+  offset: 4, 3
+  index: -1
+b9
+  rotate: false
+  xy: 725, 681
+  size: 113, 164
+  orig: 120, 170
+  offset: 4, 3
+  index: -1
+c0
+  rotate: true
+  xy: 171, 19
+  size: 118, 165
+  orig: 140, 190
+  offset: 11, 20
+  index: -1
+c1
+  rotate: false
+  xy: 2, 665
+  size: 132, 180
+  orig: 140, 190
+  offset: 5, 5
+  index: -1
+c2
+  rotate: false
+  xy: 136, 670
+  size: 120, 175
+  orig: 140, 190
+  offset: 8, 10
+  index: -1
+c3
+  rotate: false
+  xy: 136, 493
+  size: 120, 175
+  orig: 140, 190
+  offset: 12, 10
+  index: -1
+c4
+  rotate: false
+  xy: 2, 483
+  size: 132, 180
+  orig: 140, 190
+  offset: 3, 5
+  index: -1
+c5
+  rotate: false
+  xy: 258, 680
+  size: 118, 165
+  orig: 140, 190
+  offset: 11, 20
+  index: -1
+c6
+  rotate: false
+  xy: 2, 301
+  size: 132, 180
+  orig: 140, 190
+  offset: 5, 5
+  index: -1
+c7
+  rotate: false
+  xy: 136, 316
+  size: 120, 175
+  orig: 140, 190
+  offset: 8, 10
+  index: -1
+c8
+  rotate: false
+  xy: 136, 139
+  size: 120, 175
+  orig: 140, 190
+  offset: 12, 10
+  index: -1
+c9
+  rotate: false
+  xy: 2, 119
+  size: 132, 180
+  orig: 140, 190
+  offset: 3, 5
+  index: -1
+d0
+  rotate: true
+  xy: 489, 229
+  size: 112, 166
+  orig: 120, 170
+  offset: 4, 4
+  index: -1
+d1
+  rotate: false
+  xy: 490, 344
+  size: 110, 169
+  orig: 120, 170
+  offset: 5, 1
+  index: -1
+d2
+  rotate: false
+  xy: 338, 2
+  size: 112, 169
+  orig: 120, 170
+  offset: 4, 1
+  index: -1
+d3
+  rotate: true
+  xy: 2, 2
+  size: 115, 167
+  orig: 120, 170
+  offset: 3, 2
+  index: -1
+d4
+  rotate: false
+  xy: 258, 511
+  size: 114, 167
+  orig: 120, 170
+  offset: 3, 2
+  index: -1
+d5
+  rotate: true
+  xy: 604, 567
+  size: 112, 166
+  orig: 120, 170
+  offset: 4, 4
+  index: -1
+d6
+  rotate: false
+  xy: 602, 344
+  size: 110, 169
+  orig: 120, 170
+  offset: 5, 1
+  index: -1
+d7
+  rotate: false
+  xy: 374, 509
+  size: 112, 169
+  orig: 120, 170
+  offset: 4, 1
+  index: -1
+d8
+  rotate: false
+  xy: 258, 342
+  size: 114, 167
+  orig: 120, 170
+  offset: 3, 2
+  index: -1
+d9
+  rotate: false
+  xy: 258, 173
+  size: 114, 167
+  orig: 120, 170
+  offset: 3, 2
+  index: -1

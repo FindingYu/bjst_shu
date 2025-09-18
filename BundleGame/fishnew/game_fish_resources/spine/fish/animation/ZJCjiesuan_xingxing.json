@@ -1,0 +1,174 @@
+{
+"skeleton": { "hash": "RS2ENhmhxCY4DW2oL3SviiDvxMs", "spine": "3.3.07", "width": 461.41, "height": 160.83, "images": "" },
+"bones": [
+	{ "name": "root", "scaleX": 0.8, "scaleY": 0.8 },
+	{ "name": "XINGXING", "parent": "root", "rotation": -23.44, "x": 212.21, "y": 257.62 },
+	{ "name": "XINGXING2", "parent": "root", "rotation": 340.02, "x": 94.6, "y": 294.86, "scaleX": 0.7, "scaleY": 0.7 },
+	{ "name": "XINGXING3", "parent": "root", "rotation": 13.58, "x": -45.42, "y": 301.09, "scaleX": 1.05, "scaleY": 1.05 },
+	{ "name": "XINGXING4", "parent": "root", "rotation": 42.53, "x": -145.8, "y": 294.74, "scaleX": 0.6, "scaleY": 0.6 },
+	{ "name": "XINGXING5", "parent": "root", "rotation": 77.73, "x": -217.65, "y": 270.2 }
+],
+"slots": [
+	{ "name": "xingxing", "bone": "XINGXING", "attachment": "4/中级场结算/xingxing" },
+	{ "name": "xingxing2", "bone": "XINGXING2", "attachment": "4/中级场结算/xingxing" },
+	{ "name": "xingxing3", "bone": "XINGXING3", "attachment": "4/中级场结算/xingxing" },
+	{ "name": "xingxing4", "bone": "XINGXING4", "attachment": "4/中级场结算/xingxing" },
+	{ "name": "xingxing5", "bone": "XINGXING5", "attachment": "4/中级场结算/xingxing" }
+],
+"skins": {
+	"default": {
+		"xingxing": {
+			"4/中级场结算/xingxing": { "width": 79, "height": 132 }
+		},
+		"xingxing2": {
+			"4/中级场结算/xingxing": { "width": 79, "height": 132 }
+		},
+		"xingxing3": {
+			"4/中级场结算/xingxing": { "x": -24.74, "y": 3.14, "scaleX": -1, "rotation": -27.16, "width": 79, "height": 132 }
+		},
+		"xingxing4": {
+			"4/中级场结算/xingxing": { "x": -24.74, "y": 3.14, "scaleX": -1, "rotation": -27.16, "width": 79, "height": 132 }
+		},
+		"xingxing5": {
+			"4/中级场结算/xingxing": { "x": -24.74, "y": 3.14, "scaleX": -1, "rotation": -27.16, "width": 79, "height": 132 }
+		}
+	}
+},
+"animations": {
+	"animation1": {
+		"slots": {
+			"xingxing": {
+				"color": [
+					{ "time": 0, "color": "ffffff00" },
+					{ "time": 0.2666, "color": "ffffffff" }
+				]
+			},
+			"xingxing2": {
+				"color": [
+					{ "time": 0, "color": "ffffff00" },
+					{ "time": 0.2666, "color": "ffffffff" }
+				]
+			},
+			"xingxing3": {
+				"color": [
+					{ "time": 0, "color": "ffffff00" },
+					{ "time": 0.2666, "color": "ffffffff" }
+				]
+			},
+			"xingxing4": {
+				"color": [
+					{ "time": 0, "color": "ffffff00" },
+					{ "time": 0.2666, "color": "ffffffff" }
+				]
+			},
+			"xingxing5": {
+				"color": [
+					{ "time": 0, "color": "ffffff00" },
+					{ "time": 0.2666, "color": "ffffffff" }
+				]
+			}
+		},
+		"bones": {
+			"XINGXING": {
+				"translate": [
+					{ "time": 0, "x": -223.44, "y": -119.49 },
+					{ "time": 0.2666, "x": 0, "y": 0 },
+					{ "time": 0.7666, "x": -14.47, "y": -14.5 },
+					{ "time": 1.2666, "x": 0, "y": 0 },
+					{ "time": 1.7666, "x": -14.47, "y": -14.5 },
+					{ "time": 2.2666, "x": 0, "y": 0 }
+				]
+			},
+			"XINGXING2": {
+				"translate": [
+					{ "time": 0, "x": -98.32, "y": -147.49 },
+					{ "time": 0.2666, "x": 0, "y": 0 },
+					{ "time": 0.7666, "x": 9.76, "y": 15.16 },
+					{ "time": 1.2666, "x": 0, "y": 0 },
+					{ "time": 1.7666, "x": 9.76, "y": 15.16 },
+					{ "time": 2.2666, "x": 0, "y": 0 }
+				]
+			},
+			"XINGXING3": {
+				"translate": [
+					{ "time": 0, "x": 73.74, "y": -164.84 },
+					{ "time": 0.2666, "x": 0, "y": 0 },
+					{ "time": 0.7666, "x": 4.07, "y": -16.87 },
+					{ "time": 1.2666, "x": 0, "y": 0 },
+					{ "time": 1.7666, "x": 3.55, "y": -14.68 },
+					{ "time": 2.2666, "x": 0, "y": 0 }
+				]
+			},
+			"XINGXING4": {
+				"translate": [
+					{ "time": 0, "x": 163.39, "y": -138.81 },
+					{ "time": 0.2666, "x": 0, "y": 0 },
+					{ "time": 0.7666, "x": -8.74, "y": 9.53 },
+					{ "time": 1.2666, "x": 0, "y": 0 },
+					{ "time": 1.7666, "x": -8.74, "y": 9.53 },
+					{ "time": 2.2666, "x": 0, "y": 0 }
+				]
+			},
+			"XINGXING5": {
+				"translate": [
+					{ "time": 0, "x": 258.83, "y": -95.43 },
+					{ "time": 0.2666, "x": 0, "y": 0 },
+					{ "time": 0.7666, "x": 23.41, "y": -13.02 },
+					{ "time": 1.2666, "x": 0, "y": 0 },
+					{ "time": 1.7666, "x": 24.25, "y": -13.21 },
+					{ "time": 2.2666, "x": 0, "y": 0 }
+				]
+			}
+		}
+	},
+	"animation2": {
+		"bones": {
+			"XINGXING": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.5, "x": -14.47, "y": -14.5 },
+					{ "time": 1, "x": 0, "y": 0 },
+					{ "time": 1.5, "x": -14.47, "y": -14.5 },
+					{ "time": 2, "x": 0, "y": 0 }
+				]
+			},
+			"XINGXING2": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.5, "x": 9.76, "y": 15.16 },
+					{ "time": 1, "x": 0, "y": 0 },
+					{ "time": 1.5, "x": 9.76, "y": 15.16 },
+					{ "time": 2, "x": 0, "y": 0 }
+				]
+			},
+			"XINGXING3": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.5, "x": 4.07, "y": -16.87 },
+					{ "time": 1, "x": 0, "y": 0 },
+					{ "time": 1.5, "x": 3.55, "y": -14.68 },
+					{ "time": 2, "x": 0, "y": 0 }
+				]
+			},
+			"XINGXING4": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.5, "x": -8.74, "y": 9.53 },
+					{ "time": 1, "x": 0, "y": 0 },
+					{ "time": 1.5, "x": -8.74, "y": 9.53 },
+					{ "time": 2, "x": 0, "y": 0 }
+				]
+			},
+			"XINGXING5": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.5, "x": 23.41, "y": -13.02 },
+					{ "time": 1, "x": 0, "y": 0 },
+					{ "time": 1.5, "x": 24.25, "y": -13.21 },
+					{ "time": 2, "x": 0, "y": 0 }
+				]
+			}
+		}
+	}
+}
+}

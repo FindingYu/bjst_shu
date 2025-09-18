@@ -1,0 +1,167 @@
+
+fish_100206.png
+size: 803,188
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: false
+  xy: 221, 2
+  size: 91, 85
+  orig: 91, 85
+  offset: 0, 0
+  index: -1
+2
+  rotate: true
+  xy: 585, 2
+  size: 91, 87
+  orig: 91, 87
+  offset: 0, 0
+  index: -1
+3
+  rotate: true
+  xy: 377, 94
+  size: 92, 103
+  orig: 92, 103
+  offset: 0, 0
+  index: -1
+4
+  rotate: false
+  xy: 585, 95
+  size: 92, 91
+  orig: 92, 91
+  offset: 0, 0
+  index: -1
+5
+  rotate: true
+  xy: 482, 94
+  size: 92, 101
+  orig: 92, 101
+  offset: 0, 0
+  index: -1
+6
+  rotate: false
+  xy: 679, 99
+  size: 92, 87
+  orig: 92, 87
+  offset: 0, 0
+  index: -1
+a
+  rotate: false
+  xy: 2, 2
+  size: 15, 9
+  orig: 31, 62
+  offset: 0, 53
+  index: -1
+b
+  rotate: false
+  xy: 561, 30
+  size: 13, 14
+  orig: 13, 14
+  offset: 0, 0
+  index: -1
+c
+  rotate: false
+  xy: 773, 114
+  size: 24, 27
+  orig: 24, 28
+  offset: 0, 1
+  index: -1
+d
+  rotate: true
+  xy: 414, 2
+  size: 21, 37
+  orig: 21, 37
+  offset: 0, 0
+  index: -1
+e
+  rotate: false
+  xy: 773, 143
+  size: 28, 18
+  orig: 28, 18
+  offset: 0, 0
+  index: -1
+f
+  rotate: false
+  xy: 742, 2
+  size: 40, 17
+  orig: 40, 17
+  offset: 0, 0
+  index: -1
+g
+  rotate: false
+  xy: 453, 5
+  size: 44, 18
+  orig: 44, 18
+  offset: 0, 0
+  index: -1
+h
+  rotate: true
+  xy: 561, 46
+  size: 46, 19
+  orig: 46, 19
+  offset: 0, 0
+  index: -1
+i
+  rotate: true
+  xy: 742, 21
+  size: 36, 25
+  orig: 36, 25
+  offset: 0, 0
+  index: -1
+ice
+  rotate: false
+  xy: 2, 13
+  size: 217, 173
+  orig: 217, 173
+  offset: 0, 0
+  index: -1
+j
+  rotate: false
+  xy: 742, 59
+  size: 29, 38
+  orig: 29, 38
+  offset: 0, 0
+  index: -1
+k
+  rotate: false
+  xy: 512, 20
+  size: 47, 72
+  orig: 47, 72
+  offset: 0, 0
+  index: -1
+l
+  rotate: true
+  xy: 773, 163
+  size: 23, 28
+  orig: 23, 28
+  offset: 0, 0
+  index: -1
+m
+  rotate: false
+  xy: 221, 89
+  size: 154, 97
+  orig: 154, 97
+  offset: 0, 0
+  index: -1
+zd1
+  rotate: true
+  xy: 414, 25
+  size: 67, 96
+  orig: 67, 96
+  offset: 0, 0
+  index: -1
+zd2
+  rotate: true
+  xy: 314, 16
+  size: 71, 98
+  orig: 71, 98
+  offset: 0, 0
+  index: -1
+zd3
+  rotate: false
+  xy: 679, 2
+  size: 61, 95
+  orig: 61, 95
+  offset: 0, 0
+  index: -1

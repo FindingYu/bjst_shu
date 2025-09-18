@@ -1,0 +1,48 @@
+
+net_202202.png
+size: 966,253
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+glow
+  rotate: false
+  xy: 832, 119
+  size: 132, 132
+  orig: 132, 132
+  offset: 0, 0
+  index: -1
+js2
+  rotate: false
+  xy: 253, 12
+  size: 240, 239
+  orig: 256, 256
+  offset: 8, 9
+  index: -1
+js3
+  rotate: false
+  xy: 725, 7
+  size: 105, 244
+  orig: 128, 256
+  offset: 6, 12
+  index: -1
+k
+  rotate: false
+  xy: 2, 2
+  size: 249, 249
+  orig: 256, 256
+  offset: 5, 3
+  index: -1
+l
+  rotate: false
+  xy: 832, 8
+  size: 109, 109
+  orig: 111, 111
+  offset: 1, 1
+  index: -1
+s
+  rotate: false
+  xy: 495, 18
+  size: 228, 233
+  orig: 256, 256
+  offset: 15, 14
+  index: -1

@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "76e5b063-f85d-452a-a53d-9ac1a10aa36f",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 144,
+  "height": 67,
+  "platformSettings": {},
+  "subMetas": {
+    "今天预估佣金文字": {
+      "ver": "1.0.4",
+      "uuid": "827f30f2-be29-4572-9d3d-d982046f359a",
+      "rawTextureUuid": "76e5b063-f85d-452a-a53d-9ac1a10aa36f",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -0.5,
+      "offsetY": 0.5,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 143,
+      "height": 66,
+      "rawWidth": 144,
+      "rawHeight": 67,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

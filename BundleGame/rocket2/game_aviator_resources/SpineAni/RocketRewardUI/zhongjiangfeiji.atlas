@@ -1,0 +1,314 @@
+
+zhongjiangfeiji.png
+size: 1174,544
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1/000000
+  rotate: true
+  xy: 2, 45
+  size: 180, 101
+  orig: 180, 101
+  offset: 0, 0
+  index: -1
+1/000001
+  rotate: true
+  xy: 105, 45
+  size: 180, 101
+  orig: 180, 101
+  offset: 0, 0
+  index: -1
+1/000002
+  rotate: true
+  xy: 189, 362
+  size: 180, 101
+  orig: 180, 101
+  offset: 0, 0
+  index: -1
+1/000003
+  rotate: false
+  xy: 189, 259
+  size: 180, 101
+  orig: 180, 101
+  offset: 0, 0
+  index: -1
+1/000004
+  rotate: true
+  xy: 292, 362
+  size: 180, 101
+  orig: 180, 101
+  offset: 0, 0
+  index: -1
+1/000005
+  rotate: true
+  xy: 208, 77
+  size: 180, 101
+  orig: 180, 101
+  offset: 0, 0
+  index: -1
+1/000006
+  rotate: true
+  xy: 311, 77
+  size: 180, 101
+  orig: 180, 101
+  offset: 0, 0
+  index: -1
+1/000007
+  rotate: false
+  xy: 371, 259
+  size: 180, 101
+  orig: 180, 101
+  offset: 0, 0
+  index: -1
+1/000008
+  rotate: true
+  xy: 414, 77
+  size: 180, 101
+  orig: 180, 101
+  offset: 0, 0
+  index: -1
+1/000009
+  rotate: true
+  xy: 517, 77
+  size: 180, 101
+  orig: 180, 101
+  offset: 0, 0
+  index: -1
+1/000010
+  rotate: true
+  xy: 395, 362
+  size: 180, 101
+  orig: 180, 101
+  offset: 0, 0
+  index: -1
+1/000011
+  rotate: true
+  xy: 498, 362
+  size: 180, 101
+  orig: 180, 101
+  offset: 0, 0
+  index: -1
+1/000012
+  rotate: false
+  xy: 553, 259
+  size: 180, 101
+  orig: 180, 101
+  offset: 0, 0
+  index: -1
+1/000013
+  rotate: true
+  xy: 620, 77
+  size: 180, 101
+  orig: 180, 101
+  offset: 0, 0
+  index: -1
+1/000014
+  rotate: true
+  xy: 723, 77
+  size: 180, 101
+  orig: 180, 101
+  offset: 0, 0
+  index: -1
+1/000015
+  rotate: true
+  xy: 601, 362
+  size: 180, 101
+  orig: 180, 101
+  offset: 0, 0
+  index: -1
+1/000016
+  rotate: true
+  xy: 704, 362
+  size: 180, 101
+  orig: 180, 101
+  offset: 0, 0
+  index: -1
+1/000017
+  rotate: false
+  xy: 735, 259
+  size: 180, 101
+  orig: 180, 101
+  offset: 0, 0
+  index: -1
+1/000018
+  rotate: true
+  xy: 826, 77
+  size: 180, 101
+  orig: 180, 101
+  offset: 0, 0
+  index: -1
+1/000019
+  rotate: true
+  xy: 807, 362
+  size: 180, 101
+  orig: 180, 101
+  offset: 0, 0
+  index: -1
+1/000020
+  rotate: true
+  xy: 910, 362
+  size: 180, 101
+  orig: 180, 101
+  offset: 0, 0
+  index: -1
+1/000021
+  rotate: false
+  xy: 917, 259
+  size: 180, 101
+  orig: 180, 101
+  offset: 0, 0
+  index: -1
+1/000022
+  rotate: true
+  xy: 1013, 362
+  size: 180, 101
+  orig: 180, 101
+  offset: 0, 0
+  index: -1
+1/000023
+  rotate: true
+  xy: 929, 77
+  size: 180, 101
+  orig: 180, 101
+  offset: 0, 0
+  index: -1
+fx_tex_smoke_05
+  rotate: false
+  xy: 1032, 54
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+图层 10
+  rotate: true
+  xy: 786, 2
+  size: 73, 48
+  orig: 78, 48
+  offset: 3, 0
+  index: -1
+图层 12
+  rotate: true
+  xy: 836, 2
+  size: 73, 48
+  orig: 78, 48
+  offset: 3, 0
+  index: -1
+图层 14
+  rotate: true
+  xy: 886, 2
+  size: 73, 48
+  orig: 78, 48
+  offset: 3, 0
+  index: -1
+图层 16
+  rotate: false
+  xy: 1099, 312
+  size: 73, 48
+  orig: 78, 48
+  offset: 3, 0
+  index: -1
+图层 18
+  rotate: true
+  xy: 1116, 469
+  size: 73, 48
+  orig: 78, 48
+  offset: 3, 0
+  index: -1
+图层 2
+  rotate: true
+  xy: 586, 2
+  size: 73, 48
+  orig: 78, 48
+  offset: 3, 0
+  index: -1
+图层 20
+  rotate: true
+  xy: 1116, 394
+  size: 73, 48
+  orig: 78, 48
+  offset: 3, 0
+  index: -1
+图层 22
+  rotate: false
+  xy: 1099, 262
+  size: 73, 48
+  orig: 78, 48
+  offset: 3, 0
+  index: -1
+图层 24
+  rotate: false
+  xy: 1099, 212
+  size: 73, 48
+  orig: 78, 48
+  offset: 3, 0
+  index: -1
+图层 26
+  rotate: true
+  xy: 1032, 184
+  size: 73, 48
+  orig: 78, 48
+  offset: 3, 0
+  index: -1
+图层 28
+  rotate: true
+  xy: 936, 2
+  size: 73, 48
+  orig: 78, 48
+  offset: 3, 0
+  index: -1
+图层 30
+  rotate: false
+  xy: 986, 4
+  size: 73, 48
+  orig: 78, 48
+  offset: 3, 0
+  index: -1
+图层 4
+  rotate: true
+  xy: 636, 2
+  size: 73, 48
+  orig: 78, 48
+  offset: 3, 0
+  index: -1
+图层 6
+  rotate: true
+  xy: 686, 2
+  size: 73, 48
+  orig: 78, 48
+  offset: 3, 0
+  index: -1
+图层 8
+  rotate: true
+  xy: 736, 2
+  size: 73, 48
+  orig: 78, 48
+  offset: 3, 0
+  index: -1
+火焰-序列-584245_01
+  rotate: false
+  xy: 336, 7
+  size: 124, 68
+  orig: 126, 73
+  offset: 2, 2
+  index: -1
+火焰-序列-584245_02
+  rotate: false
+  xy: 208, 6
+  size: 126, 69
+  orig: 126, 73
+  offset: 0, 2
+  index: -1
+火焰-序列-584245_03
+  rotate: false
+  xy: 462, 7
+  size: 122, 68
+  orig: 126, 73
+  offset: 2, 2
+  index: -1
+火箭
+  rotate: false
+  xy: 2, 227
+  size: 185, 315
+  orig: 185, 315
+  offset: 0, 0
+  index: -1

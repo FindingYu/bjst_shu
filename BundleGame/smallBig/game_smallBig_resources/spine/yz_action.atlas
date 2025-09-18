@@ -1,0 +1,27 @@
+
+yz_action.png
+size: 667,549
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: false
+  xy: 2, 2
+  size: 568, 545
+  orig: 577, 575
+  offset: 0, 21
+  index: -1
+Snow_particles
+  rotate: false
+  xy: 572, 440
+  size: 8, 12
+  orig: 8, 12
+  offset: 0, 0
+  index: -1
+guang01
+  rotate: false
+  xy: 572, 454
+  size: 93, 93
+  orig: 93, 93
+  offset: 0, 0
+  index: -1

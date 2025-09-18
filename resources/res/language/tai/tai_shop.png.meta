@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "a07c511e-4c93-40b4-accd-b644afc775e6",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 95,
+  "height": 36,
+  "platformSettings": {},
+  "subMetas": {
+    "tai_shop": {
+      "ver": "1.0.4",
+      "uuid": "81331a3f-014d-40ce-b57a-de4f1b1c092b",
+      "rawTextureUuid": "a07c511e-4c93-40b4-accd-b644afc775e6",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0.5,
+      "trimX": 0,
+      "trimY": 1,
+      "width": 95,
+      "height": 33,
+      "rawWidth": 95,
+      "rawHeight": 36,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

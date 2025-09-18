@@ -1,0 +1,78 @@
+{
+"skeleton": { "hash": "hcCt03/txIyARUjk3DTbEmP7CPI", "spine": "3.6.53", "width": 0, "height": 0, "images": "" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "jiaobiao1", "parent": "root" },
+	{ "name": "g", "parent": "jiaobiao1" }
+],
+"slots": [
+	{ "name": "jiaobiao2", "bone": "jiaobiao1", "attachment": "4/jiaobiao/jiaobiao1" },
+	{ "name": "jiaobiao_text1", "bone": "jiaobiao1", "attachment": "4/jiaobiao/jiaobiao_text1" },
+	{ "name": "g", "bone": "g", "attachment": "4/jiaobiao/jiaobiao1_00009", "blend": "additive" }
+],
+"skins": {
+	"default": {
+		"g": {
+			"4/jiaobiao/jiaobiao1_00000": { "width": 95, "height": 53 },
+			"4/jiaobiao/jiaobiao1_00001": { "width": 95, "height": 53 },
+			"4/jiaobiao/jiaobiao1_00002": { "width": 95, "height": 53 },
+			"4/jiaobiao/jiaobiao1_00003": { "width": 95, "height": 53 },
+			"4/jiaobiao/jiaobiao1_00004": { "width": 95, "height": 53 },
+			"4/jiaobiao/jiaobiao1_00005": { "width": 95, "height": 53 },
+			"4/jiaobiao/jiaobiao1_00006": { "width": 95, "height": 53 },
+			"4/jiaobiao/jiaobiao1_00007": { "width": 95, "height": 53 },
+			"4/jiaobiao/jiaobiao1_00008": { "width": 95, "height": 53 },
+			"4/jiaobiao/jiaobiao1_00009": { "width": 95, "height": 53 }
+		},
+		"jiaobiao2": {
+			"4/jiaobiao/jiaobiao1": { "width": 95, "height": 53 }
+		},
+		"jiaobiao_text1": {
+			"4/jiaobiao/jiaobiao_text1": { "y": 6, "width": 80, "height": 29 }
+		}
+	}
+},
+"animations": {
+	"animation": {
+		"slots": {
+			"g": {
+				"attachment": [
+					{ "time": 0, "name": null },
+					{ "time": 0.0667, "name": "4/jiaobiao/jiaobiao1_00000" },
+					{ "time": 0.1333, "name": "4/jiaobiao/jiaobiao1_00001" },
+					{ "time": 0.2, "name": "4/jiaobiao/jiaobiao1_00002" },
+					{ "time": 0.2667, "name": "4/jiaobiao/jiaobiao1_00003" },
+					{ "time": 0.3333, "name": "4/jiaobiao/jiaobiao1_00004" },
+					{ "time": 0.4, "name": "4/jiaobiao/jiaobiao1_00005" },
+					{ "time": 0.4667, "name": "4/jiaobiao/jiaobiao1_00006" },
+					{ "time": 0.5333, "name": "4/jiaobiao/jiaobiao1_00007" },
+					{ "time": 0.6, "name": "4/jiaobiao/jiaobiao1_00008" },
+					{ "time": 0.6667, "name": "4/jiaobiao/jiaobiao1_00009" },
+					{ "time": 0.7333, "name": null }
+				]
+			}
+		},
+		"bones": {
+			"jiaobiao1": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.5, "x": 0, "y": 5 },
+					{ "time": 1, "x": 0, "y": 0 },
+					{ "time": 1.5, "x": 0, "y": 5 },
+					{ "time": 2, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 2, "x": 1, "y": 1 },
+					{ "time": 2.2333, "x": 0, "y": 0 },
+					{ "time": 2.4333, "x": 1.1, "y": 1.1 },
+					{ "time": 2.6333, "x": 0.6, "y": 0.6 },
+					{ "time": 2.8, "x": 1, "y": 1 },
+					{ "time": 2.9667, "x": 0.8, "y": 0.8 },
+					{ "time": 3.1333, "x": 1, "y": 1 }
+				]
+			}
+		}
+	}
+}
+}

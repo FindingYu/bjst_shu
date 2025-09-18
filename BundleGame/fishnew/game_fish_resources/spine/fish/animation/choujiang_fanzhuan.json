@@ -1,0 +1,131 @@
+{
+"skeleton": { "hash": "1BoG4t/hQBYhGU2Tmc5Fs99KtEM", "spine": "3.3.07", "width": 0, "height": 0, "images": "" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "back", "parent": "root" },
+	{ "name": "front", "parent": "root" },
+	{ "name": "guangquan", "parent": "root" }
+],
+"slots": [
+	{ "name": "back", "bone": "back", "attachment": "3/抽奖奖券/background" },
+	{ "name": "front", "bone": "front", "attachment": "3/抽奖奖券/choujaingpai_front" },
+	{ "name": "guangquan", "bone": "guangquan", "attachment": "3/抽奖奖券/guangquan" },
+	{ "name": "guangquan2", "bone": "guangquan", "attachment": "3/抽奖奖券/guangquan", "blend": "additive" }
+],
+"skins": {
+	"default": {
+		"back": {
+			"3/抽奖奖券/background": { "width": 190, "height": 259 }
+		},
+		"front": {
+			"3/抽奖奖券/choujaingpai_front": { "width": 192, "height": 260 }
+		},
+		"guangquan": {
+			"3/抽奖奖券/guangquan": { "x": 1, "y": 4.84, "width": 300, "height": 380 }
+		},
+		"guangquan2": {
+			"3/抽奖奖券/guangquan": { "x": 1, "y": 4.84, "width": 300, "height": 380 }
+		}
+	}
+},
+"animations": {
+	"animation1": {
+		"slots": {
+			"guangquan": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"guangquan2": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			}
+		},
+		"bones": {
+			"back": {
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 },
+					{ "time": 0.3333, "x": 0, "y": 0 },
+					{ "time": 0.5, "x": -0.1, "y": 0.5 },
+					{ "time": 0.6666, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 1, "x": 1, "y": 1 }
+				]
+			},
+			"front": {
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 },
+					{ "time": 0.3333, "x": 0.1, "y": 0.5 },
+					{ "time": 0.5, "x": 0, "y": 0 }
+				]
+			}
+		}
+	},
+	"animation2": {
+		"slots": {
+			"back": {
+				"color": [
+					{ "time": 0, "color": "ffffffff" }
+				]
+			},
+			"guangquan": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"guangquan2": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			}
+		},
+		"bones": {
+			"front": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.1666, "x": 0, "y": 0 },
+					{ "time": 0.3333, "x": 0.1, "y": 0.5 },
+					{ "time": 0.6666, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 1, "x": 1, "y": 1 }
+				]
+			},
+			"back": {
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 },
+					{ "time": 0.1666, "x": 0.1, "y": 0.5 },
+					{ "time": 0.3333, "x": 0, "y": 0 }
+				]
+			}
+		},
+		"drawOrder": [
+			{
+				"time": 0,
+				"offsets": [
+					{ "slot": "back", "offset": 1 }
+				]
+			}
+		]
+	},
+	"animation3": {
+		"slots": {
+			"back": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"front": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"guangquan2": {
+				"color": [
+					{ "time": 0, "color": "ffffff00" },
+					{ "time": 0.3333, "color": "ffffffff" },
+					{ "time": 0.6666, "color": "ffffff00" }
+				]
+			}
+		}
+	}
+}
+}

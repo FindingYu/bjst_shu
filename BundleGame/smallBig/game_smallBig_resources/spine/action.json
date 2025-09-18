@@ -1,0 +1,83 @@
+{
+"skeleton": {
+	"hash": "+C3soFDAdujektxTxFrWOkhNhRk",
+	"spine": "3.8.99",
+	"x": -609.14,
+	"y": -593.11,
+	"width": 1600,
+	"height": 884.58,
+	"images": "",
+	"audio": "C:/Users/Administrator/Desktop/images"
+},
+"bones": [
+	{ "name": "root" },
+	{ "name": "15/aaa (1)", "parent": "root", "y": 227.47 }
+],
+"slots": [
+	{ "name": "15/aaa (1)", "bone": "15/aaa (1)", "attachment": "15/aaa (16)", "blend": "additive" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"15/aaa (1)": {
+				"15/aaa (1)": { "width": 128, "height": 128 },
+				"15/aaa (2)": { "width": 128, "height": 128 },
+				"15/aaa (3)": { "width": 128, "height": 128 },
+				"15/aaa (4)": { "width": 128, "height": 128 },
+				"15/aaa (5)": { "width": 128, "height": 128 },
+				"15/aaa (6)": { "width": 128, "height": 128 },
+				"15/aaa (7)": { "width": 128, "height": 128 },
+				"15/aaa (8)": { "width": 128, "height": 128 },
+				"15/aaa (9)": { "width": 128, "height": 128 },
+				"15/aaa (10)": { "width": 128, "height": 128 },
+				"15/aaa (11)": { "width": 128, "height": 128 },
+				"15/aaa (12)": { "width": 128, "height": 128 },
+				"15/aaa (13)": { "width": 128, "height": 128 },
+				"15/aaa (14)": { "width": 128, "height": 128 },
+				"15/aaa (15)": { "width": 128, "height": 128 },
+				"15/aaa (16)": { "width": 128, "height": 128 }
+			}
+		}
+	}
+],
+"animations": {
+	"action": {
+		"slots": {
+			"15/aaa (1)": {
+				"color": [
+					{ "color": "ffffff8f" }
+				],
+				"attachment": [
+					{ "name": "15/aaa (1)" },
+					{ "time": 0.0667, "name": "15/aaa (2)" },
+					{ "time": 0.1, "name": "15/aaa (3)" },
+					{ "time": 0.2, "name": "15/aaa (4)" },
+					{ "time": 0.2667, "name": "15/aaa (5)" },
+					{ "time": 0.3, "name": "15/aaa (6)" },
+					{ "time": 0.4, "name": "15/aaa (7)" },
+					{ "time": 0.4667, "name": "15/aaa (8)" },
+					{ "time": 0.5333, "name": "15/aaa (9)" },
+					{ "time": 0.5667, "name": "15/aaa (10)" },
+					{ "time": 0.6667, "name": "15/aaa (11)" },
+					{ "time": 0.7333, "name": "15/aaa (12)" },
+					{ "time": 0.7667, "name": "15/aaa (13)" },
+					{ "time": 0.8333, "name": "15/aaa (14)" },
+					{ "time": 0.9333, "name": "15/aaa (15)" },
+					{ "time": 0.9667, "name": "15/aaa (16)" }
+				]
+			}
+		},
+		"bones": {
+			"15/aaa (1)": {
+				"translate": [
+					{ "y": -230.7 }
+				],
+				"scale": [
+					{ "x": 1.457, "y": 1.2 }
+				]
+			}
+		}
+	}
+}
+}

@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "6ebae13c-f8a1-4d6b-826e-987a7a15df82",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 617,
+  "height": 363,
+  "platformSettings": {},
+  "subMetas": {
+    "轨迹": {
+      "ver": "1.0.4",
+      "uuid": "1072fffe-9743-465c-85fb-e54c4cd98a4d",
+      "rawTextureUuid": "6ebae13c-f8a1-4d6b-826e-987a7a15df82",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": -35.5,
+      "trimX": 0,
+      "trimY": 71,
+      "width": 617,
+      "height": 292,
+      "rawWidth": 617,
+      "rawHeight": 363,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

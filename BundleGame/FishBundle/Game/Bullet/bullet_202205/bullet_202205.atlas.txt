@@ -1,0 +1,62 @@
+
+bullet_202205.png
+size: 158,543
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+huo_0
+  rotate: true
+  xy: 80, 165
+  size: 122, 76
+  orig: 150, 90
+  offset: 14, 7
+  index: -1
+huo_1
+  rotate: true
+  xy: 84, 293
+  size: 122, 69
+  orig: 150, 90
+  offset: 12, 11
+  index: -1
+huo_2
+  rotate: true
+  xy: 2, 156
+  size: 131, 76
+  orig: 150, 90
+  offset: 5, 7
+  index: -1
+huo_3
+  rotate: true
+  xy: 84, 417
+  size: 124, 70
+  orig: 150, 90
+  offset: 6, 10
+  index: -1
+huo_4
+  rotate: false
+  xy: 2, 2
+  size: 121, 76
+  orig: 150, 90
+  offset: 15, 7
+  index: -1
+huo_5
+  rotate: false
+  xy: 2, 80
+  size: 127, 74
+  orig: 150, 90
+  offset: 9, 10
+  index: -1
+huo_6
+  rotate: true
+  xy: 2, 410
+  size: 131, 80
+  orig: 150, 90
+  offset: 5, 7
+  index: -1
+huo_7
+  rotate: true
+  xy: 2, 289
+  size: 119, 79
+  orig: 150, 90
+  offset: 12, 10
+  index: -1

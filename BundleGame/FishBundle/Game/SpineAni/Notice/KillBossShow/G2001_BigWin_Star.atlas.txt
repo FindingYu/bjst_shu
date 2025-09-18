@@ -1,0 +1,83 @@
+
+G2001_BigWin_Star.png
+size: 128,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Eff/Star/STAR_00
+  rotate: false
+  xy: 110, 107
+  size: 11, 11
+  orig: 33, 32
+  offset: 0, 12
+  index: -1
+Eff/Star/STAR_01
+  rotate: false
+  xy: 52, 25
+  size: 17, 28
+  orig: 33, 32
+  offset: 0, 3
+  index: -1
+Eff/Star/STAR_02
+  rotate: true
+  xy: 2, 2
+  size: 18, 31
+  orig: 33, 32
+  offset: 1, 1
+  index: -1
+Eff/Star/STAR_03
+  rotate: false
+  xy: 89, 86
+  size: 19, 32
+  orig: 33, 32
+  offset: 2, 0
+  index: -1
+Eff/Star/STAR_04
+  rotate: true
+  xy: 67, 65
+  size: 19, 32
+  orig: 33, 32
+  offset: 4, 0
+  index: -1
+Eff/Star/STAR_05
+  rotate: false
+  xy: 67, 86
+  size: 20, 32
+  orig: 33, 32
+  offset: 6, 0
+  index: -1
+Eff/Star/STAR_06
+  rotate: false
+  xy: 2, 22
+  size: 22, 31
+  orig: 33, 32
+  offset: 7, 0
+  index: -1
+Eff/Star/STAR_07
+  rotate: false
+  xy: 26, 25
+  size: 24, 28
+  orig: 33, 32
+  offset: 8, 1
+  index: -1
+Eff/Star/STAR_08
+  rotate: true
+  xy: 101, 63
+  size: 21, 25
+  orig: 33, 32
+  offset: 12, 0
+  index: -1
+Eff/Star/STAR_09
+  rotate: true
+  xy: 35, 6
+  size: 17, 23
+  orig: 33, 32
+  offset: 16, 0
+  index: -1
+STAR
+  rotate: false
+  xy: 2, 55
+  size: 63, 63
+  orig: 65, 63
+  offset: 1, 0
+  index: -1

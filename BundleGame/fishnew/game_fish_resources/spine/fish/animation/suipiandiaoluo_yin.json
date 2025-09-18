@@ -1,0 +1,39 @@
+{
+"skeleton": { "hash": "dFJzvbq2UZ/fToIxvwxfaenCS5U", "spine": "3.6.53", "width": 128, "height": 128 },
+"bones": [
+	{ "name": "root" },
+	{ "name": "jinbi", "parent": "root" }
+],
+"slots": [
+	{ "name": "1", "bone": "jinbi", "attachment": "suipian_yin" }
+],
+"skins": {
+	"default": {
+		"1": {
+			"suipian_yin": { "width": 128, "height": 128 }
+		}
+	}
+},
+"animations": {
+	"animation": {
+		"bones": {
+			"jinbi": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.1667, "x": 0, "y": 100 },
+					{ "time": 0.3333, "x": 0, "y": 0 },
+					{ "time": 0.5, "x": 0, "y": 50 },
+					{ "time": 0.6667, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 },
+					{ "time": 0.1667, "x": 0.978, "y": 1.03 },
+					{ "time": 0.3333, "x": 1, "y": 0.963 },
+					{ "time": 0.5, "x": 0.978, "y": 1.007 },
+					{ "time": 0.6667, "x": 1, "y": 1 }
+				]
+			}
+		}
+	}
+}
+}

@@ -1,0 +1,111 @@
+
+effect_ui_zidong0.png
+size: 1024,64
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect_ui_zidong0
+  rotate: false
+  xy: 2, 3
+  size: 54, 48
+  orig: 56, 56
+  offset: 0, 5
+  index: -1
+effect_ui_zidong1
+  rotate: false
+  xy: 58, 3
+  size: 53, 48
+  orig: 56, 56
+  offset: 0, 5
+  index: -1
+effect_ui_zidong10
+  rotate: false
+  xy: 655, 4
+  size: 51, 47
+  orig: 56, 56
+  offset: 3, 5
+  index: -1
+effect_ui_zidong11
+  rotate: false
+  xy: 708, 3
+  size: 50, 48
+  orig: 56, 56
+  offset: 4, 4
+  index: -1
+effect_ui_zidong12
+  rotate: false
+  xy: 760, 3
+  size: 50, 48
+  orig: 56, 56
+  offset: 4, 4
+  index: -1
+effect_ui_zidong13
+  rotate: false
+  xy: 494, 4
+  size: 52, 47
+  orig: 56, 56
+  offset: 1, 4
+  index: -1
+effect_ui_zidong14
+  rotate: false
+  xy: 168, 3
+  size: 53, 48
+  orig: 56, 56
+  offset: 0, 4
+  index: -1
+effect_ui_zidong2
+  rotate: false
+  xy: 223, 3
+  size: 52, 48
+  orig: 56, 56
+  offset: 1, 5
+  index: -1
+effect_ui_zidong3
+  rotate: false
+  xy: 277, 2
+  size: 52, 49
+  orig: 56, 56
+  offset: 1, 5
+  index: -1
+effect_ui_zidong4
+  rotate: false
+  xy: 113, 3
+  size: 53, 48
+  orig: 56, 56
+  offset: 1, 6
+  index: -1
+effect_ui_zidong5
+  rotate: false
+  xy: 386, 4
+  size: 52, 47
+  orig: 56, 56
+  offset: 2, 6
+  index: -1
+effect_ui_zidong6
+  rotate: false
+  xy: 331, 4
+  size: 53, 47
+  orig: 56, 56
+  offset: 2, 6
+  index: -1
+effect_ui_zidong7
+  rotate: false
+  xy: 601, 5
+  size: 52, 46
+  orig: 56, 56
+  offset: 3, 7
+  index: -1
+effect_ui_zidong8
+  rotate: false
+  xy: 440, 4
+  size: 52, 47
+  orig: 56, 56
+  offset: 3, 6
+  index: -1
+effect_ui_zidong9
+  rotate: false
+  xy: 548, 4
+  size: 51, 47
+  orig: 56, 56
+  offset: 3, 5
+  index: -1

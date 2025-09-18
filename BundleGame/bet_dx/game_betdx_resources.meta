@@ -1,0 +1,28 @@
+{
+  "ver": "1.1.2",
+  "uuid": "2fd53cb7-3a27-43cd-a51b-4f02f71b0e52",
+  "isBundle": true,
+  "bundleName": "",
+  "priority": 1,
+  "compressionType": {
+    "web-mobile": "merge_all_json",
+    "android": "merge_all_json",
+    "ios": "merge_all_json"
+  },
+  "optimizeHotUpdate": {
+    "web-mobile": false,
+    "android": false,
+    "ios": false
+  },
+  "inlineSpriteFrames": {
+    "web-mobile": false,
+    "android": false,
+    "ios": false
+  },
+  "isRemoteBundle": {
+    "web-mobile": false,
+    "android": true,
+    "ios": true
+  },
+  "subMetas": {}
+}

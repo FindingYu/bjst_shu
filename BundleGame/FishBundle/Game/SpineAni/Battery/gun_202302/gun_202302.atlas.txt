@@ -1,0 +1,90 @@
+
+gun_202302.png
+size: 689,518
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a
+  rotate: false
+  xy: 2, 173
+  size: 169, 343
+  orig: 169, 343
+  offset: 0, 0
+  index: -1
+c
+  rotate: true
+  xy: 2, 14
+  size: 157, 205
+  orig: 157, 205
+  offset: 0, 0
+  index: -1
+d
+  rotate: false
+  xy: 439, 100
+  size: 126, 164
+  orig: 126, 164
+  offset: 0, 0
+  index: -1
+lizib
+  rotate: false
+  xy: 567, 149
+  size: 17, 17
+  orig: 17, 17
+  offset: 0, 0
+  index: -1
+liziz
+  rotate: false
+  xy: 173, 208
+  size: 17, 17
+  orig: 17, 17
+  offset: 0, 0
+  index: -1
+sheji0
+  rotate: false
+  xy: 439, 15
+  size: 108, 83
+  orig: 110, 87
+  offset: 2, 0
+  index: -1
+sheji1
+  rotate: false
+  xy: 567, 168
+  size: 114, 96
+  orig: 114, 96
+  offset: 0, 0
+  index: -1
+tk
+  rotate: true
+  xy: 2, 2
+  size: 10, 45
+  orig: 10, 45
+  offset: 0, 0
+  index: -1
+y
+  rotate: false
+  xy: 173, 227
+  size: 33, 31
+  orig: 33, 31
+  offset: 0, 0
+  index: -1
+z1
+  rotate: false
+  xy: 209, 26
+  size: 228, 232
+  orig: 256, 256
+  offset: 12, 12
+  index: -1
+z2
+  rotate: false
+  xy: 431, 266
+  size: 256, 250
+  orig: 256, 250
+  offset: 0, 0
+  index: -1
+z4
+  rotate: false
+  xy: 173, 260
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1

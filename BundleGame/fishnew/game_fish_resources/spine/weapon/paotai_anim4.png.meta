@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "384f818b-f8d2-4f86-b17f-14f12d278709",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 207,
+  "height": 139,
+  "platformSettings": {},
+  "subMetas": {
+    "paotai_anim4": {
+      "ver": "1.0.4",
+      "uuid": "bb0a6313-c7d3-4c2c-9bcb-0b53bd173723",
+      "rawTextureUuid": "384f818b-f8d2-4f86-b17f-14f12d278709",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 1,
+      "trimY": 1,
+      "width": 205,
+      "height": 137,
+      "rawWidth": 207,
+      "rawHeight": 139,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

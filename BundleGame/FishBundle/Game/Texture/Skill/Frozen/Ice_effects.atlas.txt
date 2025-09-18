@@ -1,0 +1,76 @@
+
+Ice_effects.png
+size: 691,306
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a1
+  rotate: true
+  xy: 514, 122
+  size: 182, 168
+  orig: 182, 168
+  offset: 0, 0
+  index: -1
+b1
+  rotate: false
+  xy: 306, 5
+  size: 169, 136
+  orig: 169, 136
+  offset: 0, 0
+  index: -1
+c1
+  rotate: false
+  xy: 306, 143
+  size: 206, 161
+  orig: 206, 161
+  offset: 0, 0
+  index: -1
+lizi
+  rotate: false
+  xy: 684, 206
+  size: 5, 98
+  orig: 5, 98
+  offset: 0, 0
+  index: -1
+s1
+  rotate: false
+  xy: 477, 2
+  size: 48, 29
+  orig: 48, 29
+  offset: 0, 0
+  index: -1
+s2
+  rotate: false
+  xy: 537, 39
+  size: 45, 39
+  orig: 45, 39
+  offset: 0, 0
+  index: -1
+s3
+  rotate: false
+  xy: 477, 93
+  size: 34, 48
+  orig: 34, 48
+  offset: 0, 0
+  index: -1
+s4
+  rotate: false
+  xy: 537, 80
+  size: 48, 40
+  orig: 48, 40
+  offset: 0, 0
+  index: -1
+xuehua
+  rotate: false
+  xy: 477, 33
+  size: 58, 58
+  orig: 64, 64
+  offset: 3, 3
+  index: -1
+yan
+  rotate: false
+  xy: 2, 10
+  size: 302, 294
+  orig: 302, 294
+  offset: 0, 0
+  index: -1

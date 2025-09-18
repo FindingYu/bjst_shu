@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "f41d4fb7-f442-492f-ba17-565202c8633b",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 369,
+  "height": 444,
+  "platformSettings": {},
+  "subMetas": {
+    "美女": {
+      "ver": "1.0.4",
+      "uuid": "f6c8ad1e-c361-4160-82ce-c63b0f3e20d2",
+      "rawTextureUuid": "f41d4fb7-f442-492f-ba17-565202c8633b",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -7.5,
+      "offsetY": 4.5,
+      "trimX": 4,
+      "trimY": 1,
+      "width": 346,
+      "height": 433,
+      "rawWidth": 369,
+      "rawHeight": 444,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

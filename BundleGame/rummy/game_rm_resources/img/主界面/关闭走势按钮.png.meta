@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "147a52e4-e737-49f4-a8e4-c89ebbdb6da1",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 177,
+  "height": 49,
+  "platformSettings": {},
+  "subMetas": {
+    "关闭走势按钮": {
+      "ver": "1.0.4",
+      "uuid": "14fb38af-6cd8-47a3-a675-231e88297eb0",
+      "rawTextureUuid": "147a52e4-e737-49f4-a8e4-c89ebbdb6da1",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -1.5,
+      "offsetY": 2,
+      "trimX": 1,
+      "trimY": 1,
+      "width": 172,
+      "height": 43,
+      "rawWidth": 177,
+      "rawHeight": 49,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

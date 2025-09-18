@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "1ceeb032-8e92-41d5-b570-e4b78f5acfc1",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 121,
+  "height": 118,
+  "platformSettings": {},
+  "subMetas": {
+    "phone1": {
+      "ver": "1.0.4",
+      "uuid": "3b44d19c-8052-4f2b-9bb6-80688fa5a1b3",
+      "rawTextureUuid": "1ceeb032-8e92-41d5-b570-e4b78f5acfc1",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 1,
+      "offsetY": 2.5,
+      "trimX": 17,
+      "trimY": 3,
+      "width": 89,
+      "height": 107,
+      "rawWidth": 121,
+      "rawHeight": 118,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

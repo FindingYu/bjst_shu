@@ -1,0 +1,138 @@
+{
+"skeleton": { "hash": "E2PS1AZI6r8sGcMFyo6DwlhAivc", "spine": "3.8.99", "x": -99.5, "y": -70, "width": 200, "height": 140 },
+"bones": [
+	{ "name": "root" },
+	{
+		"name": "light",
+		"parent": "root",
+		"rotation": -157.05,
+		"x": -1343.81,
+		"y": -566.05,
+		"scaleX": 5,
+		"scaleY": -0.8
+	},
+	{ "name": "attack", "parent": "root" },
+	{
+		"name": "glow",
+		"parent": "root",
+		"rotation": -51,
+		"x": -75.68,
+		"y": -27.79,
+		"scaleX": 0.5,
+		"scaleY": 0.5
+	}
+],
+"slots": [
+	{ "name": "light", "bone": "light", "blend": "additive" },
+	{ "name": "enemy", "bone": "attack", "attachment": "enemy" },
+	{ "name": "glow", "bone": "glow", "blend": "additive" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"enemy": {
+				"enemy": { "x": 0.5, "width": 200, "height": 140 }
+			},
+			"glow": {
+				"glow": { "width": 300, "height": 100 }
+			},
+			"light": {
+				"light_02": { "width": 600, "height": 150 },
+				"light_04": { "width": 600, "height": 150 },
+				"light_06": { "width": 600, "height": 150 },
+				"light_08": { "width": 600, "height": 150 },
+				"light_10": { "width": 600, "height": 150 },
+				"light_12": { "width": 600, "height": 150 },
+				"light_14": { "width": 600, "height": 150 },
+				"light_16": { "width": 600, "height": 150 },
+				"light_18": { "width": 600, "height": 150 }
+			}
+		}
+	}
+],
+"animations": {
+	"attack": {
+		"slots": {
+			"glow": {
+				"color": [
+					{ "time": 0.1667, "color": "ffffffff", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.2667, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "glow" }
+				]
+			},
+			"light": {
+				"attachment": [
+					{ "name": "light_02" },
+					{ "time": 0.0333, "name": "light_04" },
+					{ "time": 0.1, "name": "light_06" },
+					{ "time": 0.1333, "name": "light_08" },
+					{ "time": 0.2, "name": "light_10" },
+					{ "time": 0.2333, "name": "light_12" },
+					{ "time": 0.3, "name": "light_14" },
+					{ "time": 0.3333, "name": "light_16" },
+					{ "time": 0.4, "name": "light_18" },
+					{ "time": 0.4333, "name": null }
+				]
+			}
+		},
+		"bones": {
+			"root": {
+				"translate": [
+					{ "x": 2.84, "y": 2.84 }
+				]
+			},
+			"glow": {
+				"rotate": [
+					{ "angle": -0.11 }
+				],
+				"translate": [
+					{ "x": -0.81, "y": 1.62 }
+				],
+				"scale": [
+					{ "x": 0, "y": 0, "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.2, "x": 2, "y": 2 }
+				]
+			}
+		}
+	},
+	"idle": {
+		"slots": {
+			"light": {
+				"color": [
+					{ "color": "ffffff01" }
+				]
+			}
+		},
+		"bones": {
+			"light": {
+				"translate": [
+					{ "x": -624.27, "y": 1030.73 }
+				],
+				"scale": [
+					{ "x": 2.943, "y": 0.739 }
+				]
+			},
+			"root": {
+				"translate": [
+					{ "x": 2.84, "y": 2.84 }
+				]
+			},
+			"attack": {
+				"rotate": [
+					{ "curve": 0.25, "c3": 0.625, "c4": 0.5 },
+					{ "time": 0.5, "angle": -1, "curve": 0.375, "c2": 0.5, "c3": 0.75 },
+					{ "time": 1 }
+				],
+				"translate": [
+					{ "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.5, "y": -10.84, "curve": 0.25, "c3": 0.75 },
+					{ "time": 1 }
+				]
+			}
+		}
+	}
+}
+}

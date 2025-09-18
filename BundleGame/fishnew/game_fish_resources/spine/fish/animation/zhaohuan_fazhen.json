@@ -1,0 +1,136 @@
+{
+"skeleton": { "hash": "CYVzQWrdrPo80EQM7Qs8hfCK4dA", "spine": "3.3.07", "width": 0, "height": 0, "images": "" },
+"bones": [
+	{ "name": "root", "scaleX": 0.85, "scaleY": 0.85 },
+	{ "name": "fazhen", "parent": "root" },
+	{ "name": "glow", "parent": "root" },
+	{ "name": "sj", "parent": "root" }
+],
+"slots": [
+	{ "name": "zhaohuan/fz_00000", "bone": "fazhen", "attachment": "zhaohuan/fz_00000" },
+	{ "name": "zhaohuan/sanjiao_1", "bone": "sj", "blend": "additive" },
+	{ "name": "zhaohuan/sanjiao_00009", "bone": "root", "attachment": "zhaohuan/sanjiao_00009", "blend": "additive" },
+	{ "name": "zhaohuan/glow_00000", "bone": "glow", "attachment": "zhaohuan/glow_00000", "blend": "additive" }
+],
+"skins": {
+	"default": {
+		"zhaohuan/fz_00000": {
+			"zhaohuan/fz_00000": { "rotation": 0.12, "width": 300, "height": 300 }
+		},
+		"zhaohuan/glow_00000": {
+			"zhaohuan/glow_00000": { "width": 300, "height": 300 }
+		},
+		"zhaohuan/sanjiao_00009": {
+			"zhaohuan/sanjiao_00009": { "width": 300, "height": 300 }
+		},
+		"zhaohuan/sanjiao_1": {
+			"zhaohuan/sanjiao_00001": { "width": 300, "height": 300 },
+			"zhaohuan/sanjiao_00002": { "width": 300, "height": 300 },
+			"zhaohuan/sanjiao_00003": { "width": 300, "height": 300 },
+			"zhaohuan/sanjiao_00004": { "width": 300, "height": 300 },
+			"zhaohuan/sanjiao_00005": { "width": 300, "height": 300 },
+			"zhaohuan/sanjiao_00006": { "width": 300, "height": 300 },
+			"zhaohuan/sanjiao_00007": { "width": 300, "height": 300 },
+			"zhaohuan/sanjiao_00008": { "width": 300, "height": 300 },
+			"zhaohuan/sanjiao_00009": { "width": 300, "height": 300 }
+		}
+	}
+},
+"events": {
+	"fangyu": {}
+},
+"animations": {
+	"animation": {
+		"slots": {
+			"zhaohuan/fz_00000": {
+				"color": [
+					{ "time": 0, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 0.6666, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 1.8666, "color": "ffffffff" },
+					{ "time": 3, "color": "ffffff00" }
+				]
+			},
+			"zhaohuan/glow_00000": {
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 1.1666, "color": "ffffff00" },
+					{ "time": 1.2666, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 1.3666, "color": "ffffffff" },
+					{ "time": 2, "color": "ffffff58" },
+					{ "time": 2.5, "color": "ffffff00" }
+				]
+			},
+			"zhaohuan/sanjiao_1": {
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.8333, "color": "ffffff00" },
+					{ "time": 0.8666, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 1.8333, "color": "ffffffff" },
+					{ "time": 2.3333, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "time": 0.8666, "name": "zhaohuan/sanjiao_00001" },
+					{ "time": 0.9, "name": "zhaohuan/sanjiao_00002" },
+					{ "time": 0.9333, "name": "zhaohuan/sanjiao_00003" },
+					{ "time": 0.9666, "name": "zhaohuan/sanjiao_00004" },
+					{ "time": 1, "name": "zhaohuan/sanjiao_00005" },
+					{ "time": 1.0333, "name": "zhaohuan/sanjiao_00006" },
+					{ "time": 1.0666, "name": "zhaohuan/sanjiao_00007" },
+					{ "time": 1.1, "name": "zhaohuan/sanjiao_00008" },
+					{ "time": 1.1333, "name": "zhaohuan/sanjiao_00009" }
+				]
+			},
+			"zhaohuan/sanjiao_00009": {
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 1.1, "color": "ffffff00" },
+					{ "time": 1.1333, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 1.5, "color": "ffffffff" },
+					{ "time": 2, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 2.6666, "color": "ffffff00" }
+				]
+			}
+		},
+		"bones": {
+			"fazhen": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.3333, "angle": 180 },
+					{ "time": 0.6666, "angle": 360 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.6666, "x": 1, "y": 1 }
+				]
+			},
+			"glow": {
+				"rotate": [
+					{ "time": 2.8333, "angle": -9 }
+				]
+			}
+		},
+		"events": [
+			{ "time": 1.2666, "name": "fangyu" }
+		]
+	},
+	"animation2": {
+		"slots": {
+			"zhaohuan/glow_00000": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"zhaohuan/sanjiao_1": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"zhaohuan/sanjiao_00009": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			}
+		}
+	}
+}
+}

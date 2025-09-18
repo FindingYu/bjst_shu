@@ -1,0 +1,90 @@
+
+lightning.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+shandian2_00012
+  rotate: true
+  xy: 569, 902
+  size: 122, 204
+  orig: 360, 780
+  offset: 167, 361
+  index: -1
+shandian2_00013
+  rotate: true
+  xy: 376, 421
+  size: 174, 453
+  orig: 360, 780
+  offset: 113, 120
+  index: -1
+shandian2_00014
+  rotate: true
+  xy: 0, 772
+  size: 142, 435
+  orig: 360, 780
+  offset: 133, 120
+  index: -1
+shandian2_00015
+  rotate: true
+  xy: 0, 233
+  size: 186, 443
+  orig: 360, 780
+  offset: 94, 116
+  index: -1
+shandian2_00016
+  rotate: true
+  xy: 437, 752
+  size: 148, 434
+  orig: 360, 780
+  offset: 151, 125
+  index: -1
+shandian2_00017
+  rotate: true
+  xy: 0, 621
+  size: 149, 423
+  orig: 360, 780
+  offset: 154, 125
+  index: -1
+shandian2_00018
+  rotate: true
+  xy: 147, 916
+  size: 108, 420
+  orig: 360, 780
+  offset: 170, 125
+  index: -1
+shandian2_00019
+  rotate: false
+  xy: 873, 618
+  size: 151, 406
+  orig: 360, 780
+  offset: 154, 124
+  index: -1
+shandian2_00020
+  rotate: true
+  xy: 445, 221
+  size: 198, 394
+  orig: 360, 780
+  offset: 96, 123
+  index: -1
+shandian2_00021
+  rotate: true
+  xy: 425, 597
+  size: 153, 382
+  orig: 360, 780
+  offset: 148, 124
+  index: -1
+shandian2_00022
+  rotate: true
+  xy: 0, 466
+  size: 153, 374
+  orig: 360, 780
+  offset: 147, 124
+  index: -1
+shandian2_00023
+  rotate: true
+  xy: 0, 956
+  size: 68, 145
+  orig: 360, 780
+  offset: 146, 259
+  index: -1

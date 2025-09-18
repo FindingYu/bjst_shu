@@ -1,0 +1,87 @@
+{
+"skeleton": { "hash": "ozBovoI8CGR+4aZBDkP4GyQ2ZjA", "spine": "3.3.07", "width": 280, "height": 150, "images": "" },
+"bones": [
+	{ "name": "root" }
+],
+"slots": [
+	{
+		"name": "UI2/buyuchangnei/caiquanshuoming/cqsmicon_000",
+		"bone": "root",
+		"attachment": "UI2/buyuchangnei/caiquanshuoming/cqsmicon_012"
+	},
+	{
+		"name": "UI2/buyuchangnei/caiquanshuoming/cqsmiconSg_002",
+		"bone": "root",
+		"attachment": "UI2/buyuchangnei/caiquanshuoming/cqsmiconSg_010"
+	}
+],
+"skins": {
+	"default": {
+		"UI2/buyuchangnei/caiquanshuoming/cqsmiconSg_002": {
+			"UI2/buyuchangnei/caiquanshuoming/cqsmiconSg_002": { "width": 280, "height": 150 },
+			"UI2/buyuchangnei/caiquanshuoming/cqsmiconSg_003": { "width": 280, "height": 150 },
+			"UI2/buyuchangnei/caiquanshuoming/cqsmiconSg_004": { "width": 280, "height": 150 },
+			"UI2/buyuchangnei/caiquanshuoming/cqsmiconSg_005": { "width": 280, "height": 150 },
+			"UI2/buyuchangnei/caiquanshuoming/cqsmiconSg_006": { "width": 280, "height": 150 },
+			"UI2/buyuchangnei/caiquanshuoming/cqsmiconSg_007": { "width": 280, "height": 150 },
+			"UI2/buyuchangnei/caiquanshuoming/cqsmiconSg_008": { "width": 280, "height": 150 },
+			"UI2/buyuchangnei/caiquanshuoming/cqsmiconSg_009": { "width": 280, "height": 150 },
+			"UI2/buyuchangnei/caiquanshuoming/cqsmiconSg_010": { "width": 280, "height": 150 }
+		},
+		"UI2/buyuchangnei/caiquanshuoming/cqsmicon_000": {
+			"UI2/buyuchangnei/caiquanshuoming/cqsmicon_000": { "width": 280, "height": 150 },
+			"UI2/buyuchangnei/caiquanshuoming/cqsmicon_001": { "width": 280, "height": 150 },
+			"UI2/buyuchangnei/caiquanshuoming/cqsmicon_002": { "width": 280, "height": 150 },
+			"UI2/buyuchangnei/caiquanshuoming/cqsmicon_003": { "width": 280, "height": 150 },
+			"UI2/buyuchangnei/caiquanshuoming/cqsmicon_004": { "width": 280, "height": 150 },
+			"UI2/buyuchangnei/caiquanshuoming/cqsmicon_005": { "width": 280, "height": 150 },
+			"UI2/buyuchangnei/caiquanshuoming/cqsmicon_006": { "width": 280, "height": 150 },
+			"UI2/buyuchangnei/caiquanshuoming/cqsmicon_007": { "width": 280, "height": 150 },
+			"UI2/buyuchangnei/caiquanshuoming/cqsmicon_008": { "width": 280, "height": 150 },
+			"UI2/buyuchangnei/caiquanshuoming/cqsmicon_009": { "width": 280, "height": 150 },
+			"UI2/buyuchangnei/caiquanshuoming/cqsmicon_010": { "width": 280, "height": 150 },
+			"UI2/buyuchangnei/caiquanshuoming/cqsmicon_011": { "width": 280, "height": 150 },
+			"UI2/buyuchangnei/caiquanshuoming/cqsmicon_012": { "width": 280, "height": 150 }
+		}
+	}
+},
+"animations": {
+	"animation": {
+		"slots": {
+			"UI2/buyuchangnei/caiquanshuoming/cqsmiconSg_002": {
+				"attachment": [
+					{ "time": 0, "name": null },
+					{ "time": 0.0666, "name": "UI2/buyuchangnei/caiquanshuoming/cqsmiconSg_002" },
+					{ "time": 0.1333, "name": "UI2/buyuchangnei/caiquanshuoming/cqsmiconSg_003" },
+					{ "time": 0.2, "name": "UI2/buyuchangnei/caiquanshuoming/cqsmiconSg_004" },
+					{ "time": 0.2666, "name": "UI2/buyuchangnei/caiquanshuoming/cqsmiconSg_005" },
+					{ "time": 0.3333, "name": "UI2/buyuchangnei/caiquanshuoming/cqsmiconSg_006" },
+					{ "time": 0.4, "name": "UI2/buyuchangnei/caiquanshuoming/cqsmiconSg_007" },
+					{ "time": 0.4666, "name": "UI2/buyuchangnei/caiquanshuoming/cqsmiconSg_008" },
+					{ "time": 0.5333, "name": "UI2/buyuchangnei/caiquanshuoming/cqsmiconSg_009" },
+					{ "time": 0.6, "name": "UI2/buyuchangnei/caiquanshuoming/cqsmiconSg_010" },
+					{ "time": 0.6666, "name": null }
+				]
+			},
+			"UI2/buyuchangnei/caiquanshuoming/cqsmicon_000": {
+				"attachment": [
+					{ "time": 0, "name": "UI2/buyuchangnei/caiquanshuoming/cqsmicon_000" },
+					{ "time": 0.0666, "name": "UI2/buyuchangnei/caiquanshuoming/cqsmicon_001" },
+					{ "time": 0.1333, "name": "UI2/buyuchangnei/caiquanshuoming/cqsmicon_002" },
+					{ "time": 0.2, "name": "UI2/buyuchangnei/caiquanshuoming/cqsmicon_003" },
+					{ "time": 0.2666, "name": "UI2/buyuchangnei/caiquanshuoming/cqsmicon_004" },
+					{ "time": 0.3333, "name": "UI2/buyuchangnei/caiquanshuoming/cqsmicon_005" },
+					{ "time": 0.4, "name": "UI2/buyuchangnei/caiquanshuoming/cqsmicon_006" },
+					{ "time": 0.4666, "name": "UI2/buyuchangnei/caiquanshuoming/cqsmicon_007" },
+					{ "time": 0.5333, "name": "UI2/buyuchangnei/caiquanshuoming/cqsmicon_008" },
+					{ "time": 0.6, "name": "UI2/buyuchangnei/caiquanshuoming/cqsmicon_009" },
+					{ "time": 0.6666, "name": "UI2/buyuchangnei/caiquanshuoming/cqsmicon_010" },
+					{ "time": 0.7333, "name": "UI2/buyuchangnei/caiquanshuoming/cqsmicon_011" },
+					{ "time": 0.8, "name": "UI2/buyuchangnei/caiquanshuoming/cqsmicon_012" },
+					{ "time": 0.8666, "name": "UI2/buyuchangnei/caiquanshuoming/cqsmicon_000" }
+				]
+			}
+		}
+	}
+}
+}

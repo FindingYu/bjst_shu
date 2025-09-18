@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "5d2765ca-ec1e-4444-9ceb-01ff8cf3fe7e",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 242,
+  "height": 240,
+  "platformSettings": {},
+  "subMetas": {
+    "子游戏": {
+      "ver": "1.0.4",
+      "uuid": "73b73588-4e65-4336-94a0-6789dbc78105",
+      "rawTextureUuid": "5d2765ca-ec1e-4444-9ceb-01ff8cf3fe7e",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -1,
+      "offsetY": 0.5,
+      "trimX": 2,
+      "trimY": 2,
+      "width": 236,
+      "height": 235,
+      "rawWidth": 242,
+      "rawHeight": 240,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

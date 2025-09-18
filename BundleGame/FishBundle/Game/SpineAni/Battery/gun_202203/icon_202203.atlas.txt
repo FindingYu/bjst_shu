@@ -1,0 +1,34 @@
+
+icon_202203.png
+size: 636,304
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a
+  rotate: false
+  xy: 2, 2
+  size: 280, 300
+  orig: 280, 300
+  offset: 0, 0
+  index: -1
+b
+  rotate: false
+  xy: 284, 6
+  size: 258, 296
+  orig: 258, 296
+  offset: 0, 0
+  index: -1
+c
+  rotate: false
+  xy: 544, 159
+  size: 90, 143
+  orig: 90, 143
+  offset: 0, 0
+  index: -1
+d
+  rotate: false
+  xy: 544, 14
+  size: 90, 143
+  orig: 90, 143
+  offset: 0, 0
+  index: -1

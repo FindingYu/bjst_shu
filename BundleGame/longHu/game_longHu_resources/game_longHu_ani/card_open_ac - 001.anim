@@ -1,0 +1,139 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "card_open_ac",
+  "_objFlags": 0,
+  "_native": "",
+  "_duration": 4,
+  "sample": 60,
+  "speed": 1.4,
+  "wrapMode": 1,
+  "curveData": {
+    "paths": {
+      "poker_mask": {
+        "props": {
+          "width": [
+            {
+              "frame": 0,
+              "value": 88
+            },
+            {
+              "frame": 0.9833333333333333,
+              "value": 44
+            },
+            {
+              "frame": 1.4833333333333334,
+              "value": 44
+            },
+            {
+              "frame": 2.5166666666666666,
+              "value": 88
+            },
+            {
+              "frame": 3,
+              "value": 88
+            },
+            {
+              "frame": 4,
+              "value": 0
+            }
+          ],
+          "active": [
+            {
+              "frame": 0,
+              "value": true
+            },
+            {
+              "frame": 4,
+              "value": false
+            }
+          ]
+        }
+      },
+      "poker_show": {
+        "props": {
+          "x": [
+            {
+              "frame": 0,
+              "value": -44
+            },
+            {
+              "frame": 1,
+              "value": 44
+            },
+            {
+              "frame": 1.5,
+              "value": 44
+            },
+            {
+              "frame": 2.5,
+              "value": -44
+            },
+            {
+              "frame": 3,
+              "value": -44
+            },
+            {
+              "frame": 3.9833333333333334,
+              "value": 88
+            }
+          ],
+          "width": [
+            {
+              "frame": 0,
+              "value": 0
+            },
+            {
+              "frame": 1,
+              "value": 44
+            },
+            {
+              "frame": 1.5,
+              "value": 44
+            },
+            {
+              "frame": 2.5,
+              "value": 0
+            },
+            {
+              "frame": 3,
+              "value": 0
+            },
+            {
+              "frame": 3.9833333333333334,
+              "value": 88
+            }
+          ],
+          "active": [
+            {
+              "frame": 0,
+              "value": true
+            },
+            {
+              "frame": 3.9833333333333334,
+              "value": false
+            }
+          ]
+        }
+      },
+      "poker_card_front": {
+        "props": {
+          "active": [
+            {
+              "frame": 0,
+              "value": false
+            },
+            {
+              "frame": 2,
+              "value": false
+            },
+            {
+              "frame": 4,
+              "value": true
+            }
+          ]
+        }
+      }
+    }
+  },
+  "events": []
+}

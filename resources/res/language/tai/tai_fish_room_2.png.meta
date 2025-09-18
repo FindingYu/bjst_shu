@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "6afda46e-7683-4049-96fa-c69d8d8090e4",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 116,
+  "height": 88,
+  "platformSettings": {},
+  "subMetas": {
+    "tai_fish_room_2": {
+      "ver": "1.0.4",
+      "uuid": "187b6330-3903-474e-8a9f-953a8fec4a93",
+      "rawTextureUuid": "6afda46e-7683-4049-96fa-c69d8d8090e4",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 116,
+      "height": 88,
+      "rawWidth": 116,
+      "rawHeight": 88,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

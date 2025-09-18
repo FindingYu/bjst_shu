@@ -1,0 +1,97 @@
+
+wing_203201.png
+size: 234,524
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a
+  rotate: false
+  xy: 2, 2
+  size: 69, 52
+  orig: 69, 52
+  offset: 0, 0
+  index: -1
+b
+  rotate: true
+  xy: 130, 11
+  size: 35, 49
+  orig: 35, 49
+  offset: 0, 0
+  index: -1
+c
+  rotate: false
+  xy: 79, 53
+  size: 66, 62
+  orig: 66, 62
+  offset: 0, 0
+  index: -1
+d
+  rotate: true
+  xy: 79, 117
+  size: 142, 71
+  orig: 142, 71
+  offset: 0, 0
+  index: -1
+e
+  rotate: true
+  xy: 205, 433
+  size: 89, 26
+  orig: 89, 26
+  offset: 0, 0
+  index: -1
+effect3
+  rotate: true
+  xy: 2, 267
+  size: 255, 120
+  orig: 256, 128
+  offset: 1, 6
+  index: -1
+f
+  rotate: false
+  xy: 147, 48
+  size: 76, 32
+  orig: 76, 32
+  offset: 0, 0
+  index: -1
+g
+  rotate: true
+  xy: 73, 7
+  size: 44, 55
+  orig: 44, 55
+  offset: 0, 0
+  index: -1
+h
+  rotate: false
+  xy: 124, 261
+  size: 94, 119
+  orig: 94, 119
+  offset: 0, 0
+  index: -1
+i
+  rotate: true
+  xy: 152, 184
+  size: 75, 80
+  orig: 75, 80
+  offset: 0, 0
+  index: -1
+j
+  rotate: true
+  xy: 2, 56
+  size: 209, 75
+  orig: 209, 75
+  offset: 0, 0
+  index: -1
+k
+  rotate: true
+  xy: 152, 82
+  size: 100, 72
+  orig: 100, 72
+  offset: 0, 0
+  index: -1
+l
+  rotate: true
+  xy: 124, 382
+  size: 140, 79
+  orig: 140, 79
+  offset: 0, 0
+  index: -1

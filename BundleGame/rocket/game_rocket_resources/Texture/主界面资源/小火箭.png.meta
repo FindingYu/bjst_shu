@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "80d5d3b5-cab3-426e-bf3c-1595ee0d93ed",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 135,
+  "height": 36,
+  "platformSettings": {},
+  "subMetas": {
+    "小火箭": {
+      "ver": "1.0.4",
+      "uuid": "55ece0ca-12c8-40a0-abd7-3d891ca09699",
+      "rawTextureUuid": "80d5d3b5-cab3-426e-bf3c-1595ee0d93ed",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 135,
+      "height": 36,
+      "rawWidth": 135,
+      "rawHeight": 36,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

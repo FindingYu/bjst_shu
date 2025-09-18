@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "eb0052c9-9c48-414c-b252-a4850715bdc2",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 427,
+  "height": 646,
+  "platformSettings": {},
+  "subMetas": {
+    "小美女": {
+      "ver": "1.0.4",
+      "uuid": "8ce129e1-ad9f-47e3-80de-6e634fe7f315",
+      "rawTextureUuid": "eb0052c9-9c48-414c-b252-a4850715bdc2",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -10.5,
+      "offsetY": 0,
+      "trimX": 8,
+      "trimY": 0,
+      "width": 390,
+      "height": 646,
+      "rawWidth": 427,
+      "rawHeight": 646,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

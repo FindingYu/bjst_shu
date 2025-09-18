@@ -1,0 +1,125 @@
+
+wing_203104.png
+size: 977,513
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a
+  rotate: true
+  xy: 2, 161
+  size: 350, 136
+  orig: 350, 136
+  offset: 0, 0
+  index: -1
+b
+  rotate: false
+  xy: 140, 299
+  size: 210, 212
+  orig: 210, 212
+  offset: 0, 0
+  index: -1
+c
+  rotate: false
+  xy: 885, 14
+  size: 72, 189
+  orig: 72, 189
+  offset: 0, 0
+  index: -1
+fire_0
+  rotate: false
+  xy: 726, 18
+  size: 157, 174
+  orig: 184, 217
+  offset: 14, 1
+  index: -1
+fire_10
+  rotate: true
+  xy: 191, 3
+  size: 162, 173
+  orig: 184, 217
+  offset: 0, 15
+  index: -1
+fire_12
+  rotate: true
+  xy: 2, 2
+  size: 157, 187
+  orig: 184, 217
+  offset: 1, 16
+  index: -1
+fire_14
+  rotate: true
+  xy: 318, 179
+  size: 118, 184
+  orig: 184, 217
+  offset: 24, 12
+  index: -1
+fire_16
+  rotate: true
+  xy: 140, 167
+  size: 130, 176
+  orig: 184, 217
+  offset: 21, 6
+  index: -1
+fire_18
+  rotate: true
+  xy: 634, 194
+  size: 138, 184
+  orig: 184, 217
+  offset: 18, 7
+  index: -1
+fire_2
+  rotate: false
+  xy: 534, 334
+  size: 168, 177
+  orig: 184, 217
+  offset: 6, 4
+  index: -1
+fire_20
+  rotate: true
+  xy: 820, 205
+  size: 138, 155
+  orig: 184, 217
+  offset: 21, 3
+  index: -1
+fire_22
+  rotate: false
+  xy: 704, 345
+  size: 145, 166
+  orig: 184, 217
+  offset: 19, 3
+  index: -1
+fire_4
+  rotate: false
+  xy: 553, 6
+  size: 171, 179
+  orig: 184, 217
+  offset: 7, 8
+  index: -1
+fire_6
+  rotate: true
+  xy: 366, 2
+  size: 175, 185
+  orig: 184, 217
+  offset: 7, 13
+  index: -1
+fire_8
+  rotate: false
+  xy: 352, 317
+  size: 180, 194
+  orig: 184, 217
+  offset: 4, 16
+  index: -1
+lizi
+  rotate: false
+  xy: 504, 187
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+ym
+  rotate: true
+  xy: 851, 394
+  size: 117, 118
+  orig: 128, 128
+  offset: 11, 10
+  index: -1

@@ -1,0 +1,125 @@
+
+effect_tongyongbaozha.png
+size: 1007,451
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+b1
+  rotate: false
+  xy: 866, 167
+  size: 36, 35
+  orig: 200, 159
+  offset: 82, 62
+  index: -1
+b2
+  rotate: true
+  xy: 879, 204
+  size: 110, 111
+  orig: 200, 159
+  offset: 52, 22
+  index: -1
+b3
+  rotate: true
+  xy: 879, 316
+  size: 133, 126
+  orig: 200, 159
+  offset: 40, 15
+  index: -1
+b4
+  rotate: false
+  xy: 636, 10
+  size: 151, 140
+  orig: 200, 159
+  offset: 30, 8
+  index: -1
+b5
+  rotate: false
+  xy: 697, 152
+  size: 167, 148
+  orig: 200, 159
+  offset: 18, 6
+  index: -1
+b6
+  rotate: false
+  xy: 697, 302
+  size: 180, 147
+  orig: 200, 159
+  offset: 10, 6
+  index: -1
+b7
+  rotate: false
+  xy: 446, 51
+  size: 188, 147
+  orig: 200, 159
+  offset: 7, 6
+  index: -1
+glow
+  rotate: false
+  xy: 789, 18
+  size: 132, 132
+  orig: 132, 132
+  offset: 0, 0
+  index: -1
+icon_jinbi_diaoluo01
+  rotate: false
+  xy: 636, 152
+  size: 48, 46
+  orig: 50, 50
+  offset: 1, 2
+  index: -1
+icon_jinbi_diaoluo03
+  rotate: false
+  xy: 538, 2
+  size: 43, 47
+  orig: 50, 50
+  offset: 2, 1
+  index: -1
+icon_jinbi_diaoluo05
+  rotate: false
+  xy: 992, 267
+  size: 9, 47
+  orig: 50, 50
+  offset: 21, 1
+  index: -1
+icon_jinbi_diaoluo07
+  rotate: false
+  xy: 446, 2
+  size: 44, 47
+  orig: 50, 50
+  offset: 4, 1
+  index: -1
+icon_jinbi_diaoluo09
+  rotate: false
+  xy: 583, 2
+  size: 43, 47
+  orig: 50, 50
+  offset: 2, 1
+  index: -1
+icon_jinbi_diaoluo11
+  rotate: true
+  xy: 904, 193
+  size: 9, 47
+  orig: 50, 50
+  offset: 21, 1
+  index: -1
+icon_jinbi_diaoluo13
+  rotate: false
+  xy: 492, 2
+  size: 44, 47
+  orig: 50, 50
+  offset: 4, 1
+  index: -1
+q1
+  rotate: false
+  xy: 2, 7
+  size: 442, 442
+  orig: 442, 442
+  offset: 0, 0
+  index: -1
+q2
+  rotate: false
+  xy: 446, 200
+  size: 249, 249
+  orig: 249, 249
+  offset: 0, 0
+  index: -1

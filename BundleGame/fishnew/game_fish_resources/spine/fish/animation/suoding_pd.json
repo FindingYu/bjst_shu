@@ -1,0 +1,48 @@
+{
+"skeleton": { "hash": "tIdRnW125p0vYHfo9vyV47xjH+g", "spine": "3.3.07", "width": 223.36, "height": 222.72, "images": "" },
+"bones": [
+	{ "name": "root", "scaleX": 0.8, "scaleY": 0.8 },
+	{ "name": "suoding", "parent": "root", "scaleX": 0.8, "scaleY": 0.8 }
+],
+"slots": [
+	{ "name": "suoding/sddt", "bone": "suoding", "attachment": "suoding/sddt", "blend": "additive" },
+	{ "name": "suoding/sddt2", "bone": "suoding", "attachment": "suoding/sddt" }
+],
+"skins": {
+	"default": {
+		"suoding/sddt": {
+			"suoding/sddt": { "width": 349, "height": 348 }
+		},
+		"suoding/sddt2": {
+			"suoding/sddt": { "width": 349, "height": 348 }
+		}
+	}
+},
+"animations": {
+	"animation": {
+		"slots": {
+			"suoding/sddt": {
+				"color": [
+					{ "time": 0, "color": "ffffff00" },
+					{ "time": 0.6666, "color": "ffffffff" },
+					{ "time": 1.3333, "color": "ffffff00" }
+				]
+			}
+		},
+		"bones": {
+			"suoding": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.6666, "angle": -180 },
+					{ "time": 1.3333, "angle": -360 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 },
+					{ "time": 0.6666, "x": 1.1, "y": 1.1 },
+					{ "time": 1.3333, "x": 1, "y": 1 }
+				]
+			}
+		}
+	}
+}
+}

@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "01767c83-6aed-4a73-a5e9-5154d52e0585",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 292,
+  "height": 35,
+  "platformSettings": {},
+  "subMetas": {
+    "MINIPOKERP排行榜标题文字": {
+      "ver": "1.0.4",
+      "uuid": "dcdaec02-a3b9-4a5c-bf97-8fdb1f811228",
+      "rawTextureUuid": "01767c83-6aed-4a73-a5e9-5154d52e0585",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 1.5,
+      "trimX": 2,
+      "trimY": 5,
+      "width": 288,
+      "height": 22,
+      "rawWidth": 292,
+      "rawHeight": 35,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

@@ -1,0 +1,62 @@
+
+effect_dld_pt_sj.png
+size: 417,449
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+d
+  rotate: true
+  xy: 2, 220
+  size: 227, 230
+  orig: 227, 230
+  offset: 0, 0
+  index: -1
+dh
+  rotate: true
+  xy: 215, 62
+  size: 101, 100
+  orig: 115, 115
+  offset: 7, 7
+  index: -1
+ding
+  rotate: true
+  xy: 234, 275
+  size: 172, 174
+  orig: 230, 230
+  offset: 30, 27
+  index: -1
+lizi
+  rotate: true
+  xy: 346, 225
+  size: 48, 49
+  orig: 58, 58
+  offset: 5, 4
+  index: -1
+wh
+  rotate: false
+  xy: 234, 165
+  size: 110, 108
+  orig: 115, 115
+  offset: 0, 5
+  index: -1
+wquan
+  rotate: false
+  xy: 317, 66
+  size: 98, 97
+  orig: 100, 99
+  offset: 1, 1
+  index: -1
+xian
+  rotate: false
+  xy: 410, 404
+  size: 5, 43
+  orig: 5, 43
+  offset: 0, 0
+  index: -1
+z
+  rotate: true
+  xy: 2, 2
+  size: 216, 211
+  orig: 230, 230
+  offset: 13, 9
+  index: -1

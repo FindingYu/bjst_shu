@@ -1,0 +1,27 @@
+
+Ice_effects_qp.png
+size: 934,721
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bd
+  rotate: false
+  xy: 2, 2
+  size: 717, 717
+  orig: 717, 717
+  offset: 0, 0
+  index: -1
+dw
+  rotate: false
+  xy: 721, 354
+  size: 94, 157
+  orig: 179, 179
+  offset: 42, 11
+  index: -1
+yan
+  rotate: false
+  xy: 721, 513
+  size: 211, 206
+  orig: 211, 206
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,62 @@
+
+icon_07.png
+size: 484,484
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+box
+  rotate: false
+  xy: 0, 252
+  size: 231, 232
+  orig: 232, 233
+  offset: 0, 0
+  index: -1
+dice_d
+  rotate: false
+  xy: 233, 340
+  size: 208, 144
+  orig: 208, 144
+  offset: 0, 0
+  index: -1
+icon_07_bg
+  rotate: false
+  xy: 0, 27
+  size: 223, 223
+  orig: 225, 224
+  offset: 1, 0
+  index: -1
+icon_07_title
+  rotate: false
+  xy: 233, 272
+  size: 221, 66
+  orig: 221, 66
+  offset: 0, 0
+  index: -1
+shaizi1
+  rotate: true
+  xy: 225, 22
+  size: 119, 122
+  orig: 121, 125
+  offset: 1, 2
+  index: -1
+shaizi2
+  rotate: false
+  xy: 349, 21
+  size: 116, 120
+  orig: 119, 123
+  offset: 1, 2
+  index: -1
+shaizi3
+  rotate: true
+  xy: 233, 143
+  size: 127, 128
+  orig: 130, 130
+  offset: 1, 1
+  index: -1
+xx
+  rotate: false
+  xy: 363, 149
+  size: 121, 121
+  orig: 121, 121
+  offset: 0, 0
+  index: -1

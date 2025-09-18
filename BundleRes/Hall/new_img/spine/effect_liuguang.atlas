@@ -1,0 +1,111 @@
+
+effect_liuguang.png
+size: 980,518
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+lg/lg_0
+  rotate: true
+  xy: 2, 260
+  size: 256, 118
+  orig: 256, 118
+  offset: 0, 0
+  index: -1
+lg/lg_10
+  rotate: true
+  xy: 242, 2
+  size: 256, 118
+  orig: 256, 118
+  offset: 0, 0
+  index: -1
+lg/lg_12
+  rotate: true
+  xy: 362, 260
+  size: 256, 118
+  orig: 256, 118
+  offset: 0, 0
+  index: -1
+lg/lg_14
+  rotate: true
+  xy: 362, 2
+  size: 256, 118
+  orig: 256, 118
+  offset: 0, 0
+  index: -1
+lg/lg_16
+  rotate: false
+  xy: 482, 398
+  size: 256, 118
+  orig: 256, 118
+  offset: 0, 0
+  index: -1
+lg/lg_18
+  rotate: true
+  xy: 740, 260
+  size: 256, 118
+  orig: 256, 118
+  offset: 0, 0
+  index: -1
+lg/lg_2
+  rotate: true
+  xy: 2, 2
+  size: 256, 118
+  orig: 256, 118
+  offset: 0, 0
+  index: -1
+lg/lg_20
+  rotate: true
+  xy: 860, 260
+  size: 256, 118
+  orig: 256, 118
+  offset: 0, 0
+  index: -1
+lg/lg_22
+  rotate: false
+  xy: 482, 278
+  size: 256, 118
+  orig: 256, 118
+  offset: 0, 0
+  index: -1
+lg/lg_24
+  rotate: false
+  xy: 482, 158
+  size: 256, 118
+  orig: 256, 118
+  offset: 0, 0
+  index: -1
+lg/lg_26
+  rotate: true
+  xy: 740, 2
+  size: 256, 118
+  orig: 256, 118
+  offset: 0, 0
+  index: -1
+lg/lg_28
+  rotate: true
+  xy: 860, 2
+  size: 256, 118
+  orig: 256, 118
+  offset: 0, 0
+  index: -1
+lg/lg_4
+  rotate: true
+  xy: 122, 260
+  size: 256, 118
+  orig: 256, 118
+  offset: 0, 0
+  index: -1
+lg/lg_6
+  rotate: true
+  xy: 122, 2
+  size: 256, 118
+  orig: 256, 118
+  offset: 0, 0
+  index: -1
+lg/lg_8
+  rotate: true
+  xy: 242, 260
+  size: 256, 118
+  orig: 256, 118
+  offset: 0, 0
+  index: -1

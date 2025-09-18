@@ -1,0 +1,27 @@
+
+effect_zuantou.png
+size: 495,135
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+paojia01
+  rotate: false
+  xy: 2, 2
+  size: 218, 131
+  orig: 218, 131
+  offset: 0, 0
+  index: -1
+paojia02
+  rotate: false
+  xy: 393, 25
+  size: 100, 108
+  orig: 100, 108
+  offset: 0, 0
+  index: -1
+paojia03
+  rotate: true
+  xy: 222, 36
+  size: 97, 169
+  orig: 97, 169
+  offset: 0, 0
+  index: -1

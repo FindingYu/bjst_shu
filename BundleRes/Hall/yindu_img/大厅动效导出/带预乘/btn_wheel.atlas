@@ -1,0 +1,125 @@
+
+btn_wheel.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+wheel/title
+  rotate: true
+  xy: 437, 352
+  size: 111, 26
+  orig: 111, 26
+  offset: 0, 0
+  index: -1
+wheel/wheel
+  rotate: false
+  xy: 340, 54
+  size: 89, 91
+  orig: 89, 91
+  offset: 0, 0
+  index: -1
+wheel/wheel_00
+  rotate: false
+  xy: 108, 23
+  size: 101, 108
+  orig: 128, 128
+  offset: 12, 8
+  index: -1
+wheel/wheel_02
+  rotate: false
+  xy: 0, 17
+  size: 100, 110
+  orig: 128, 128
+  offset: 12, 6
+  index: -1
+wheel/wheel_04
+  rotate: true
+  xy: 226, 39
+  size: 102, 112
+  orig: 128, 128
+  offset: 10, 5
+  index: -1
+wheel/wheel_06
+  rotate: true
+  xy: 332, 147
+  size: 101, 113
+  orig: 128, 128
+  offset: 11, 4
+  index: -1
+wheel/wheel_08
+  rotate: false
+  xy: 0, 349
+  size: 103, 114
+  orig: 128, 128
+  offset: 11, 3
+  index: -1
+wheel/wheel_10
+  rotate: false
+  xy: 114, 241
+  size: 104, 113
+  orig: 128, 128
+  offset: 10, 4
+  index: -1
+wheel/wheel_12
+  rotate: true
+  xy: 0, 240
+  size: 107, 112
+  orig: 128, 128
+  offset: 7, 6
+  index: -1
+wheel/wheel_14
+  rotate: true
+  xy: 105, 356
+  size: 107, 112
+  orig: 128, 128
+  offset: 8, 6
+  index: -1
+wheel/wheel_16
+  rotate: true
+  xy: 114, 133
+  size: 106, 110
+  orig: 128, 128
+  offset: 9, 8
+  index: -1
+wheel/wheel_18
+  rotate: false
+  xy: 0, 129
+  size: 106, 109
+  orig: 128, 128
+  offset: 11, 8
+  index: -1
+wheel/wheel_20
+  rotate: false
+  xy: 219, 356
+  size: 107, 107
+  orig: 128, 128
+  offset: 13, 9
+  index: -1
+wheel/wheel_22
+  rotate: false
+  xy: 226, 143
+  size: 104, 104
+  orig: 128, 128
+  offset: 16, 10
+  index: -1
+wheel/wheel_24
+  rotate: false
+  xy: 328, 250
+  size: 107, 103
+  orig: 128, 128
+  offset: 15, 10
+  index: -1
+wheel/wheel_26
+  rotate: false
+  xy: 220, 249
+  size: 106, 105
+  orig: 128, 128
+  offset: 15, 8
+  index: -1
+wheel/wheel_28
+  rotate: false
+  xy: 328, 355
+  size: 103, 108
+  orig: 128, 128
+  offset: 15, 7
+  index: -1

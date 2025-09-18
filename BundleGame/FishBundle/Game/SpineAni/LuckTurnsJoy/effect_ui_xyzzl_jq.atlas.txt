@@ -1,0 +1,111 @@
+
+effect_ui_xyzzl_jq.png
+size: 509,509
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+d1_0
+  rotate: false
+  xy: 222, 166
+  size: 94, 111
+  orig: 96, 115
+  offset: 1, 2
+  index: -1
+d2_0
+  rotate: true
+  xy: 424, 78
+  size: 109, 83
+  orig: 115, 87
+  offset: 3, 2
+  index: -1
+d3_0
+  rotate: true
+  xy: 113, 2
+  size: 55, 111
+  orig: 56, 115
+  offset: 1, 2
+  index: -1
+d4_0
+  rotate: true
+  xy: 2, 166
+  size: 111, 109
+  orig: 115, 112
+  offset: 2, 1
+  index: -1
+f1
+  rotate: true
+  xy: 351, 394
+  size: 113, 115
+  orig: 113, 115
+  offset: 0, 0
+  index: -1
+f2
+  rotate: true
+  xy: 323, 89
+  size: 98, 99
+  orig: 98, 99
+  offset: 0, 0
+  index: -1
+f3
+  rotate: true
+  xy: 219, 60
+  size: 104, 102
+  orig: 105, 102
+  offset: 1, 0
+  index: -1
+f4
+  rotate: true
+  xy: 113, 59
+  size: 105, 104
+  orig: 105, 104
+  offset: 0, 0
+  index: -1
+g
+  rotate: false
+  xy: 2, 279
+  size: 230, 228
+  orig: 230, 230
+  offset: 0, 0
+  index: -1
+glow
+  rotate: false
+  xy: 234, 392
+  size: 115, 115
+  orig: 115, 115
+  offset: 0, 0
+  index: -1
+y1
+  rotate: false
+  xy: 318, 189
+  size: 113, 88
+  orig: 115, 93
+  offset: 1, 3
+  index: -1
+y2
+  rotate: true
+  xy: 2, 53
+  size: 111, 109
+  orig: 115, 113
+  offset: 2, 2
+  index: -1
+y3
+  rotate: false
+  xy: 351, 279
+  size: 113, 113
+  orig: 115, 115
+  offset: 1, 1
+  index: -1
+y4
+  rotate: true
+  xy: 113, 166
+  size: 111, 107
+  orig: 115, 111
+  offset: 2, 2
+  index: -1
+z
+  rotate: true
+  xy: 234, 279
+  size: 111, 114
+  orig: 115, 115
+  offset: 0, 1
+  index: -1

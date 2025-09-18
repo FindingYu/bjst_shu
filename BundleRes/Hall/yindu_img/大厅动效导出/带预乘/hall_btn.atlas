@@ -1,0 +1,678 @@
+
+hall_btn.png
+size: 1372,1372
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+btn_VIP
+  rotate: false
+  xy: 1223, 313
+  size: 110, 103
+  orig: 110, 103
+  offset: 0, 0
+  index: -1
+btn_activity
+  rotate: true
+  xy: 1271, 1283
+  size: 89, 101
+  orig: 89, 101
+  offset: 0, 0
+  index: -1
+btn_email
+  rotate: false
+  xy: 1174, 221
+  size: 102, 90
+  orig: 102, 90
+  offset: 0, 0
+  index: -1
+btn_rank
+  rotate: false
+  xy: 1278, 218
+  size: 94, 93
+  orig: 94, 93
+  offset: 0, 0
+  index: -1
+btn_set
+  rotate: false
+  xy: 1176, 42
+  size: 85, 87
+  orig: 85, 87
+  offset: 0, 0
+  index: -1
+btn_share
+  rotate: false
+  xy: 1176, 131
+  size: 96, 88
+  orig: 96, 88
+  offset: 0, 0
+  index: -1
+hall_btn_glow/btn_01_00
+  rotate: false
+  xy: 431, 648
+  size: 131, 140
+  orig: 160, 160
+  offset: 9, 4
+  index: -1
+hall_btn_glow/btn_01_02
+  rotate: false
+  xy: 698, 664
+  size: 127, 139
+  orig: 160, 160
+  offset: 10, 4
+  index: -1
+hall_btn_glow/btn_01_04
+  rotate: false
+  xy: 827, 677
+  size: 130, 139
+  orig: 160, 160
+  offset: 8, 5
+  index: -1
+hall_btn_glow/btn_01_06
+  rotate: false
+  xy: 902, 954
+  size: 133, 138
+  orig: 160, 160
+  offset: 5, 4
+  index: -1
+hall_btn_glow/btn_01_08
+  rotate: false
+  xy: 821, 818
+  size: 136, 134
+  orig: 160, 160
+  offset: 3, 8
+  index: -1
+hall_btn_glow/btn_01_10
+  rotate: false
+  xy: 282, 526
+  size: 141, 137
+  orig: 160, 160
+  offset: 0, 9
+  index: -1
+hall_btn_glow/btn_01_12
+  rotate: false
+  xy: 286, 665
+  size: 143, 131
+  orig: 160, 160
+  offset: 1, 9
+  index: -1
+hall_btn_glow/btn_01_14
+  rotate: true
+  xy: 427, 389
+  size: 140, 136
+  orig: 160, 160
+  offset: 4, 7
+  index: -1
+hall_btn_glow/btn_01_16
+  rotate: true
+  xy: 282, 389
+  size: 135, 143
+  orig: 160, 160
+  offset: 9, 0
+  index: -1
+hall_btn_glow/btn_01_18
+  rotate: true
+  xy: 1098, 1093
+  size: 135, 146
+  orig: 160, 160
+  offset: 10, 0
+  index: -1
+hall_btn_glow/btn_01_20
+  rotate: false
+  xy: 562, 804
+  size: 132, 144
+  orig: 160, 160
+  offset: 11, 0
+  index: -1
+hall_btn_glow/btn_01_22
+  rotate: true
+  xy: 949, 1094
+  size: 134, 147
+  orig: 160, 160
+  offset: 12, 0
+  index: -1
+hall_btn_glow/btn_01_24
+  rotate: false
+  xy: 270, 127
+  size: 135, 143
+  orig: 160, 160
+  offset: 12, 6
+  index: -1
+hall_btn_glow/btn_01_26
+  rotate: true
+  xy: 486, 1089
+  size: 134, 146
+  orig: 160, 160
+  offset: 12, 3
+  index: -1
+hall_btn_glow/btn_01_28
+  rotate: false
+  xy: 148, 437
+  size: 132, 147
+  orig: 160, 160
+  offset: 12, 2
+  index: -1
+hall_btn_glow/btn_02_00
+  rotate: false
+  xy: 1090, 539
+  size: 131, 133
+  orig: 150, 150
+  offset: 6, 15
+  index: -1
+hall_btn_glow/btn_02_02
+  rotate: false
+  xy: 830, 415
+  size: 128, 129
+  orig: 150, 150
+  offset: 6, 16
+  index: -1
+hall_btn_glow/btn_02_04
+  rotate: false
+  xy: 958, 291
+  size: 129, 118
+  orig: 150, 150
+  offset: 3, 16
+  index: -1
+hall_btn_glow/btn_02_06
+  rotate: false
+  xy: 959, 677
+  size: 131, 134
+  orig: 150, 150
+  offset: 0, 15
+  index: -1
+hall_btn_glow/btn_02_08
+  rotate: false
+  xy: 546, 127
+  size: 135, 121
+  orig: 150, 150
+  offset: 0, 14
+  index: -1
+hall_btn_glow/btn_02_10
+  rotate: true
+  xy: 1089, 814
+  size: 138, 126
+  orig: 150, 150
+  offset: 0, 13
+  index: -1
+hall_btn_glow/btn_02_12
+  rotate: true
+  xy: 696, 805
+  size: 143, 123
+  orig: 150, 150
+  offset: 0, 12
+  index: -1
+hall_btn_glow/btn_02_14
+  rotate: true
+  xy: 142, 270
+  size: 147, 125
+  orig: 150, 150
+  offset: 0, 12
+  index: -1
+hall_btn_glow/btn_02_16
+  rotate: true
+  xy: 1246, 1080
+  size: 148, 126
+  orig: 150, 150
+  offset: 0, 12
+  index: -1
+hall_btn_glow/btn_02_18
+  rotate: true
+  xy: 142, 121
+  size: 147, 126
+  orig: 150, 150
+  offset: 1, 12
+  index: -1
+hall_btn_glow/btn_02_20
+  rotate: false
+  xy: 324, 938
+  size: 149, 128
+  orig: 150, 150
+  offset: 0, 11
+  index: -1
+hall_btn_glow/btn_02_22
+  rotate: false
+  xy: 799, 1095
+  size: 148, 135
+  orig: 150, 150
+  offset: 0, 5
+  index: -1
+hall_btn_glow/btn_02_24
+  rotate: false
+  xy: 485, 950
+  size: 146, 137
+  orig: 150, 150
+  offset: 0, 3
+  index: -1
+hall_btn_glow/btn_02_26
+  rotate: false
+  xy: 382, 0
+  size: 144, 125
+  orig: 150, 150
+  offset: 3, 16
+  index: -1
+hall_btn_glow/btn_02_28
+  rotate: true
+  xy: 1092, 674
+  size: 138, 124
+  orig: 150, 150
+  offset: 6, 17
+  index: -1
+hall_btn_glow/btn_03_00
+  rotate: true
+  xy: 698, 545
+  size: 117, 127
+  orig: 150, 150
+  offset: 13, 16
+  index: -1
+hall_btn_glow/btn_03_02
+  rotate: true
+  xy: 564, 542
+  size: 114, 132
+  orig: 150, 150
+  offset: 11, 14
+  index: -1
+hall_btn_glow/btn_03_04
+  rotate: true
+  xy: 425, 531
+  size: 115, 133
+  orig: 150, 150
+  offset: 9, 13
+  index: -1
+hall_btn_glow/btn_03_06
+  rotate: true
+  xy: 269, 272
+  size: 115, 136
+  orig: 150, 150
+  offset: 7, 13
+  index: -1
+hall_btn_glow/btn_03_08
+  rotate: true
+  xy: 407, 127
+  size: 121, 137
+  orig: 150, 150
+  offset: 4, 13
+  index: -1
+hall_btn_glow/btn_03_10
+  rotate: true
+  xy: 1169, 954
+  size: 124, 134
+  orig: 150, 150
+  offset: 4, 14
+  index: -1
+hall_btn_glow/btn_03_12
+  rotate: true
+  xy: 668, 0
+  size: 125, 134
+  orig: 150, 150
+  offset: 6, 16
+  index: -1
+hall_btn_glow/btn_03_14
+  rotate: true
+  xy: 804, 0
+  size: 125, 131
+  orig: 150, 150
+  offset: 7, 16
+  index: -1
+hall_btn_glow/btn_03_16
+  rotate: true
+  xy: 1223, 543
+  size: 134, 133
+  orig: 150, 150
+  offset: 9, 15
+  index: -1
+hall_btn_glow/btn_03_18
+  rotate: false
+  xy: 960, 411
+  size: 128, 129
+  orig: 150, 150
+  offset: 12, 16
+  index: -1
+hall_btn_glow/btn_03_20
+  rotate: true
+  xy: 1217, 816
+  size: 136, 130
+  orig: 150, 150
+  offset: 13, 16
+  index: -1
+hall_btn_glow/btn_03_22
+  rotate: true
+  xy: 698, 295
+  size: 114, 130
+  orig: 150, 150
+  offset: 15, 17
+  index: -1
+hall_btn_glow/btn_03_24
+  rotate: true
+  xy: 0, 0
+  size: 113, 130
+  orig: 150, 150
+  offset: 16, 17
+  index: -1
+hall_btn_glow/btn_03_26
+  rotate: false
+  xy: 1061, 160
+  size: 111, 129
+  orig: 150, 150
+  offset: 16, 19
+  index: -1
+hall_btn_glow/btn_03_28
+  rotate: true
+  xy: 932, 175
+  size: 114, 127
+  orig: 150, 150
+  offset: 14, 19
+  index: -1
+hall_btn_glow/btn_04_00
+  rotate: true
+  xy: 148, 586
+  size: 148, 126
+  orig: 150, 150
+  offset: 1, 12
+  index: -1
+hall_btn_glow/btn_04_02
+  rotate: false
+  xy: 648, 1103
+  size: 149, 127
+  orig: 150, 150
+  offset: 0, 13
+  index: -1
+hall_btn_glow/btn_04_04
+  rotate: true
+  xy: 155, 750
+  size: 146, 129
+  orig: 150, 150
+  offset: 1, 11
+  index: -1
+hall_btn_glow/btn_04_06
+  rotate: true
+  xy: 431, 790
+  size: 146, 129
+  orig: 150, 150
+  offset: 1, 11
+  index: -1
+hall_btn_glow/btn_04_08
+  rotate: true
+  xy: 564, 658
+  size: 144, 132
+  orig: 150, 150
+  offset: 4, 9
+  index: -1
+hall_btn_glow/btn_04_10
+  rotate: true
+  xy: 0, 115
+  size: 144, 140
+  orig: 150, 150
+  offset: 4, 4
+  index: -1
+hall_btn_glow/btn_04_12
+  rotate: false
+  xy: 286, 798
+  size: 143, 138
+  orig: 150, 150
+  offset: 4, 9
+  index: -1
+hall_btn_glow/btn_04_14
+  rotate: false
+  xy: 1125, 1230
+  size: 144, 142
+  orig: 150, 150
+  offset: 2, 8
+  index: -1
+hall_btn_glow/btn_04_16
+  rotate: false
+  xy: 407, 250
+  size: 140, 137
+  orig: 150, 150
+  offset: 5, 9
+  index: -1
+hall_btn_glow/btn_04_18
+  rotate: true
+  xy: 549, 250
+  size: 137, 135
+  orig: 150, 150
+  offset: 6, 8
+  index: -1
+hall_btn_glow/btn_04_20
+  rotate: true
+  xy: 633, 950
+  size: 137, 131
+  orig: 150, 150
+  offset: 6, 11
+  index: -1
+hall_btn_glow/btn_04_22
+  rotate: true
+  xy: 1218, 679
+  size: 135, 129
+  orig: 150, 150
+  offset: 6, 12
+  index: -1
+hall_btn_glow/btn_04_24
+  rotate: true
+  xy: 1037, 954
+  size: 137, 130
+  orig: 150, 150
+  offset: 5, 10
+  index: -1
+hall_btn_glow/btn_04_26
+  rotate: false
+  xy: 528, 0
+  size: 138, 125
+  orig: 150, 150
+  offset: 4, 14
+  index: -1
+hall_btn_glow/btn_04_28
+  rotate: true
+  xy: 959, 813
+  size: 139, 128
+  orig: 150, 150
+  offset: 2, 10
+  index: -1
+hall_btn_glow/btn_05_glow_00
+  rotate: false
+  xy: 810, 1232
+  size: 157, 140
+  orig: 160, 160
+  offset: 2, 20
+  index: -1
+hall_btn_glow/btn_05_glow_02
+  rotate: true
+  xy: 0, 261
+  size: 156, 140
+  orig: 160, 160
+  offset: 4, 20
+  index: -1
+hall_btn_glow/btn_05_glow_04
+  rotate: false
+  xy: 969, 1230
+  size: 154, 142
+  orig: 160, 160
+  offset: 6, 18
+  index: -1
+hall_btn_glow/btn_05_glow_06
+  rotate: true
+  xy: 0, 419
+  size: 153, 146
+  orig: 160, 160
+  offset: 7, 14
+  index: -1
+hall_btn_glow/btn_05_glow_08
+  rotate: false
+  xy: 0, 898
+  size: 159, 155
+  orig: 160, 160
+  offset: 1, 5
+  index: -1
+hall_btn_glow/btn_05_glow_10
+  rotate: false
+  xy: 0, 1214
+  size: 160, 158
+  orig: 160, 160
+  offset: 0, 2
+  index: -1
+hall_btn_glow/btn_05_glow_12
+  rotate: false
+  xy: 0, 1055
+  size: 160, 157
+  orig: 160, 160
+  offset: 0, 3
+  index: -1
+hall_btn_glow/btn_05_glow_14
+  rotate: false
+  xy: 324, 1219
+  size: 160, 153
+  orig: 160, 160
+  offset: 0, 7
+  index: -1
+hall_btn_glow/btn_05_glow_16
+  rotate: true
+  xy: 0, 736
+  size: 160, 153
+  orig: 160, 160
+  offset: 0, 7
+  index: -1
+hall_btn_glow/btn_05_glow_18
+  rotate: false
+  xy: 162, 1217
+  size: 160, 155
+  orig: 160, 160
+  offset: 0, 5
+  index: -1
+hall_btn_glow/btn_05_glow_20
+  rotate: false
+  xy: 162, 1061
+  size: 160, 154
+  orig: 160, 160
+  offset: 0, 6
+  index: -1
+hall_btn_glow/btn_05_glow_22
+  rotate: false
+  xy: 486, 1225
+  size: 160, 147
+  orig: 160, 160
+  offset: 0, 13
+  index: -1
+hall_btn_glow/btn_05_glow_24
+  rotate: false
+  xy: 648, 1232
+  size: 160, 140
+  orig: 160, 160
+  offset: 0, 17
+  index: -1
+hall_btn_glow/btn_05_glow_26
+  rotate: true
+  xy: 0, 574
+  size: 160, 146
+  orig: 160, 160
+  offset: 0, 14
+  index: -1
+hall_btn_glow/btn_05_glow_28
+  rotate: false
+  xy: 324, 1068
+  size: 159, 149
+  orig: 160, 160
+  offset: 0, 11
+  index: -1
+hall_btn_glow/btn_06_00
+  rotate: false
+  xy: 683, 127
+  size: 120, 121
+  orig: 150, 150
+  offset: 16, 18
+  index: -1
+hall_btn_glow/btn_06_02
+  rotate: false
+  xy: 259, 0
+  size: 121, 119
+  orig: 150, 150
+  offset: 15, 19
+  index: -1
+hall_btn_glow/btn_06_04
+  rotate: true
+  xy: 937, 49
+  size: 124, 117
+  orig: 150, 150
+  offset: 13, 21
+  index: -1
+hall_btn_glow/btn_06_06
+  rotate: false
+  xy: 132, 0
+  size: 125, 113
+  orig: 150, 150
+  offset: 12, 24
+  index: -1
+hall_btn_glow/btn_06_08
+  rotate: false
+  xy: 805, 174
+  size: 125, 117
+  orig: 150, 150
+  offset: 12, 22
+  index: -1
+hall_btn_glow/btn_06_10
+  rotate: false
+  xy: 162, 938
+  size: 127, 121
+  orig: 150, 150
+  offset: 11, 20
+  index: -1
+hall_btn_glow/btn_06_12
+  rotate: false
+  xy: 1223, 418
+  size: 129, 123
+  orig: 150, 150
+  offset: 8, 19
+  index: -1
+hall_btn_glow/btn_06_14
+  rotate: true
+  xy: 964, 542
+  size: 133, 124
+  orig: 150, 150
+  offset: 6, 18
+  index: -1
+hall_btn_glow/btn_06_16
+  rotate: false
+  xy: 698, 411
+  size: 130, 132
+  orig: 150, 150
+  offset: 9, 14
+  index: -1
+hall_btn_glow/btn_06_18
+  rotate: false
+  xy: 565, 406
+  size: 131, 134
+  orig: 150, 150
+  offset: 11, 15
+  index: -1
+hall_btn_glow/btn_06_20
+  rotate: false
+  xy: 766, 954
+  size: 134, 139
+  orig: 150, 150
+  offset: 10, 11
+  index: -1
+hall_btn_glow/btn_06_22
+  rotate: true
+  xy: 827, 546
+  size: 129, 135
+  orig: 150, 150
+  offset: 12, 14
+  index: -1
+hall_btn_glow/btn_06_24
+  rotate: true
+  xy: 1090, 413
+  size: 124, 131
+  orig: 150, 150
+  offset: 14, 14
+  index: -1
+hall_btn_glow/btn_06_26
+  rotate: true
+  xy: 830, 293
+  size: 120, 126
+  orig: 150, 150
+  offset: 17, 17
+  index: -1
+hall_btn_glow/btn_06_28
+  rotate: false
+  xy: 1056, 35
+  size: 118, 123
+  orig: 150, 150
+  offset: 18, 19
+  index: -1

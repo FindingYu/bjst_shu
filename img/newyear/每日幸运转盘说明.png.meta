@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "bd04fccd-7997-4d12-a746-b92a4009d787",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 929,
+  "height": 570,
+  "platformSettings": {},
+  "subMetas": {
+    "每日幸运转盘说明": {
+      "ver": "1.0.4",
+      "uuid": "b2d6711c-6ddb-41b2-8ca5-6c7b3ed3bd2d",
+      "rawTextureUuid": "bd04fccd-7997-4d12-a746-b92a4009d787",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 2,
+      "offsetY": 0.5,
+      "trimX": 8,
+      "trimY": 13,
+      "width": 917,
+      "height": 543,
+      "rawWidth": 929,
+      "rawHeight": 570,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

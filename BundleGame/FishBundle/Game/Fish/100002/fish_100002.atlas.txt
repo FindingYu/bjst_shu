@@ -1,0 +1,20 @@
+
+fish_100002.png
+size: 124,79
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a
+  rotate: true
+  xy: 80, 2
+  size: 75, 42
+  orig: 75, 42
+  offset: 0, 0
+  index: -1
+ice
+  rotate: false
+  xy: 2, 6
+  size: 76, 71
+  orig: 76, 71
+  offset: 0, 0
+  index: -1

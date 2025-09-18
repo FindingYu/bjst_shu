@@ -1,0 +1,35 @@
+{
+"skeleton": { "hash": "RYQDLjb94ut4JJ7VFgWew5MVw9U", "spine": "3.3.07", "width": 420, "height": 427, "images": "" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "glow", "parent": "root", "x": -47.4, "y": -7.9, "scaleX": 1.2, "scaleY": 1.22 }
+],
+"slots": [
+	{ "name": "Buyu_inside/2/0", "bone": "glow", "attachment": "Buyu_inside/2/0", "blend": "additive" }
+],
+"skins": {
+	"default": {
+		"Buyu_inside/2/0": {
+			"Buyu_inside/2/0": { "width": 350, "height": 350 },
+			"Buyu_inside/2/1": { "width": 350, "height": 350 },
+			"Buyu_inside/2/2": { "width": 350, "height": 350 },
+			"Buyu_inside/2/3": { "width": 350, "height": 350 }
+		}
+	}
+},
+"animations": {
+	"animation": {
+		"slots": {
+			"Buyu_inside/2/0": {
+				"attachment": [
+					{ "time": 0, "name": "Buyu_inside/2/0" },
+					{ "time": 0.0666, "name": "Buyu_inside/2/1" },
+					{ "time": 0.1333, "name": "Buyu_inside/2/2" },
+					{ "time": 0.2, "name": "Buyu_inside/2/3" },
+					{ "time": 0.2666, "name": "Buyu_inside/2/0" }
+				]
+			}
+		}
+	}
+}
+}

@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "5570b885-9e70-44ec-b090-455b108fc07e",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 166,
+  "height": 237,
+  "platformSettings": {},
+  "subMetas": {
+    "金币底点击": {
+      "ver": "1.0.4",
+      "uuid": "18e4a6ef-e1ec-4e63-8834-6beb5f772b95",
+      "rawTextureUuid": "5570b885-9e70-44ec-b090-455b108fc07e",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0.5,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 166,
+      "height": 236,
+      "rawWidth": 166,
+      "rawHeight": 237,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

@@ -1,0 +1,111 @@
+
+effect_zuantou.png
+size: 904,269
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ef_path_002_0
+  rotate: false
+  xy: 550, 14
+  size: 124, 116
+  orig: 128, 128
+  offset: 4, 0
+  index: -1
+g1
+  rotate: false
+  xy: 2, 26
+  size: 72, 18
+  orig: 72, 18
+  offset: 0, 0
+  index: -1
+liang
+  rotate: false
+  xy: 837, 16
+  size: 65, 95
+  orig: 65, 160
+  offset: 0, 65
+  index: -1
+lizi1
+  rotate: false
+  xy: 409, 9
+  size: 133, 115
+  orig: 180, 180
+  offset: 27, 9
+  index: -1
+lizi13
+  rotate: false
+  xy: 245, 121
+  size: 153, 146
+  orig: 180, 180
+  offset: 14, 9
+  index: -1
+lizi17
+  rotate: false
+  xy: 400, 126
+  size: 148, 141
+  orig: 180, 180
+  offset: 20, 14
+  index: -1
+lizi21
+  rotate: false
+  xy: 97, 111
+  size: 146, 156
+  orig: 180, 180
+  offset: 14, 10
+  index: -1
+lizi25
+  rotate: false
+  xy: 699, 2
+  size: 136, 132
+  orig: 180, 180
+  offset: 24, 9
+  index: -1
+lizi5
+  rotate: true
+  xy: 550, 132
+  size: 135, 147
+  orig: 180, 180
+  offset: 28, 15
+  index: -1
+lizi9
+  rotate: false
+  xy: 699, 136
+  size: 138, 131
+  orig: 180, 180
+  offset: 21, 11
+  index: -1
+wy
+  rotate: false
+  xy: 2, 46
+  size: 93, 221
+  orig: 93, 221
+  offset: 0, 0
+  index: -1
+xian
+  rotate: true
+  xy: 253, 47
+  size: 6, 57
+  orig: 6, 57
+  offset: 0, 0
+  index: -1
+zuantou_0
+  rotate: true
+  xy: 97, 46
+  size: 63, 154
+  orig: 65, 160
+  offset: 2, 4
+  index: -1
+zuantou_1
+  rotate: true
+  xy: 253, 55
+  size: 64, 154
+  orig: 65, 160
+  offset: 1, 4
+  index: -1
+zuantou_2
+  rotate: false
+  xy: 839, 113
+  size: 63, 154
+  orig: 65, 160
+  offset: 1, 4
+  index: -1

@@ -1,0 +1,83 @@
+
+fish_100341_attack.png
+size: 1008,946
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a
+  rotate: true
+  xy: 614, 375
+  size: 258, 342
+  orig: 258, 342
+  offset: 0, 0
+  index: -1
+b
+  rotate: false
+  xy: 2, 2
+  size: 610, 942
+  orig: 610, 942
+  offset: 0, 0
+  index: -1
+c
+  rotate: true
+  xy: 767, 201
+  size: 172, 138
+  orig: 172, 138
+  offset: 0, 0
+  index: -1
+d
+  rotate: false
+  xy: 834, 61
+  size: 172, 138
+  orig: 172, 138
+  offset: 0, 0
+  index: -1
+e
+  rotate: true
+  xy: 614, 155
+  size: 218, 151
+  orig: 218, 151
+  offset: 0, 0
+  index: -1
+f
+  rotate: false
+  xy: 614, 8
+  size: 218, 145
+  orig: 218, 145
+  offset: 0, 0
+  index: -1
+g
+  rotate: false
+  xy: 834, 7
+  size: 98, 52
+  orig: 98, 52
+  offset: 0, 0
+  index: -1
+glow_0
+  rotate: false
+  xy: 614, 635
+  size: 372, 309
+  orig: 378, 378
+  offset: 3, 35
+  index: -1
+h
+  rotate: false
+  xy: 907, 233
+  size: 98, 52
+  orig: 98, 52
+  offset: 0, 0
+  index: -1
+i
+  rotate: false
+  xy: 907, 287
+  size: 95, 86
+  orig: 95, 86
+  offset: 0, 0
+  index: -1
+j
+  rotate: true
+  xy: 958, 384
+  size: 249, 43
+  orig: 249, 43
+  offset: 0, 0
+  index: -1

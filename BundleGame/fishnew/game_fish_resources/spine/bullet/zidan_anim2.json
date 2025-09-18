@@ -1,0 +1,27 @@
+{
+"skeleton": { "hash": "cces7mr/AkepO1ZbakcEHUMEadg", "spine": "3.6.53", "width": 0, "height": 0 },
+"bones": [
+	{ "name": "root", "scaleX": 0.2, "scaleY": 0.2 }
+],
+"slots": [
+	{ "name": "zidan", "bone": "root", "attachment": "new_paotai/shuangpao/images/zidan" }
+],
+"skins": {
+	"default": {
+		"zidan": {
+			"new_paotai/shuangpao/images/zidan": { "width": 430, "height": 304 }
+		}
+	}
+},
+"animations": {
+	"animation": {
+		"slots": {
+			"zidan": {
+				"attachment": [
+					{ "time": 0, "name": "new_paotai/shuangpao/images/zidan" }
+				]
+			}
+		}
+	}
+}
+}

@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "547429f2-3120-4e61-be97-7e2e447b57d0",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 194,
+  "height": 113,
+  "platformSettings": {},
+  "subMetas": {
+    "每日签到按钮点击": {
+      "ver": "1.0.4",
+      "uuid": "37c45360-b868-4ba0-8431-79d3ea576cbb",
+      "rawTextureUuid": "547429f2-3120-4e61-be97-7e2e447b57d0",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 1,
+      "trimX": 0,
+      "trimY": 1,
+      "width": 194,
+      "height": 109,
+      "rawWidth": 194,
+      "rawHeight": 113,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

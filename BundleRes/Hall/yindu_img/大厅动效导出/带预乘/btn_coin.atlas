@@ -1,0 +1,265 @@
+
+btn_coin.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+coin_001
+  rotate: false
+  xy: 898, 973
+  size: 51, 51
+  orig: 51, 51
+  offset: 0, 0
+  index: -1
+coin_002
+  rotate: false
+  xy: 951, 973
+  size: 51, 51
+  orig: 51, 51
+  offset: 0, 0
+  index: -1
+coin_003
+  rotate: true
+  xy: 951, 878
+  size: 45, 51
+  orig: 51, 51
+  offset: 5, 0
+  index: -1
+coin_004
+  rotate: true
+  xy: 895, 712
+  size: 36, 51
+  orig: 51, 51
+  offset: 10, 0
+  index: -1
+coin_005
+  rotate: false
+  xy: 996, 773
+  size: 24, 50
+  orig: 51, 51
+  offset: 15, 0
+  index: -1
+coin_006
+  rotate: false
+  xy: 996, 825
+  size: 24, 51
+  orig: 51, 51
+  offset: 13, 0
+  index: -1
+coin_007
+  rotate: true
+  xy: 948, 712
+  size: 36, 51
+  orig: 51, 51
+  offset: 6, 0
+  index: -1
+coin_008
+  rotate: true
+  xy: 951, 925
+  size: 46, 51
+  orig: 51, 51
+  offset: 1, 0
+  index: -1
+coin_009
+  rotate: true
+  xy: 898, 921
+  size: 50, 51
+  orig: 51, 51
+  offset: 0, 0
+  index: -1
+hall_btn_glow/btn_icon_00
+  rotate: false
+  xy: 584, 250
+  size: 187, 187
+  orig: 200, 200
+  offset: 11, 12
+  index: -1
+hall_btn_glow/btn_icon_02
+  rotate: true
+  xy: 385, 47
+  size: 192, 188
+  orig: 200, 200
+  offset: 6, 11
+  index: -1
+hall_btn_glow/btn_icon_04
+  rotate: true
+  xy: 0, 186
+  size: 195, 188
+  orig: 200, 200
+  offset: 2, 11
+  index: -1
+hall_btn_glow/btn_icon_06
+  rotate: true
+  xy: 196, 188
+  size: 197, 187
+  orig: 200, 200
+  offset: 0, 13
+  index: -1
+hall_btn_glow/btn_icon_08
+  rotate: false
+  xy: 196, 387
+  size: 196, 188
+  orig: 200, 200
+  offset: 0, 12
+  index: -1
+hall_btn_glow/btn_icon_10
+  rotate: false
+  xy: 0, 383
+  size: 194, 192
+  orig: 200, 200
+  offset: 0, 8
+  index: -1
+hall_btn_glow/btn_icon_12
+  rotate: true
+  xy: 695, 439
+  size: 192, 195
+  orig: 200, 200
+  offset: 0, 5
+  index: -1
+hall_btn_glow/btn_icon_14
+  rotate: true
+  xy: 495, 439
+  size: 190, 197
+  orig: 200, 200
+  offset: 0, 3
+  index: -1
+hall_btn_glow/btn_icon_16
+  rotate: true
+  xy: 495, 631
+  size: 195, 198
+  orig: 200, 200
+  offset: 0, 2
+  index: -1
+hall_btn_glow/btn_icon_18
+  rotate: true
+  xy: 495, 828
+  size: 196, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+hall_btn_glow/btn_icon_20
+  rotate: true
+  xy: 697, 828
+  size: 196, 199
+  orig: 200, 200
+  offset: 2, 1
+  index: -1
+hall_btn_glow/btn_icon_22
+  rotate: true
+  xy: 695, 633
+  size: 193, 198
+  orig: 200, 200
+  offset: 6, 2
+  index: -1
+hall_btn_glow/btn_icon_24
+  rotate: false
+  xy: 394, 241
+  size: 188, 196
+  orig: 200, 200
+  offset: 11, 4
+  index: -1
+hall_btn_glow/btn_icon_26
+  rotate: false
+  xy: 575, 45
+  size: 184, 194
+  orig: 200, 200
+  offset: 15, 6
+  index: -1
+hall_btn_glow/btn_icon_28
+  rotate: true
+  xy: 190, 1
+  size: 185, 192
+  orig: 200, 200
+  offset: 14, 8
+  index: -1
+icon
+  rotate: true
+  xy: 0, 29
+  size: 155, 151
+  orig: 155, 151
+  offset: 0, 0
+  index: -1
+icon_vfx/glow
+  rotate: false
+  xy: 0, 577
+  size: 493, 447
+  orig: 493, 447
+  offset: 0, 0
+  index: -1
+icon_vfx/star
+  rotate: false
+  xy: 898, 878
+  size: 47, 41
+  orig: 54, 45
+  offset: 3, 2
+  index: -1
+icon_vfx/star1
+  rotate: false
+  xy: 898, 835
+  size: 47, 41
+  orig: 54, 45
+  offset: 3, 2
+  index: -1
+icon_vfx/star10
+  rotate: false
+  xy: 898, 792
+  size: 47, 41
+  orig: 54, 45
+  offset: 4, 2
+  index: -1
+icon_vfx/star11
+  rotate: false
+  xy: 947, 792
+  size: 47, 41
+  orig: 54, 45
+  offset: 4, 2
+  index: -1
+icon_vfx/star3
+  rotate: true
+  xy: 1004, 1001
+  size: 23, 20
+  orig: 28, 23
+  offset: 2, 2
+  index: -1
+icon_vfx/star4
+  rotate: false
+  xy: 947, 835
+  size: 47, 41
+  orig: 54, 45
+  offset: 3, 2
+  index: -1
+icon_vfx/star5
+  rotate: false
+  xy: 942, 672
+  size: 44, 38
+  orig: 51, 43
+  offset: 3, 3
+  index: -1
+icon_vfx/star6
+  rotate: false
+  xy: 895, 750
+  size: 47, 40
+  orig: 53, 45
+  offset: 3, 2
+  index: -1
+icon_vfx/star7
+  rotate: false
+  xy: 942, 633
+  size: 43, 37
+  orig: 49, 43
+  offset: 3, 3
+  index: -1
+icon_vfx/star8
+  rotate: false
+  xy: 895, 670
+  size: 45, 40
+  orig: 54, 45
+  offset: 5, 2
+  index: -1
+icon_vfx/star9
+  rotate: false
+  xy: 944, 750
+  size: 46, 40
+  orig: 54, 45
+  offset: 3, 2
+  index: -1

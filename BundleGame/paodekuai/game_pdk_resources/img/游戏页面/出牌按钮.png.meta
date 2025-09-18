@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "bc267363-d94c-4526-bd18-58b1452d3531",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 184,
+  "height": 59,
+  "platformSettings": {},
+  "subMetas": {
+    "出牌按钮": {
+      "ver": "1.0.4",
+      "uuid": "18324c73-9abf-48e4-ab95-dc51dddf55ba",
+      "rawTextureUuid": "bc267363-d94c-4526-bd18-58b1452d3531",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 184,
+      "height": 59,
+      "rawWidth": 184,
+      "rawHeight": 59,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

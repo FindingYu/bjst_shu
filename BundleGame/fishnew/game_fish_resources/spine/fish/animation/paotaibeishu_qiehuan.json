@@ -1,0 +1,56 @@
+{
+"skeleton": { "hash": "AVOVc7Fflnu9t4N2mcvPMuWaGUg", "spine": "3.3.07", "width": 150, "height": 150, "images": "" },
+"bones": [
+	{ "name": "root" }
+],
+"slots": [
+	{ "name": "beishu_qiehuan_00000", "bone": "root", "attachment": "炮台倍数切换/beishu_qiehuan_00000", "blend": "additive" }
+],
+"skins": {
+	"default": {
+		"beishu_qiehuan_00000": {
+			"炮台倍数切换/beishu_qiehuan_00000": { "width": 150, "height": 150 },
+			"炮台倍数切换/beishu_qiehuan_00001": { "width": 150, "height": 150 },
+			"炮台倍数切换/beishu_qiehuan_00002": { "width": 150, "height": 150 },
+			"炮台倍数切换/beishu_qiehuan_00003": { "width": 150, "height": 150 },
+			"炮台倍数切换/beishu_qiehuan_00004": { "width": 150, "height": 150 },
+			"炮台倍数切换/beishu_qiehuan_00005": { "width": 150, "height": 150 },
+			"炮台倍数切换/beishu_qiehuan_00006": { "width": 150, "height": 150 },
+			"炮台倍数切换/beishu_qiehuan_00007": { "width": 150, "height": 150 },
+			"炮台倍数切换/beishu_qiehuan_00008": { "width": 150, "height": 150 },
+			"炮台倍数切换/beishu_qiehuan_00009": { "width": 150, "height": 150 },
+			"炮台倍数切换/beishu_qiehuan_00010": { "width": 150, "height": 150 },
+			"炮台倍数切换/beishu_qiehuan_00011": { "width": 150, "height": 150 },
+			"炮台倍数切换/beishu_qiehuan_00012": { "width": 150, "height": 150 },
+			"炮台倍数切换/beishu_qiehuan_00013": { "width": 150, "height": 150 },
+			"炮台倍数切换/beishu_qiehuan_00014": { "width": 150, "height": 150 }
+		}
+	}
+},
+"animations": {
+	"animation": {
+		"slots": {
+			"beishu_qiehuan_00000": {
+				"attachment": [
+					{ "time": 0, "name": "炮台倍数切换/beishu_qiehuan_00000" },
+					{ "time": 0.0333, "name": "炮台倍数切换/beishu_qiehuan_00001" },
+					{ "time": 0.0666, "name": "炮台倍数切换/beishu_qiehuan_00002" },
+					{ "time": 0.1, "name": "炮台倍数切换/beishu_qiehuan_00003" },
+					{ "time": 0.1333, "name": "炮台倍数切换/beishu_qiehuan_00004" },
+					{ "time": 0.1666, "name": "炮台倍数切换/beishu_qiehuan_00005" },
+					{ "time": 0.2, "name": "炮台倍数切换/beishu_qiehuan_00006" },
+					{ "time": 0.2333, "name": "炮台倍数切换/beishu_qiehuan_00007" },
+					{ "time": 0.2666, "name": "炮台倍数切换/beishu_qiehuan_00008" },
+					{ "time": 0.3, "name": "炮台倍数切换/beishu_qiehuan_00009" },
+					{ "time": 0.3333, "name": "炮台倍数切换/beishu_qiehuan_00010" },
+					{ "time": 0.3666, "name": "炮台倍数切换/beishu_qiehuan_00011" },
+					{ "time": 0.4, "name": "炮台倍数切换/beishu_qiehuan_00012" },
+					{ "time": 0.4333, "name": "炮台倍数切换/beishu_qiehuan_00013" },
+					{ "time": 0.4666, "name": "炮台倍数切换/beishu_qiehuan_00014" },
+					{ "time": 0.5, "name": null }
+				]
+			}
+		}
+	}
+}
+}

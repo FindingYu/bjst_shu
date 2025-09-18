@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "90f06e36-127e-4586-b482-8ffb11742b3d",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 209,
+  "height": 202,
+  "platformSettings": {},
+  "subMetas": {
+    "二维码底": {
+      "ver": "1.0.4",
+      "uuid": "bf1797b4-f710-488f-87b4-29bb6d39cf5b",
+      "rawTextureUuid": "90f06e36-127e-4586-b482-8ffb11742b3d",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 5,
+      "trimY": 5,
+      "width": 199,
+      "height": 192,
+      "rawWidth": 209,
+      "rawHeight": 202,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

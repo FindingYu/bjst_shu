@@ -1,0 +1,75 @@
+{
+"skeleton": { "hash": "+8r06OADjUpBR5ediPo2aUkJtrk", "spine": "3.6.53", "width": 228, "height": 228.8 },
+"bones": [
+	{ "name": "root", "scaleX": 0.8, "scaleY": 0.8 },
+	{ "name": "yuwang5", "parent": "root" }
+],
+"slots": [
+	{ "name": "paotai6", "bone": "yuwang5", "attachment": "11" },
+	{ "name": "paotai7", "bone": "yuwang5", "color": "ffffff6d", "attachment": "11", "blend": "additive" }
+],
+"skins": {
+	"default": {
+		"paotai6": {
+			"11": { "width": 285, "height": 286 },
+			"12": { "width": 285, "height": 286 },
+			"13": { "width": 285, "height": 286 },
+			"14": { "width": 285, "height": 286 },
+			"15": { "width": 285, "height": 286 }
+		},
+		"paotai7": {
+			"11": { "width": 285, "height": 286 },
+			"12": { "width": 285, "height": 286 },
+			"13": { "width": 285, "height": 286 },
+			"14": { "width": 285, "height": 286 },
+			"15": { "width": 285, "height": 286 }
+		}
+	}
+},
+"animations": {
+	"animation": {
+		"slots": {
+			"paotai6": {
+				"color": [
+					{ "time": 0, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 0.3333, "color": "ffffffff" },
+					{ "time": 0.4, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "time": 0.0667, "name": "11" },
+					{ "time": 0.1333, "name": "12" },
+					{ "time": 0.2, "name": "13" },
+					{ "time": 0.2667, "name": "14" },
+					{ "time": 0.3333, "name": "15" }
+				]
+			},
+			"paotai7": {
+				"color": [
+					{ "time": 0, "color": "ffffff00" },
+					{ "time": 0.0667, "color": "ffffff74" },
+					{ "time": 0.1333, "color": "ffffff94" },
+					{ "time": 0.2, "color": "ffffff54", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffffff54" },
+					{ "time": 0.3333, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "time": 0.0667, "name": "11" },
+					{ "time": 0.1333, "name": "12" },
+					{ "time": 0.2, "name": "13" },
+					{ "time": 0.2667, "name": "14" },
+					{ "time": 0.3333, "name": "15" }
+				]
+			}
+		},
+		"bones": {
+			"yuwang5": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.0667, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.1333, "x": 1, "y": 1 }
+				]
+			}
+		}
+	}
+}
+}

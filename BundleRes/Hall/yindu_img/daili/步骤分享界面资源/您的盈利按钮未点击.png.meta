@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "bdbf5bd5-7cf9-42bc-a8fe-6d944ecf4602",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 179,
+  "height": 84,
+  "platformSettings": {},
+  "subMetas": {
+    "您的盈利按钮未点击": {
+      "ver": "1.0.4",
+      "uuid": "47e905d0-a359-484d-9e29-38f75d607c3a",
+      "rawTextureUuid": "bdbf5bd5-7cf9-42bc-a8fe-6d944ecf4602",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 1,
+      "trimX": 0,
+      "trimY": 3,
+      "width": 179,
+      "height": 76,
+      "rawWidth": 179,
+      "rawHeight": 84,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

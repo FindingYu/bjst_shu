@@ -1,0 +1,159 @@
+{
+"skeleton": { "hash": "H1SS7IRk0KWsPWAaJV5ZS9wxAk8", "spine": "3.3.07", "width": 354.91, "height": 416, "images": "" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "ring", "parent": "root" },
+	{ "name": "xuanzhongk", "parent": "root", "scaleX": 1.04, "scaleY": 1.04 }
+],
+"slots": [
+	{ "name": "ef_circle_22", "bone": "ring", "attachment": "3/抽奖奖券/ef_circle_22", "blend": "additive" },
+	{ "name": "ef_circle_23", "bone": "ring", "attachment": "3/抽奖奖券/ef_circle_22", "blend": "additive" },
+	{ "name": "xuanzhongkuang_00000", "bone": "xuanzhongk", "attachment": "3/抽奖奖券/xuanzhongkuang_00000" },
+	{ "name": "xuanzhongkuang_0", "bone": "xuanzhongk", "attachment": "3/抽奖奖券/xuanzhongkuang_00012", "blend": "additive" }
+],
+"skins": {
+	"default": {
+		"ef_circle_22": {
+			"3/抽奖奖券/ef_circle_22": { "width": 128, "height": 128 }
+		},
+		"ef_circle_23": {
+			"3/抽奖奖券/ef_circle_22": { "width": 128, "height": 128 }
+		},
+		"xuanzhongkuang_0": {
+			"3/抽奖奖券/xuanzhongkuang_00000": { "width": 340, "height": 400 },
+			"3/抽奖奖券/xuanzhongkuang_00001": { "width": 340, "height": 400 },
+			"3/抽奖奖券/xuanzhongkuang_00002": { "width": 340, "height": 400 },
+			"3/抽奖奖券/xuanzhongkuang_00003": { "width": 340, "height": 400 },
+			"3/抽奖奖券/xuanzhongkuang_00004": { "width": 340, "height": 400 },
+			"3/抽奖奖券/xuanzhongkuang_00005": { "width": 340, "height": 400 },
+			"3/抽奖奖券/xuanzhongkuang_00006": { "width": 340, "height": 400 },
+			"3/抽奖奖券/xuanzhongkuang_00007": { "width": 340, "height": 400 },
+			"3/抽奖奖券/xuanzhongkuang_00008": { "width": 340, "height": 400 },
+			"3/抽奖奖券/xuanzhongkuang_00009": { "width": 340, "height": 400 },
+			"3/抽奖奖券/xuanzhongkuang_00010": { "width": 340, "height": 400 },
+			"3/抽奖奖券/xuanzhongkuang_00011": { "width": 340, "height": 400 },
+			"3/抽奖奖券/xuanzhongkuang_00012": { "width": 340, "height": 400 }
+		},
+		"xuanzhongkuang_00000": {
+			"3/抽奖奖券/xuanzhongkuang_00000": { "x": -1.26, "width": 340, "height": 400 },
+			"3/抽奖奖券/xuanzhongkuang_00001": { "width": 340, "height": 400 },
+			"3/抽奖奖券/xuanzhongkuang_00002": { "width": 340, "height": 400 },
+			"3/抽奖奖券/xuanzhongkuang_00003": { "width": 340, "height": 400 },
+			"3/抽奖奖券/xuanzhongkuang_00004": { "width": 340, "height": 400 },
+			"3/抽奖奖券/xuanzhongkuang_00005": { "width": 340, "height": 400 },
+			"3/抽奖奖券/xuanzhongkuang_00006": { "width": 340, "height": 400 },
+			"3/抽奖奖券/xuanzhongkuang_00007": { "width": 340, "height": 400 },
+			"3/抽奖奖券/xuanzhongkuang_00008": { "width": 340, "height": 400 },
+			"3/抽奖奖券/xuanzhongkuang_00009": { "width": 340, "height": 400 },
+			"3/抽奖奖券/xuanzhongkuang_00010": { "width": 340, "height": 400 },
+			"3/抽奖奖券/xuanzhongkuang_00011": { "width": 340, "height": 400 },
+			"3/抽奖奖券/xuanzhongkuang_00012": { "width": 340, "height": 400 }
+		}
+	}
+},
+"animations": {
+	"animation1": {
+		"slots": {
+			"ef_circle_22": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"ef_circle_23": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"xuanzhongkuang_0": {
+				"color": [
+					{ "time": 0, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff57" },
+					{ "time": 0.4, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "time": 0, "name": "3/抽奖奖券/xuanzhongkuang_00000" },
+					{ "time": 0.0333, "name": "3/抽奖奖券/xuanzhongkuang_00001" },
+					{ "time": 0.0666, "name": "3/抽奖奖券/xuanzhongkuang_00002" },
+					{ "time": 0.1, "name": "3/抽奖奖券/xuanzhongkuang_00003" },
+					{ "time": 0.1333, "name": "3/抽奖奖券/xuanzhongkuang_00004" },
+					{ "time": 0.1666, "name": "3/抽奖奖券/xuanzhongkuang_00005" },
+					{ "time": 0.2, "name": "3/抽奖奖券/xuanzhongkuang_00006" },
+					{ "time": 0.2333, "name": "3/抽奖奖券/xuanzhongkuang_00007" },
+					{ "time": 0.2666, "name": "3/抽奖奖券/xuanzhongkuang_00008" },
+					{ "time": 0.3, "name": "3/抽奖奖券/xuanzhongkuang_00009" },
+					{ "time": 0.3333, "name": "3/抽奖奖券/xuanzhongkuang_00010" },
+					{ "time": 0.3666, "name": "3/抽奖奖券/xuanzhongkuang_00011" },
+					{ "time": 0.4, "name": "3/抽奖奖券/xuanzhongkuang_00012" }
+				]
+			},
+			"xuanzhongkuang_00000": {
+				"attachment": [
+					{ "time": 0, "name": "3/抽奖奖券/xuanzhongkuang_00000" },
+					{ "time": 0.0333, "name": "3/抽奖奖券/xuanzhongkuang_00001" },
+					{ "time": 0.0666, "name": "3/抽奖奖券/xuanzhongkuang_00002" },
+					{ "time": 0.1, "name": "3/抽奖奖券/xuanzhongkuang_00003" },
+					{ "time": 0.1333, "name": "3/抽奖奖券/xuanzhongkuang_00004" },
+					{ "time": 0.1666, "name": "3/抽奖奖券/xuanzhongkuang_00005" },
+					{ "time": 0.2, "name": "3/抽奖奖券/xuanzhongkuang_00006" },
+					{ "time": 0.2333, "name": "3/抽奖奖券/xuanzhongkuang_00007" },
+					{ "time": 0.2666, "name": "3/抽奖奖券/xuanzhongkuang_00008" },
+					{ "time": 0.3, "name": "3/抽奖奖券/xuanzhongkuang_00009" },
+					{ "time": 0.3333, "name": "3/抽奖奖券/xuanzhongkuang_00010" },
+					{ "time": 0.3666, "name": "3/抽奖奖券/xuanzhongkuang_00011" },
+					{ "time": 0.4, "name": "3/抽奖奖券/xuanzhongkuang_00012" }
+				]
+			}
+		},
+		"bones": {
+			"xuanzhongk": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.4, "x": 0, "y": 0 }
+				]
+			}
+		}
+	},
+	"animation2": {
+		"slots": {
+			"ef_circle_22": {
+				"color": [
+					{ "time": 0, "color": "ffffff00" },
+					{ "time": 0.1333, "color": "ffb900ff" },
+					{ "time": 0.2666, "color": "ffc90000" }
+				]
+			},
+			"ef_circle_23": {
+				"color": [
+					{ "time": 0, "color": "ffffff00" },
+					{ "time": 0.1333, "color": "ff9700ff" },
+					{ "time": 0.2666, "color": "fffa0000" }
+				]
+			},
+			"xuanzhongkuang_00000": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"xuanzhongkuang_0": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			}
+		},
+		"bones": {
+			"ring": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.1333, "angle": -90 },
+					{ "time": 0.2666, "angle": -180 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.1333, "x": 1, "y": 1 },
+					{ "time": 0.2666, "x": 4, "y": 4 }
+				]
+			}
+		}
+	}
+}
+}

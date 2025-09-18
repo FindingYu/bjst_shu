@@ -1,0 +1,34 @@
+
+net_202201.png
+size: 831,260
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+js0
+  rotate: false
+  xy: 727, 150
+  size: 102, 108
+  orig: 102, 108
+  offset: 0, 0
+  index: -1
+js1
+  rotate: true
+  xy: 260, 7
+  size: 251, 243
+  orig: 251, 243
+  offset: 0, 0
+  index: -1
+w
+  rotate: false
+  xy: 2, 2
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+x2
+  rotate: false
+  xy: 505, 30
+  size: 220, 228
+  orig: 220, 228
+  offset: 0, 0
+  index: -1

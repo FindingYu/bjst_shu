@@ -1,0 +1,53 @@
+{
+"skeleton": { "hash": "Ca35ekyvM5z9F06NpLmKMQ7sbAo", "spine": "3.6.53", "width": 0, "height": 0 },
+"bones": [
+	{ "name": "root" },
+	{ "name": "di", "parent": "root" },
+	{ "name": "dikuang", "parent": "root", "x": 155.88, "y": 15.85 }
+],
+"slots": [
+	{ "name": "dk", "bone": "di", "attachment": "boss_laixi/caishen/dk_bosslaixi" },
+	{ "name": "di2_k", "bone": "dikuang", "attachment": "boss_laixi/caishen/dk_boss" },
+	{ "name": "boss_laixi/caishen/guangdian", "bone": "di", "attachment": "boss_laixi/caishen/guangdian" }
+],
+"skins": {
+	"default": {
+		"boss_laixi/caishen/guangdian": {
+			"boss_laixi/caishen/guangdian": { "x": 3.77, "y": -25.12, "width": 1107, "height": 277 }
+		},
+		"di2_k": {
+			"boss_laixi/caishen/dk_boss": { "width": 504, "height": 120 }
+		},
+		"dk": {
+			"boss_laixi/caishen/dk_bosslaixi": { "width": 1280, "height": 338 }
+		}
+	}
+},
+"events": {
+	"shuzi": {}
+},
+"animations": {
+	"animation": {
+		"bones": {
+			"di": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.1667, "x": 1.5, "y": 1.5 },
+					{ "time": 0.3, "x": 1, "y": 1 }
+				]
+			},
+			"dikuang": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 1, "curve": "stepped" },
+					{ "time": 0.2333, "x": 0, "y": 1 },
+					{ "time": 0.3667, "x": 1.2, "y": 1 },
+					{ "time": 0.4667, "x": 1, "y": 1 }
+				]
+			}
+		},
+		"events": [
+			{ "time": 0.6333, "name": "shuzi" }
+		]
+	}
+}
+}

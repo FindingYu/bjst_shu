@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "44d1dc83-d8c0-469f-b8ef-d478fbe70836",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 154,
+  "height": 47,
+  "platformSettings": {},
+  "subMetas": {
+    "Mini-Game未点击": {
+      "ver": "1.0.4",
+      "uuid": "4c277adb-8467-48f3-be72-52f94e0f0df8",
+      "rawTextureUuid": "44d1dc83-d8c0-469f-b8ef-d478fbe70836",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -1,
+      "offsetY": -1.5,
+      "trimX": 1,
+      "trimY": 4,
+      "width": 150,
+      "height": 42,
+      "rawWidth": 154,
+      "rawHeight": 47,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

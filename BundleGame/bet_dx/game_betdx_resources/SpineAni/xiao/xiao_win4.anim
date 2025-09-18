@@ -1,0 +1,61 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "xiao_win4",
+  "_objFlags": 0,
+  "_native": "",
+  "_duration": 0.3888888888888889,
+  "sample": 18,
+  "speed": 1,
+  "wrapMode": 1,
+  "curveData": {
+    "comps": {
+      "cc.Sprite": {
+        "spriteFrame": [
+          {
+            "frame": 0,
+            "value": {
+              "__uuid__": "67aa4f39-75c2-42cb-8ce1-4a3f0948eaa1"
+            }
+          },
+          {
+            "frame": 0.05555555555555555,
+            "value": {
+              "__uuid__": "342526e5-9b8a-41ff-969c-fc490b86732e"
+            }
+          },
+          {
+            "frame": 0.1111111111111111,
+            "value": {
+              "__uuid__": "50e1de85-2d7e-491b-a6f0-47871059ebf2"
+            }
+          },
+          {
+            "frame": 0.16666666666666666,
+            "value": {
+              "__uuid__": "a16a85ff-76f0-4c86-a5a6-ee70247495d6"
+            }
+          },
+          {
+            "frame": 0.2222222222222222,
+            "value": {
+              "__uuid__": "3b666fe1-7417-489e-9a36-26df968cf2b9"
+            }
+          },
+          {
+            "frame": 0.2777777777777778,
+            "value": {
+              "__uuid__": "c905df2e-a8e0-49ec-86fd-187dc081e862"
+            }
+          },
+          {
+            "frame": 0.3333333333333333,
+            "value": {
+              "__uuid__": "a1b6b997-6ede-458c-bff4-5f640e7d0164"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "events": []
+}

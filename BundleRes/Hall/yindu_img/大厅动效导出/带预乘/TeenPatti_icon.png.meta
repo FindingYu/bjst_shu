@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "b760f0a8-c575-4970-8cb5-da9631867b45",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 1024,
+  "height": 1024,
+  "platformSettings": {},
+  "subMetas": {
+    "TeenPatti_icon": {
+      "ver": "1.0.4",
+      "uuid": "880f5b13-a0d7-4e40-b3cc-018d0968390f",
+      "rawTextureUuid": "b760f0a8-c575-4970-8cb5-da9631867b45",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": -15.5,
+      "trimX": 0,
+      "trimY": 31,
+      "width": 1024,
+      "height": 993,
+      "rawWidth": 1024,
+      "rawHeight": 1024,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

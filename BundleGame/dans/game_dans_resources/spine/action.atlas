@@ -1,0 +1,13 @@
+
+action.png
+size: 209,159
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+shaizi
+  rotate: false
+  xy: 2, 2
+  size: 205, 155
+  orig: 232, 176
+  offset: 14, 6
+  index: -1

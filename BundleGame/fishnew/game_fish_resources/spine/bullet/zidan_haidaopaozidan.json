@@ -1,0 +1,34 @@
+{
+"skeleton": { "hash": "0vJ8oWwVA/CpU3f1m24Amc4do/g", "spine": "3.6.53", "width": 63.2, "height": 136 },
+"bones": [
+	{ "name": "root", "scaleX": 0.8, "scaleY": 0.8 }
+],
+"slots": [
+	{ "name": "paotai/PirateCannon/haidaopaozidan1", "bone": "root", "attachment": "paotai/PirateCannon/haidaopaozidan1" }
+],
+"skins": {
+	"default": {
+		"paotai/PirateCannon/haidaopaozidan1": {
+			"paotai/PirateCannon/haidaopaozidan1": { "width": 79, "height": 170 },
+			"paotai/PirateCannon/haidaopaozidan2": { "width": 79, "height": 170 },
+			"paotai/PirateCannon/haidaopaozidan3": { "width": 79, "height": 170 },
+			"paotai/PirateCannon/haidaopaozidan4": { "width": 79, "height": 170 }
+		}
+	}
+},
+"animations": {
+	"animation": {
+		"slots": {
+			"paotai/PirateCannon/haidaopaozidan1": {
+				"attachment": [
+					{ "time": 0, "name": "paotai/PirateCannon/haidaopaozidan1" },
+					{ "time": 0.0667, "name": "paotai/PirateCannon/haidaopaozidan2" },
+					{ "time": 0.1333, "name": "paotai/PirateCannon/haidaopaozidan3" },
+					{ "time": 0.2, "name": "paotai/PirateCannon/haidaopaozidan4" },
+					{ "time": 0.2667, "name": "paotai/PirateCannon/haidaopaozidan1" }
+				]
+			}
+		}
+	}
+}
+}

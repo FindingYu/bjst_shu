@@ -1,0 +1,50 @@
+{
+"skeleton": { "hash": "CFol4Yq7J5kRtb8N4Qgt+nEO1LI", "spine": "3.3.07", "width": 853.03, "height": 299, "images": "" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "jglx", "parent": "root", "x": 207.74, "y": 74.21, "scaleX": 0.8, "scaleY": 0.8 },
+	{ "name": "jingui", "parent": "root", "x": -202.66, "y": 108.98 }
+],
+"slots": [
+	{ "name": "jingui", "bone": "jingui", "attachment": "元宝龟来袭/jingui" },
+	{ "name": "jglx", "bone": "jglx", "attachment": "元宝龟来袭/jglx" }
+],
+"skins": {
+	"default": {
+		"jglx": {
+			"元宝龟来袭/jglx": { "x": -11.75, "y": -3.35, "width": 552, "height": 137 }
+		},
+		"jingui": {
+			"元宝龟来袭/jingui": { "x": -34.22, "y": -81.19, "width": 394, "height": 299 }
+		}
+	}
+},
+"events": {
+	"beishu": {}
+},
+"animations": {
+	"animation": {
+		"bones": {
+			"jglx": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.1, "x": 0, "y": 0 },
+					{ "time": 0.2, "x": 2, "y": 2 },
+					{ "time": 0.2666, "x": 1, "y": 1 }
+				]
+			},
+			"jingui": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.1, "x": 2, "y": 2 },
+					{ "time": 0.1666, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 1.6666, "x": 1, "y": 1 }
+				]
+			}
+		},
+		"events": [
+			{ "time": 0.3333, "name": "beishu" }
+		]
+	}
+}
+}

@@ -1,0 +1,20 @@
+
+effect_miaozhun.png
+size: 256,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+room_sight2
+  rotate: false
+  xy: 102, 18
+  size: 82, 82
+  orig: 82, 82
+  offset: 0, 0
+  index: -1
+room_sight2_1
+  rotate: false
+  xy: 2, 2
+  size: 98, 98
+  orig: 98, 98
+  offset: 0, 0
+  index: -1

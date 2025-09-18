@@ -1,0 +1,83 @@
+
+enemy.png
+size: 817,817
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+enemy
+  rotate: false
+  xy: 601, 324
+  size: 199, 138
+  orig: 200, 140
+  offset: 0, 1
+  index: -1
+glow
+  rotate: false
+  xy: 0, 0
+  size: 284, 98
+  orig: 300, 100
+  offset: 4, 2
+  index: -1
+light_02
+  rotate: false
+  xy: 475, 42
+  size: 30, 56
+  orig: 600, 150
+  offset: 0, 49
+  index: -1
+light_04
+  rotate: false
+  xy: 586, 198
+  size: 144, 124
+  orig: 600, 150
+  offset: 0, 13
+  index: -1
+light_06
+  rotate: false
+  xy: 0, 673
+  size: 600, 144
+  orig: 600, 150
+  offset: 0, 0
+  index: -1
+light_08
+  rotate: false
+  xy: 0, 528
+  size: 600, 143
+  orig: 600, 150
+  offset: 0, 0
+  index: -1
+light_10
+  rotate: false
+  xy: 0, 384
+  size: 599, 142
+  orig: 600, 150
+  offset: 0, 0
+  index: -1
+light_12
+  rotate: false
+  xy: 0, 241
+  size: 584, 141
+  orig: 600, 150
+  offset: 14, 0
+  index: -1
+light_14
+  rotate: false
+  xy: 0, 100
+  size: 546, 139
+  orig: 600, 150
+  offset: 51, 0
+  index: -1
+light_16
+  rotate: true
+  xy: 602, 464
+  size: 353, 134
+  orig: 600, 150
+  offset: 242, 3
+  index: -1
+light_18
+  rotate: false
+  xy: 286, 2
+  size: 187, 96
+  orig: 600, 150
+  offset: 362, 22
+  index: -1

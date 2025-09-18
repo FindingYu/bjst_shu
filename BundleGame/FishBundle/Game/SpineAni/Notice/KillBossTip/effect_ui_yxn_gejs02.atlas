@@ -1,0 +1,174 @@
+
+effect_ui_yxn_gejs02.png
+size: 476,476
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+huo_00
+  rotate: false
+  xy: 353, 83
+  size: 115, 75
+  orig: 115, 77
+  offset: 0, 0
+  index: -1
+huo_01
+  rotate: false
+  xy: 353, 7
+  size: 115, 74
+  orig: 115, 77
+  offset: 0, 0
+  index: -1
+huo_02
+  rotate: false
+  xy: 2, 397
+  size: 115, 77
+  orig: 115, 77
+  offset: 0, 0
+  index: -1
+huo_03
+  rotate: false
+  xy: 2, 318
+  size: 115, 77
+  orig: 115, 77
+  offset: 0, 0
+  index: -1
+huo_04
+  rotate: false
+  xy: 119, 397
+  size: 115, 77
+  orig: 115, 77
+  offset: 0, 0
+  index: -1
+huo_05
+  rotate: false
+  xy: 2, 239
+  size: 115, 77
+  orig: 115, 77
+  offset: 0, 0
+  index: -1
+huo_06
+  rotate: false
+  xy: 119, 318
+  size: 115, 77
+  orig: 115, 77
+  offset: 0, 0
+  index: -1
+huo_07
+  rotate: false
+  xy: 236, 397
+  size: 115, 77
+  orig: 115, 77
+  offset: 0, 0
+  index: -1
+huo_08
+  rotate: false
+  xy: 2, 160
+  size: 115, 77
+  orig: 115, 77
+  offset: 0, 0
+  index: -1
+huo_09
+  rotate: false
+  xy: 119, 239
+  size: 115, 77
+  orig: 115, 77
+  offset: 0, 0
+  index: -1
+huo_10
+  rotate: false
+  xy: 236, 318
+  size: 115, 77
+  orig: 115, 77
+  offset: 0, 0
+  index: -1
+huo_11
+  rotate: false
+  xy: 353, 397
+  size: 115, 77
+  orig: 115, 77
+  offset: 0, 0
+  index: -1
+huo_12
+  rotate: false
+  xy: 2, 81
+  size: 115, 77
+  orig: 115, 77
+  offset: 0, 0
+  index: -1
+huo_13
+  rotate: false
+  xy: 119, 160
+  size: 115, 77
+  orig: 115, 77
+  offset: 0, 0
+  index: -1
+huo_14
+  rotate: false
+  xy: 236, 239
+  size: 115, 77
+  orig: 115, 77
+  offset: 0, 0
+  index: -1
+huo_15
+  rotate: false
+  xy: 353, 318
+  size: 115, 77
+  orig: 115, 77
+  offset: 0, 0
+  index: -1
+huo_16
+  rotate: false
+  xy: 2, 2
+  size: 115, 77
+  orig: 115, 77
+  offset: 0, 0
+  index: -1
+huo_17
+  rotate: false
+  xy: 119, 81
+  size: 115, 77
+  orig: 115, 77
+  offset: 0, 0
+  index: -1
+huo_18
+  rotate: false
+  xy: 236, 160
+  size: 115, 77
+  orig: 115, 77
+  offset: 0, 0
+  index: -1
+huo_19
+  rotate: false
+  xy: 353, 239
+  size: 115, 77
+  orig: 115, 77
+  offset: 0, 0
+  index: -1
+huo_20
+  rotate: false
+  xy: 119, 2
+  size: 115, 77
+  orig: 115, 77
+  offset: 0, 0
+  index: -1
+huo_21
+  rotate: false
+  xy: 236, 81
+  size: 115, 77
+  orig: 115, 77
+  offset: 0, 0
+  index: -1
+huo_22
+  rotate: false
+  xy: 353, 160
+  size: 115, 77
+  orig: 115, 77
+  offset: 0, 0
+  index: -1
+huo_23
+  rotate: false
+  xy: 236, 2
+  size: 115, 77
+  orig: 115, 77
+  offset: 0, 0
+  index: -1

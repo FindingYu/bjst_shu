@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "c796257f-1295-4fff-99b9-8d96d9beff87",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 292,
+  "height": 35,
+  "platformSettings": {},
+  "subMetas": {
+    "龙虎规则标题文字": {
+      "ver": "1.0.4",
+      "uuid": "7c0c743d-828d-47b7-956d-9a62207c8502",
+      "rawTextureUuid": "c796257f-1295-4fff-99b9-8d96d9beff87",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 3,
+      "offsetY": 0,
+      "trimX": 6,
+      "trimY": 4,
+      "width": 286,
+      "height": 27,
+      "rawWidth": 292,
+      "rawHeight": 35,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

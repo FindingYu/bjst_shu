@@ -1,0 +1,27 @@
+
+effect_ui_yxn_hd_bhtx.png
+size: 630,260
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+d
+  rotate: false
+  xy: 260, 58
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+qq
+  rotate: false
+  xy: 462, 85
+  size: 166, 173
+  orig: 200, 200
+  offset: 17, 13
+  index: -1
+z_0
+  rotate: false
+  xy: 2, 2
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1

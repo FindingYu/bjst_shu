@@ -1,0 +1,34 @@
+
+G2001_Transitions.png
+size: 743,1004
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+T_Text
+  rotate: true
+  xy: 594, 260
+  size: 742, 147
+  orig: 1010, 418
+  offset: 136, 132
+  index: -1
+T_Text_SW
+  rotate: true
+  xy: 433, 248
+  size: 754, 159
+  orig: 1010, 418
+  offset: 130, 126
+  index: -1
+Transitions_2
+  rotate: false
+  xy: 2, 2
+  size: 429, 1000
+  orig: 429, 1000
+  offset: 0, 0
+  index: -1
+Water
+  rotate: false
+  xy: 594, 3
+  size: 147, 255
+  orig: 147, 255
+  offset: 0, 0
+  index: -1

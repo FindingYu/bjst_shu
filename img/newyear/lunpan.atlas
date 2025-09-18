@@ -1,0 +1,111 @@
+
+lunpan.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+suanjiang/suanjiang_00
+  rotate: false
+  xy: 189, 774
+  size: 189, 171
+  orig: 196, 181
+  offset: 1, 6
+  index: -1
+suanjiang/suanjiang_01
+  rotate: false
+  xy: 569, 775
+  size: 188, 170
+  orig: 196, 181
+  offset: 2, 5
+  index: -1
+suanjiang/suanjiang_02
+  rotate: false
+  xy: 0, 429
+  size: 187, 167
+  orig: 196, 181
+  offset: 3, 5
+  index: -1
+suanjiang/suanjiang_03
+  rotate: false
+  xy: 378, 601
+  size: 185, 170
+  orig: 196, 181
+  offset: 5, 4
+  index: -1
+suanjiang/suanjiang_04
+  rotate: false
+  xy: 189, 601
+  size: 187, 171
+  orig: 196, 181
+  offset: 4, 4
+  index: -1
+suanjiang/suanjiang_05
+  rotate: false
+  xy: 569, 603
+  size: 186, 170
+  orig: 196, 181
+  offset: 5, 5
+  index: -1
+suanjiang/suanjiang_06
+  rotate: false
+  xy: 189, 430
+  size: 185, 169
+  orig: 196, 181
+  offset: 4, 6
+  index: -1
+suanjiang/suanjiang_07
+  rotate: false
+  xy: 376, 433
+  size: 185, 166
+  orig: 196, 181
+  offset: 4, 6
+  index: -1
+suanjiang/suanjiang_08
+  rotate: false
+  xy: 565, 432
+  size: 186, 169
+  orig: 196, 181
+  offset: 3, 5
+  index: -1
+suanjiang/suanjiang_09
+  rotate: false
+  xy: 0, 598
+  size: 187, 171
+  orig: 196, 181
+  offset: 2, 4
+  index: -1
+suanjiang/suanjiang_10
+  rotate: false
+  xy: 380, 773
+  size: 187, 172
+  orig: 196, 181
+  offset: 2, 3
+  index: -1
+suanjiang/suanjiang_11
+  rotate: false
+  xy: 0, 771
+  size: 187, 174
+  orig: 196, 181
+  offset: 2, 3
+  index: -1
+suanjiang/suanjiang_12
+  rotate: false
+  xy: 757, 602
+  size: 185, 170
+  orig: 196, 181
+  offset: 4, 3
+  index: -1
+suanjiang/suanjiang_13
+  rotate: false
+  xy: 759, 774
+  size: 186, 171
+  orig: 196, 181
+  offset: 4, 3
+  index: -1
+suanjiang/suanjiang_14
+  rotate: false
+  xy: 753, 430
+  size: 184, 170
+  orig: 196, 181
+  offset: 6, 3
+  index: -1

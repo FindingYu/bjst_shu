@@ -1,0 +1,8 @@
+{
+  "ver": "1.2.9",
+  "uuid": "70b5568d-bf80-4d8d-bc39-367889f9326c",
+  "optimizationPolicy": "SINGLE_INSTANCE",
+  "asyncLoadAssets": false,
+  "readonly": false,
+  "subMetas": {}
+}

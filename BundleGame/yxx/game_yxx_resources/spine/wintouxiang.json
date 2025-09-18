@@ -1,0 +1,58 @@
+{
+"skeleton": {
+	"hash": "ZyHh5gq2WQOxx7yDtWk4fzMbk/w",
+	"spine": "3.8.99",
+	"x": -62.5,
+	"y": -62.5,
+	"width": 125,
+	"height": 125,
+	"fps": 60,
+	"images": "",
+	"audio": "G:/A总外/亮/单双/玩家赢头像"
+},
+"bones": [
+	{ "name": "Layer1", "transform": "noScale" }
+],
+"slots": [
+	{ "name": "Layer1", "bone": "Layer1", "attachment": "longhudazhan4_zhongjiang_01" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"Layer1": {
+				"longhudazhan4_zhongjiang_01": { "width": 125, "height": 125 },
+				"longhudazhan4_zhongjiang_02": { "width": 125, "height": 125 },
+				"longhudazhan4_zhongjiang_03": { "width": 125, "height": 125 },
+				"longhudazhan4_zhongjiang_04": { "width": 125, "height": 125 },
+				"longhudazhan4_zhongjiang_05": { "width": 125, "height": 125 },
+				"longhudazhan4_zhongjiang_06": { "width": 125, "height": 125 },
+				"longhudazhan4_zhongjiang_07": { "width": 125, "height": 125 },
+				"longhudazhan4_zhongjiang_08": { "width": 125, "height": 125 },
+				"longhudazhan4_zhongjiang_09": { "width": 125, "height": 125 },
+				"longhudazhan4_zhongjiang_10": { "width": 125, "height": 125 }
+			}
+		}
+	}
+],
+"animations": {
+	"Animation1": {
+		"slots": {
+			"Layer1": {
+				"attachment": [
+					{ "name": "longhudazhan4_zhongjiang_01" },
+					{ "time": 0.0667, "name": "longhudazhan4_zhongjiang_02" },
+					{ "time": 0.1333, "name": "longhudazhan4_zhongjiang_03" },
+					{ "time": 0.2, "name": "longhudazhan4_zhongjiang_04" },
+					{ "time": 0.2667, "name": "longhudazhan4_zhongjiang_05" },
+					{ "time": 0.3335, "name": "longhudazhan4_zhongjiang_06" },
+					{ "time": 0.4002, "name": "longhudazhan4_zhongjiang_07" },
+					{ "time": 0.4669, "name": "longhudazhan4_zhongjiang_08" },
+					{ "time": 0.5336, "name": "longhudazhan4_zhongjiang_09" },
+					{ "time": 0.6003, "name": "longhudazhan4_zhongjiang_10" }
+				]
+			}
+		}
+	}
+}
+}

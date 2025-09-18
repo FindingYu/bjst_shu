@@ -1,0 +1,111 @@
+
+effect_ui_baoxiang.png
+size: 481,481
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+b1
+  rotate: false
+  xy: 2, 261
+  size: 218, 218
+  orig: 230, 230
+  offset: 5, 7
+  index: -1
+d1
+  rotate: false
+  xy: 2, 97
+  size: 168, 162
+  orig: 168, 162
+  offset: 0, 0
+  index: -1
+q1
+  rotate: false
+  xy: 222, 322
+  size: 150, 157
+  orig: 180, 180
+  offset: 15, 11
+  index: -1
+xxdd/xxdd1
+  rotate: true
+  xy: 83, 2
+  size: 93, 76
+  orig: 108, 81
+  offset: 12, 3
+  index: -1
+xxdd/xxdd11
+  rotate: false
+  xy: 273, 84
+  size: 96, 77
+  orig: 108, 81
+  offset: 4, 3
+  index: -1
+xxdd/xxdd13
+  rotate: false
+  xy: 172, 84
+  size: 99, 77
+  orig: 108, 81
+  offset: 3, 3
+  index: -1
+xxdd/xxdd15
+  rotate: false
+  xy: 374, 322
+  size: 101, 77
+  orig: 108, 81
+  offset: 3, 2
+  index: -1
+xxdd/xxdd17
+  rotate: false
+  xy: 374, 401
+  size: 101, 78
+  orig: 108, 81
+  offset: 4, 1
+  index: -1
+xxdd/xxdd19
+  rotate: false
+  xy: 273, 163
+  size: 99, 77
+  orig: 108, 81
+  offset: 5, 2
+  index: -1
+xxdd/xxdd21
+  rotate: false
+  xy: 222, 243
+  size: 100, 77
+  orig: 108, 81
+  offset: 5, 2
+  index: -1
+xxdd/xxdd23
+  rotate: false
+  xy: 172, 163
+  size: 99, 78
+  orig: 108, 81
+  offset: 6, 0
+  index: -1
+xxdd/xxdd3
+  rotate: false
+  xy: 324, 242
+  size: 99, 78
+  orig: 108, 81
+  offset: 7, 1
+  index: -1
+xxdd/xxdd5
+  rotate: false
+  xy: 253, 2
+  size: 87, 80
+  orig: 108, 81
+  offset: 5, 0
+  index: -1
+xxdd/xxdd7
+  rotate: false
+  xy: 161, 2
+  size: 90, 80
+  orig: 108, 81
+  offset: 6, 0
+  index: -1
+xxdd/xxdd9
+  rotate: true
+  xy: 2, 2
+  size: 93, 79
+  orig: 108, 81
+  offset: 5, 1
+  index: -1

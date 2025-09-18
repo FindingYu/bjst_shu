@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "b227f5f9-b296-48d6-b160-a5aef5d593e9",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 157,
+  "height": 69,
+  "platformSettings": {},
+  "subMetas": {
+    "体育未点击": {
+      "ver": "1.0.4",
+      "uuid": "6b1d79cd-eb87-4fbf-b166-390a602b6def",
+      "rawTextureUuid": "b227f5f9-b296-48d6-b160-a5aef5d593e9",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 1,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 157,
+      "height": 67,
+      "rawWidth": 157,
+      "rawHeight": 69,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

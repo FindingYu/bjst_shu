@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "19ee45d7-c4fc-4302-8e3f-b1997e9278f7",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 348,
+  "height": 35,
+  "platformSettings": {},
+  "subMetas": {
+    "龙虎开奖记录标题文字": {
+      "ver": "1.0.4",
+      "uuid": "c0a77623-f595-4f80-bf7a-35c23a319b2a",
+      "rawTextureUuid": "19ee45d7-c4fc-4302-8e3f-b1997e9278f7",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 1,
+      "offsetY": -1,
+      "trimX": 6,
+      "trimY": 6,
+      "width": 338,
+      "height": 25,
+      "rawWidth": 348,
+      "rawHeight": 35,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

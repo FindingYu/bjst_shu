@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "c1505687-55d4-436c-9063-9787de2d530e",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 330,
+  "height": 30,
+  "platformSettings": {},
+  "subMetas": {
+    "大小开奖记录标题文字": {
+      "ver": "1.0.4",
+      "uuid": "275eac6c-c37a-44e6-afc9-9137333f83b3",
+      "rawTextureUuid": "c1505687-55d4-436c-9063-9787de2d530e",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -3.5,
+      "offsetY": -1,
+      "trimX": 0,
+      "trimY": 2,
+      "width": 323,
+      "height": 28,
+      "rawWidth": 330,
+      "rawHeight": 30,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

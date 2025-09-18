@@ -1,0 +1,83 @@
+
+icon_202202.png
+size: 632,326
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a
+  rotate: false
+  xy: 561, 220
+  size: 69, 50
+  orig: 69, 50
+  offset: 0, 0
+  index: -1
+b
+  rotate: false
+  xy: 561, 272
+  size: 69, 52
+  orig: 69, 52
+  offset: 0, 0
+  index: -1
+c
+  rotate: false
+  xy: 455, 27
+  size: 83, 85
+  orig: 83, 85
+  offset: 0, 0
+  index: -1
+d
+  rotate: true
+  xy: 561, 111
+  size: 107, 45
+  orig: 107, 45
+  offset: 0, 0
+  index: -1
+e
+  rotate: true
+  xy: 455, 2
+  size: 23, 49
+  orig: 23, 49
+  offset: 0, 0
+  index: -1
+f
+  rotate: false
+  xy: 594, 61
+  size: 23, 48
+  orig: 23, 48
+  offset: 0, 0
+  index: -1
+g
+  rotate: true
+  xy: 2, 10
+  size: 314, 451
+  orig: 314, 451
+  offset: 0, 0
+  index: -1
+h
+  rotate: false
+  xy: 540, 68
+  size: 52, 41
+  orig: 52, 41
+  offset: 0, 0
+  index: -1
+i
+  rotate: false
+  xy: 540, 25
+  size: 52, 41
+  orig: 52, 41
+  offset: 0, 0
+  index: -1
+j
+  rotate: false
+  xy: 455, 220
+  size: 104, 104
+  orig: 104, 104
+  offset: 0, 0
+  index: -1
+k
+  rotate: false
+  xy: 455, 114
+  size: 104, 104
+  orig: 104, 104
+  offset: 0, 0
+  index: -1

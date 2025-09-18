@@ -1,0 +1,55 @@
+
+icon_202401.png
+size: 959,210
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a
+  rotate: true
+  xy: 484, 4
+  size: 204, 187
+  orig: 204, 187
+  offset: 0, 0
+  index: -1
+b
+  rotate: false
+  xy: 673, 7
+  size: 74, 201
+  orig: 74, 201
+  offset: 0, 0
+  index: -1
+c
+  rotate: false
+  xy: 749, 7
+  size: 74, 201
+  orig: 74, 201
+  offset: 0, 0
+  index: -1
+d
+  rotate: true
+  xy: 283, 2
+  size: 206, 199
+  orig: 206, 199
+  offset: 0, 0
+  index: -1
+e
+  rotate: true
+  xy: 2, 22
+  size: 186, 279
+  orig: 186, 279
+  offset: 0, 0
+  index: -1
+f
+  rotate: false
+  xy: 825, 109
+  size: 132, 99
+  orig: 132, 99
+  offset: 0, 0
+  index: -1
+g
+  rotate: false
+  xy: 825, 8
+  size: 132, 99
+  orig: 132, 99
+  offset: 0, 0
+  index: -1

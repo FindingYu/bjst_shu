@@ -1,0 +1,30 @@
+{
+"skeleton": { "hash": "4I1m8aGz3xtgWkjCNyPR+0WqdrM", "spine": "3.6.53", "width": 43.2, "height": 108 },
+"bones": [
+	{ "name": "root", "scaleX": 0.8, "scaleY": 0.8 },
+	{ "name": "dan1", "parent": "root" }
+],
+"slots": [
+	{ "name": "paotai/dan1", "bone": "dan1", "attachment": "paodan5" }
+],
+"skins": {
+	"default": {
+		"paotai/dan1": {
+			"paodan5": { "width": 54, "height": 135 }
+		}
+	}
+},
+"animations": {
+	"animation": {
+		"bones": {
+			"dan1": {
+				"scale": [
+					{ "time": 0, "x": 0.9, "y": 1 },
+					{ "time": 0.3333, "x": 0.85, "y": 1 },
+					{ "time": 0.6667, "x": 0.9, "y": 1 }
+				]
+			}
+		}
+	}
+}
+}

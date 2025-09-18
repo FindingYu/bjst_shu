@@ -1,0 +1,55 @@
+
+fish_100015.png
+size: 744,210
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a
+  rotate: true
+  xy: 705, 86
+  size: 31, 37
+  orig: 33, 39
+  offset: 1, 1
+  index: -1
+b
+  rotate: false
+  xy: 475, 71
+  size: 228, 137
+  orig: 228, 137
+  offset: 0, 0
+  index: -1
+c
+  rotate: false
+  xy: 475, 2
+  size: 167, 67
+  orig: 167, 67
+  offset: 0, 0
+  index: -1
+d
+  rotate: true
+  xy: 705, 119
+  size: 89, 35
+  orig: 89, 35
+  offset: 0, 0
+  index: -1
+e
+  rotate: false
+  xy: 644, 43
+  size: 45, 26
+  orig: 45, 26
+  offset: 0, 0
+  index: -1
+glow
+  rotate: false
+  xy: 2, 15
+  size: 232, 193
+  orig: 236, 236
+  offset: 2, 22
+  index: -1
+ice
+  rotate: false
+  xy: 236, 23
+  size: 237, 185
+  orig: 237, 185
+  offset: 0, 0
+  index: -1

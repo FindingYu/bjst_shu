@@ -1,0 +1,97 @@
+
+bullet_202201.png
+size: 641,196
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+xhs0
+  rotate: true
+  xy: 2, 99
+  size: 95, 94
+  orig: 128, 128
+  offset: 17, 17
+  index: -1
+xhs10
+  rotate: true
+  xy: 382, 4
+  size: 94, 85
+  orig: 128, 128
+  offset: 17, 19
+  index: -1
+xhs12
+  rotate: true
+  xy: 98, 99
+  size: 95, 94
+  orig: 128, 128
+  offset: 17, 17
+  index: -1
+xhs14
+  rotate: true
+  xy: 98, 2
+  size: 95, 94
+  orig: 128, 128
+  offset: 17, 17
+  index: -1
+xhs16
+  rotate: true
+  xy: 194, 2
+  size: 95, 92
+  orig: 128, 128
+  offset: 17, 19
+  index: -1
+xhs18
+  rotate: true
+  xy: 382, 100
+  size: 94, 91
+  orig: 128, 128
+  offset: 17, 19
+  index: -1
+xhs2
+  rotate: true
+  xy: 2, 2
+  size: 95, 94
+  orig: 128, 128
+  offset: 17, 17
+  index: -1
+xhs20
+  rotate: true
+  xy: 469, 4
+  size: 94, 85
+  orig: 128, 128
+  offset: 17, 22
+  index: -1
+xhs22
+  rotate: false
+  xy: 475, 110
+  size: 95, 84
+  orig: 128, 128
+  offset: 17, 26
+  index: -1
+xhs24
+  rotate: true
+  xy: 288, 2
+  size: 95, 92
+  orig: 128, 128
+  offset: 17, 19
+  index: -1
+xhs4
+  rotate: true
+  xy: 289, 99
+  size: 95, 91
+  orig: 128, 128
+  offset: 17, 17
+  index: -1
+xhs6
+  rotate: true
+  xy: 194, 99
+  size: 95, 93
+  orig: 128, 128
+  offset: 17, 17
+  index: -1
+xhs8
+  rotate: true
+  xy: 556, 14
+  size: 94, 83
+  orig: 128, 128
+  offset: 17, 21
+  index: -1

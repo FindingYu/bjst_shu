@@ -1,0 +1,47 @@
+{
+"skeleton": {
+	"hash": "5WZaWqLUYd9v4I3iWTvHjB1lrzQ",
+	"spine": "3.6.53",
+	"width": 630,
+	"height": 630,
+	"images": "./H5Newfishes/圣兽-玄武/玄武新拆分/images/"
+},
+"bones": [
+	{ "name": "root", "scaleX": 0.6, "scaleY": 0.6 },
+	{ "name": "quan", "parent": "root", "scaleX": 7, "scaleY": 7 }
+],
+"slots": [
+	{ "name": "glow_00177", "bone": "quan", "color": "ff6400ff", "attachment": "glow_00177", "blend": "additive" }
+],
+"skins": {
+	"default": {
+		"glow_00177": {
+			"glow_00177": { "width": 150, "height": 150 }
+		}
+	}
+},
+"animations": {
+	"anim": {
+		"slots": {
+			"glow_00177": {
+				"color": [
+					{ "time": 0, "color": "ff980000" },
+					{ "time": 0.1667, "color": "ff9c00ff" }
+				]
+			}
+		},
+		"bones": {
+			"quan": {
+				"scale": [
+					{ "time": 0, "x": 2.143, "y": 2.143 },
+					{ "time": 0.1667, "x": 1.714, "y": 1.714 },
+					{ "time": 0.3333, "x": 1.857, "y": 1.857 },
+					{ "time": 0.6667, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 1, "x": 0, "y": 0 }
+				]
+			}
+		}
+	},
+	"die": {}
+}
+}

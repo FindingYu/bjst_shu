@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "6c8b2779-f156-4f56-8551-90895293863d",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 194,
+  "height": 113,
+  "platformSettings": {},
+  "subMetas": {
+    "礼品码按钮未点击": {
+      "ver": "1.0.4",
+      "uuid": "b09d5f67-5cf4-498d-a98e-1926959cfcb7",
+      "rawTextureUuid": "6c8b2779-f156-4f56-8551-90895293863d",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -6,
+      "offsetY": 0.5,
+      "trimX": 1,
+      "trimY": 5,
+      "width": 180,
+      "height": 102,
+      "rawWidth": 194,
+      "rawHeight": 113,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

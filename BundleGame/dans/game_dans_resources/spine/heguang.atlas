@@ -1,0 +1,62 @@
+
+heguang.png
+size: 437,209
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+shen
+  rotate: true
+  xy: 2, 2
+  size: 205, 212
+  orig: 205, 212
+  offset: 0, 0
+  index: -1
+shou1
+  rotate: true
+  xy: 363, 2
+  size: 112, 46
+  orig: 112, 46
+  offset: 0, 0
+  index: -1
+shou2
+  rotate: false
+  xy: 308, 161
+  size: 113, 46
+  orig: 113, 46
+  offset: 0, 0
+  index: -1
+shou3
+  rotate: true
+  xy: 293, 11
+  size: 102, 68
+  orig: 102, 68
+  offset: 0, 0
+  index: -1
+shou4
+  rotate: false
+  xy: 216, 115
+  size: 90, 92
+  orig: 90, 92
+  offset: 0, 0
+  index: -1
+shou5
+  rotate: false
+  xy: 216, 9
+  size: 75, 104
+  orig: 75, 104
+  offset: 0, 0
+  index: -1
+shou6
+  rotate: true
+  xy: 308, 116
+  size: 43, 106
+  orig: 43, 106
+  offset: 0, 0
+  index: -1
+yan
+  rotate: true
+  xy: 411, 72
+  size: 42, 24
+  orig: 42, 24
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,44 @@
+{
+"skeleton": { "hash": "/O6bvWK8+Bu+mZcm+pFrqniZBsY", "spine": "3.6.53", "width": 135, "height": 46 },
+"bones": [
+	{ "name": "root" },
+	{ "name": "bone", "parent": "root" }
+],
+"slots": [
+	{
+		"name": "newfishes/fish_zuantoulongxia/zuantou_g",
+		"bone": "bone",
+		"attachment": "newfishes/fish_zuantoulongxia/zuantou_g",
+		"blend": "additive"
+	}
+],
+"skins": {
+	"default": {
+		"newfishes/fish_zuantoulongxia/zuantou_g": {
+			"newfishes/fish_zuantoulongxia/zuantou_g": { "y": -4.46, "width": 135, "height": 46 }
+		}
+	}
+},
+"animations": {
+	"animation": {
+		"slots": {
+			"newfishes/fish_zuantoulongxia/zuantou_g": {
+				"color": [
+					{ "time": 0, "color": "ffffff00" },
+					{ "time": 0.2333, "color": "ffffffff" },
+					{ "time": 0.4667, "color": "ffffff00" }
+				]
+			}
+		},
+		"bones": {
+			"bone": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.2333, "x": 1, "y": 1 },
+					{ "time": 0.4667, "x": 1.5, "y": 1.5 }
+				]
+			}
+		}
+	}
+}
+}

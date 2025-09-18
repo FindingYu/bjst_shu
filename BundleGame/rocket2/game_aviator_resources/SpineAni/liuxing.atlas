@@ -1,0 +1,13 @@
+
+liuxing.png
+size: 300,212
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+liuxing
+  rotate: false
+  xy: 2, 2
+  size: 296, 208
+  orig: 296, 208
+  offset: 0, 0
+  index: -1

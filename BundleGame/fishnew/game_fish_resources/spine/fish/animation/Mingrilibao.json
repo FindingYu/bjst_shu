@@ -1,0 +1,39 @@
+{
+"skeleton": { "hash": "oc586yTJdWg5S4mES89aKm31r6A", "spine": "3.3.07", "width": 90, "height": 90, "images": "" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "icon_Meirilibao", "parent": "root" }
+],
+"slots": [
+	{ "name": "icon_mingrilibao", "bone": "icon_Meirilibao", "attachment": "4/icon_mingrilibao" }
+],
+"skins": {
+	"default": {
+		"icon_mingrilibao": {
+			"4/icon_mingrilibao": { "width": 90, "height": 90 }
+		}
+	}
+},
+"animations": {
+	"animation": {
+		"bones": {
+			"icon_Meirilibao": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.3333, "x": 0, "y": 7 },
+					{ "time": 0.5666, "x": 0, "y": 1 },
+					{ "time": 0.8, "x": 0, "y": 4 },
+					{ "time": 1.0333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 },
+					{ "time": 0.3333, "x": 1, "y": 1.05 },
+					{ "time": 0.5666, "x": 1, "y": 1 },
+					{ "time": 0.8, "x": 1, "y": 1.03 },
+					{ "time": 1.0333, "x": 1, "y": 1 }
+				]
+			}
+		}
+	}
+}
+}

@@ -1,0 +1,97 @@
+
+effect_210004.png
+size: 671,132
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+name_bg_lsz
+  rotate: false
+  xy: 2, 16
+  size: 266, 114
+  orig: 302, 142
+  offset: 17, 9
+  index: -1
+name_txt_lsz
+  rotate: false
+  xy: 540, 76
+  size: 129, 54
+  orig: 167, 54
+  offset: 19, 0
+  index: -1
+name_txt_lsz_10
+  rotate: true
+  xy: 378, 35
+  size: 95, 52
+  orig: 167, 54
+  offset: 19, 2
+  index: -1
+name_txt_lsz_12
+  rotate: true
+  xy: 270, 20
+  size: 110, 52
+  orig: 167, 54
+  offset: 24, 2
+  index: -1
+name_txt_lsz_14
+  rotate: true
+  xy: 324, 24
+  size: 106, 52
+  orig: 167, 54
+  offset: 41, 2
+  index: -1
+name_txt_lsz_16
+  rotate: true
+  xy: 432, 42
+  size: 88, 52
+  orig: 167, 54
+  offset: 60, 2
+  index: -1
+name_txt_lsz_18
+  rotate: true
+  xy: 540, 5
+  size: 69, 52
+  orig: 167, 54
+  offset: 79, 2
+  index: -1
+name_txt_lsz_2
+  rotate: true
+  xy: 324, 4
+  size: 18, 41
+  orig: 167, 54
+  offset: 19, 13
+  index: -1
+name_txt_lsz_20
+  rotate: true
+  xy: 486, 2
+  size: 49, 52
+  orig: 167, 54
+  offset: 99, 2
+  index: -1
+name_txt_lsz_22
+  rotate: true
+  xy: 378, 3
+  size: 30, 50
+  orig: 167, 54
+  offset: 118, 2
+  index: -1
+name_txt_lsz_4
+  rotate: true
+  xy: 432, 2
+  size: 38, 52
+  orig: 167, 54
+  offset: 19, 2
+  index: -1
+name_txt_lsz_6
+  rotate: true
+  xy: 594, 16
+  size: 58, 52
+  orig: 167, 54
+  offset: 19, 2
+  index: -1
+name_txt_lsz_8
+  rotate: true
+  xy: 486, 53
+  size: 77, 52
+  orig: 167, 54
+  offset: 19, 2
+  index: -1

@@ -1,0 +1,64 @@
+{
+"skeleton": { "hash": "tAvbB/uH22Q9gIDY0trX6PMlzNI", "spine": "3.3.07", "width": 68, "height": 66, "images": "" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "yinbi", "parent": "root" }
+],
+"slots": [
+	{ "name": "yinbi/1", "bone": "yinbi", "attachment": "yinbi/6" }
+],
+"skins": {
+	"default": {
+		"yinbi/1": {
+			"yinbi/1": { "width": 68, "height": 67 },
+			"yinbi/2": { "width": 65, "height": 66 },
+			"yinbi/3": { "width": 45, "height": 65 },
+			"yinbi/4": { "width": 18, "height": 66 },
+			"yinbi/5": { "width": 45, "height": 66 },
+			"yinbi/6": { "width": 68, "height": 66 }
+		}
+	}
+},
+"animations": {
+	"animation": {
+		"slots": {
+			"yinbi/1": {
+				"attachment": [
+					{ "time": 0, "name": "yinbi/1" },
+					{ "time": 0.1666, "name": "yinbi/2" },
+					{ "time": 0.3333, "name": "yinbi/3" },
+					{ "time": 0.5, "name": "yinbi/4" },
+					{ "time": 0.5666, "name": "yinbi/5" },
+					{ "time": 0.7, "name": "yinbi/1" },
+					{ "time": 0.7666, "name": "yinbi/2" },
+					{ "time": 0.8333, "name": "yinbi/3" },
+					{ "time": 0.9, "name": "yinbi/4" },
+					{ "time": 0.9666, "name": "yinbi/5" },
+					{ "time": 1.1, "name": "yinbi/1" },
+					{ "time": 1.1666, "name": "yinbi/2" },
+					{ "time": 1.2333, "name": "yinbi/3" },
+					{ "time": 1.3, "name": "yinbi/4" },
+					{ "time": 1.3666, "name": "yinbi/5" },
+					{ "time": 1.5, "name": "yinbi/1" },
+					{ "time": 1.5666, "name": "yinbi/2" },
+					{ "time": 1.6333, "name": "yinbi/3" },
+					{ "time": 1.7, "name": "yinbi/4" },
+					{ "time": 1.7666, "name": "yinbi/5" },
+					{ "time": 1.9, "name": "yinbi/1" }
+				]
+			}
+		},
+		"bones": {
+			"yinbi": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.1666, "x": 0, "y": 65 },
+					{ "time": 0.3333, "x": 0, "y": 0 },
+					{ "time": 0.5, "x": 0, "y": 47.37 },
+					{ "time": 0.6666, "x": 0, "y": -1.6 }
+				]
+			}
+		}
+	}
+}
+}

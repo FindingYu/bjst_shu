@@ -1,0 +1,62 @@
+
+effect_zuantou_shouji.png
+size: 874,456
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+d
+  rotate: false
+  xy: 434, 2
+  size: 192, 194
+  orig: 200, 200
+  offset: 4, 3
+  index: -1
+e
+  rotate: false
+  xy: 259, 198
+  size: 252, 256
+  orig: 256, 256
+  offset: 4, 0
+  index: -1
+glow01
+  rotate: false
+  xy: 740, 322
+  size: 132, 132
+  orig: 132, 132
+  offset: 0, 0
+  index: -1
+glow_0044
+  rotate: false
+  xy: 2, 198
+  size: 255, 256
+  orig: 256, 256
+  offset: 1, 0
+  index: -1
+zx/1
+  rotate: false
+  xy: 513, 231
+  size: 225, 223
+  orig: 225, 223
+  offset: 0, 0
+  index: -1
+zx/2
+  rotate: true
+  xy: 628, 7
+  size: 222, 218
+  orig: 225, 223
+  offset: 3, 0
+  index: -1
+zx/3
+  rotate: false
+  xy: 2, 3
+  size: 225, 193
+  orig: 225, 223
+  offset: 0, 8
+  index: -1
+zx/4
+  rotate: false
+  xy: 229, 8
+  size: 203, 188
+  orig: 225, 223
+  offset: 0, 9
+  index: -1

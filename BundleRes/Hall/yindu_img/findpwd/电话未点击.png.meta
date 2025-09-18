@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "2daf11cd-ea8f-4f60-a0b8-6049ba3f6917",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 143,
+  "height": 51,
+  "platformSettings": {},
+  "subMetas": {
+    "电话未点击": {
+      "ver": "1.0.4",
+      "uuid": "a5de2a28-902f-4955-a88c-cd38ca1d8b4d",
+      "rawTextureUuid": "2daf11cd-ea8f-4f60-a0b8-6049ba3f6917",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0.5,
+      "offsetY": -1,
+      "trimX": 2,
+      "trimY": 2,
+      "width": 140,
+      "height": 49,
+      "rawWidth": 143,
+      "rawHeight": 51,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+    "tips_skillstopshoot" : "Releasing a skill, can't shoot",
+    "tips_skillstopexit": "Releasing a skill, can't leave",
+    "tips_skillplayexit": "Releasing a skill, can't leave",
+
+    "tips_ErrorCode_107001": "Round hasn't begun yet",			             
+    "tips_ErrorCode_100001": "No permission",
+    "tips_ErrorCode_100002": "Protocol Parse Error",		     
+    "tips_ErrorCode_100003": "Illegal parameters",              
+    "tips_ErrorCode_100004": "Repeated. Enabled.",
+    "tips_ErrorCode_100031": "Failure. Please enter a correct gift code",
+    "tips_ErrorCode_100032": "Failure. Please enter a correct gift code",
+    "tips_ErrorCode_100005": "Operator Error",              
+    "tips_ErrorCode_100006": "Request Time Too Long",          
+    "tips_ErrorCode_100007": "Request Time Too Short",          
+    "tips_ErrorCode_100008": "Login abnormity. Please try again",     
+    "tips_ErrorCode_100009": "Player doesn't exist",            
+    "tips_ErrorCode_100010": "Room doesn't exist",              
+    "tips_ErrorCode_100012": "Not Engough Gold Coin",              
+    "tips_ErrorCode_100013": "Too Many Gold Coin",              
+    "tips_ErrorCode_100014": "Room Under Maintenance. Please wait.", 
+    "tips_ErrorCode_100015": "Incorrect Game Configuration",          
+    "tips_ErrorCode_100016": "Low Balance",  
+    "tips_ErrorCode_100017": "Parameters Format Error",
+    "tips_ErrorCode_101018": "Incorrect Password",
+    "tips_ErrorCode_101019": "User Account Already Exist",
+    "tips_ErrorCode_100020": "Can't leave the room",
+    "tips_ErrorCode_105013": "Game running. Can't leave the room",
+
+    "tips_ErrorCode_101001": "User Account Invalid",     
+    "tips_ErrorCode_101002": "You entered an incorrect verification code. Please try again",       
+    "tips_ErrorCode_101003": "Cellphone Token Verification Failure",
+    "tips_ErrorCode_101004": "This phone number  has already been bound",         
+    "tips_ErrorCode_101010": "Player on Block List",
+    "tips_ErrorCode_101013": "Too many accounts registered on your device",
+
+    "tips_ErrorCode_105001": "Player Already In Room",    
+    "tips_ErrorCode_105002": "Initializing game configuration error",    
+    "tips_ErrorCode_105003": "Player Not In Room",
+    "tips_ErrorCode_105004": "Room Internal Initialization Error",    
+    "tips_ErrorCode_105005": "Room in Play",    
+    "tips_ErrorCode_105006": "Room is Full",          
+    "tips_ErrorCode_105007": "Room in Improper State",        
+    "tips_ErrorCode_105008": "Do Not Have Enough Time to Kick Out Offline Players",
+    "tips_ErrorCode_105009": "Not Your Turn Yet",        
+    "tips_ErrorCode_105010": "Card Not Found",
+            
+    "tips_ErrorCode_107005": "Exceeding Bet Limit",
+    "tipswin_serverfixmove": "Server Under Maintenance. You'll be moved out of room",
+    "redPacket_tips11": "All Received",
+    "redPacket_tips12": "Expired",
+
+
+
+    "buycointimeout":"Please enter the accurate amount of Gold Coin",
+    "getpayfalse":"Failed to retrieve payment address.",
+    "histip0":"Completed",
+    "histip1":"Payment Pending",
+    "bindtelemtip1":"Please update your phone number to receive a verification code and modify your password，\n Participate in the event and gain game experiencing gifts and many more tempting rewards\n \n If you haven't received your verification code by phone, please use Telegram to receive your verification code!\n Note: Each Telegram account can only be bound once",
+    "bindtelemtip2":"",
+
+
+    "viptip1": "Congrats! You’ve got your VIP exclusive rewards ：",  
+    "viptip2": "Congrats! Your current VIP level can enjoy cash back ",  
+    "viptip3": "Congrats! You’ve got the exclusive avatar frame for your current VIP level"
+}

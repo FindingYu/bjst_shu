@@ -1,0 +1,13 @@
+
+effect_ui_xyzzl_sj_zx.png
+size: 225,225
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+q
+  rotate: false
+  xy: 2, 2
+  size: 221, 221
+  orig: 221, 221
+  offset: 0, 0
+  index: -1

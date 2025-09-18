@@ -1,0 +1,14 @@
+{
+  "ver": "2.3.5",
+  "uuid": "1d099fc1-db38-4307-b80b-12621605e2bc",
+  "type": "raw",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 984,
+  "height": 1099,
+  "platformSettings": {},
+  "subMetas": {}
+}

@@ -1,0 +1,27 @@
+{
+"skeleton": { "hash": "/uU5dkVPpo9UIIrtzeWyBbKdrrY", "spine": "3.6.53", "width": 0, "height": 0 },
+"bones": [
+	{ "name": "root", "scaleX": 0.8, "scaleY": 0.8 }
+],
+"slots": [
+	{ "name": "paotai/angerbirdCannon/angerbirdzidanaa", "bone": "root", "attachment": "paotai/angerbirdCannon/angerbirdzidanaa" }
+],
+"skins": {
+	"default": {
+		"paotai/angerbirdCannon/angerbirdzidanaa": {
+			"paotai/angerbirdCannon/angerbirdzidanaa": { "width": 49, "height": 58 }
+		}
+	}
+},
+"animations": {
+	"animation": {
+		"slots": {
+			"paotai/angerbirdCannon/angerbirdzidanaa": {
+				"attachment": [
+					{ "time": 0, "name": "paotai/angerbirdCannon/angerbirdzidanaa" }
+				]
+			}
+		}
+	}
+}
+}

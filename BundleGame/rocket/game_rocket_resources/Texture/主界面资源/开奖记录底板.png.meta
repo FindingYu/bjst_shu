@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "450e02e3-dff1-4a89-b7f2-2b83d136dce3",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 1294,
+  "height": 298,
+  "platformSettings": {},
+  "subMetas": {
+    "开奖记录底板": {
+      "ver": "1.0.4",
+      "uuid": "94addc3f-7dd4-43ef-b9ec-03464d89a513",
+      "rawTextureUuid": "450e02e3-dff1-4a89-b7f2-2b83d136dce3",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": -3,
+      "trimX": 0,
+      "trimY": 11,
+      "width": 1294,
+      "height": 282,
+      "rawWidth": 1294,
+      "rawHeight": 298,
+      "borderTop": 45,
+      "borderBottom": 45,
+      "borderLeft": 50,
+      "borderRight": 50,
+      "subMetas": {}
+    }
+  }
+}

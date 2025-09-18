@@ -1,0 +1,50 @@
+{
+"skeleton": { "hash": "AlIg6IDYQkyoT4EU0AuCxgRQx9Y", "spine": "3.3.07", "width": 0, "height": 0, "images": "" },
+"bones": [
+	{ "name": "root", "x": -59.09, "y": 26.06, "scaleX": 0.8, "scaleY": 0.8 },
+	{ "name": "Eyu", "parent": "root", "x": -297.29, "y": 3.14 },
+	{ "name": "wenzi", "parent": "root", "x": 174.08, "y": 55.72 }
+],
+"slots": [
+	{ "name": "Eyu", "bone": "Eyu", "attachment": "Wuzhuangjushalaixi/img_shark" },
+	{ "name": "wenzi", "bone": "wenzi", "attachment": "Wuzhuangjushalaixi/text_wuzhuangjusha" }
+],
+"skins": {
+	"default": {
+		"Eyu": {
+			"Wuzhuangjushalaixi/img_shark": { "width": 382, "height": 442 }
+		},
+		"wenzi": {
+			"Wuzhuangjushalaixi/text_wuzhuangjusha": { "width": 677, "height": 152 }
+		}
+	}
+},
+"events": {
+	"beishu": {}
+},
+"animations": {
+	"animation": {
+		"bones": {
+			"wenzi": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.1333, "x": 0, "y": 0 },
+					{ "time": 0.2333, "x": 2, "y": 2 },
+					{ "time": 0.3, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 1.6666, "x": 1, "y": 1 }
+				]
+			},
+			"Eyu": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.1, "x": 2, "y": 2 },
+					{ "time": 0.1666, "x": 1, "y": 1 }
+				]
+			}
+		},
+		"events": [
+			{ "time": 0.3333, "name": "beishu" }
+		]
+	}
+}
+}

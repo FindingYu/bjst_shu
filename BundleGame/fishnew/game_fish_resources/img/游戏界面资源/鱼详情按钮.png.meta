@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "87b9e88c-99e3-4801-b251-a94ad9470c48",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 69,
+  "height": 69,
+  "platformSettings": {},
+  "subMetas": {
+    "鱼详情按钮": {
+      "ver": "1.0.4",
+      "uuid": "407d4ad5-4b94-40b9-b8e4-5924f64721c9",
+      "rawTextureUuid": "87b9e88c-99e3-4801-b251-a94ad9470c48",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0.5,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 69,
+      "height": 68,
+      "rawWidth": 69,
+      "rawHeight": 69,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

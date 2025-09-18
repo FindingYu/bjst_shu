@@ -1,0 +1,261 @@
+{
+"skeleton": { "hash": "qcCGTmf3N4o9rFCx8e/ZjTxMZAU", "spine": "3.8.99", "images": "./images/", "audio": "" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "btn", "parent": "root" },
+	{ "name": "glow", "parent": "root" },
+	{ "name": "glow2", "parent": "root" }
+],
+"slots": [
+	{ "name": "btn", "bone": "btn" },
+	{ "name": "spin_glow", "bone": "glow", "blend": "additive" },
+	{ "name": "service_glow", "bone": "glow", "blend": "additive" },
+	{ "name": "coin_glow", "bone": "glow", "blend": "additive" },
+	{ "name": "coin_glow2", "bone": "glow2", "blend": "additive" },
+	{ "name": "add_glow", "bone": "glow", "blend": "additive" },
+	{ "name": "add_glow2", "bone": "glow2", "blend": "additive" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"add_glow": {
+				"btn_add_glow": { "width": 66, "height": 74 }
+			},
+			"add_glow2": {
+				"btn_add_glow": { "width": 66, "height": 74 }
+			},
+			"btn": {
+				"btn_add": { "x": 0.5, "y": 0.5, "width": 53, "height": 61 },
+				"btn_coin": { "x": 0.5, "y": 0.5, "width": 89, "height": 79 },
+				"btn_service": { "x": 0.5, "width": 87, "height": 84 },
+				"btn_spin": { "x": 0.5, "width": 87, "height": 84 }
+			},
+			"coin_glow": {
+				"coin_glow": { "x": 0.5, "y": 0.5, "width": 79, "height": 79 }
+			},
+			"coin_glow2": {
+				"coin_glow": { "x": 0.5, "y": 0.5, "width": 79, "height": 79 }
+			},
+			"service_glow": {
+				"service_glow_00": { "width": 130, "height": 130 },
+				"service_glow_02": { "width": 130, "height": 130 },
+				"service_glow_04": { "width": 130, "height": 130 },
+				"service_glow_06": { "width": 130, "height": 130 },
+				"service_glow_08": { "width": 130, "height": 130 },
+				"service_glow_10": { "width": 130, "height": 130 },
+				"service_glow_12": { "width": 130, "height": 130 },
+				"service_glow_14": { "width": 130, "height": 130 },
+				"service_glow_16": { "width": 130, "height": 130 },
+				"service_glow_18": { "width": 130, "height": 130 },
+				"service_glow_20": { "width": 130, "height": 130 },
+				"service_glow_22": { "width": 130, "height": 130 },
+				"service_glow_24": { "width": 130, "height": 130 },
+				"service_glow_26": { "width": 130, "height": 130 },
+				"service_glow_28": { "width": 130, "height": 130 }
+			},
+			"spin_glow": {
+				"spin_glow_00": { "width": 120, "height": 120 },
+				"spin_glow_02": { "width": 120, "height": 120 },
+				"spin_glow_04": { "width": 120, "height": 120 },
+				"spin_glow_06": { "width": 120, "height": 120 },
+				"spin_glow_08": { "width": 120, "height": 120 },
+				"spin_glow_10": { "width": 120, "height": 120 },
+				"spin_glow_12": { "width": 120, "height": 120 },
+				"spin_glow_14": { "width": 120, "height": 120 },
+				"spin_glow_16": { "width": 120, "height": 120 },
+				"spin_glow_18": { "width": 120, "height": 120 },
+				"spin_glow_20": { "width": 120, "height": 120 },
+				"spin_glow_22": { "width": 120, "height": 120 },
+				"spin_glow_24": { "width": 120, "height": 120 },
+				"spin_glow_26": { "width": 120, "height": 120 },
+				"spin_glow_28": { "width": 120, "height": 120 }
+			}
+		}
+	}
+],
+"animations": {
+	"btn_add": {
+		"slots": {
+			"add_glow": {
+				"color": [
+					{ "color": "ffffff00", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.2667, "color": "ffffffb4", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.5333, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "btn_add_glow" }
+				]
+			},
+			"add_glow2": {
+				"color": [
+					{ "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.3333, "color": "ffffff00", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.6, "color": "ffffffb4", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.8667, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "btn_add_glow" }
+				]
+			},
+			"btn": {
+				"attachment": [
+					{ "name": "btn_add" },
+					{ "time": 1, "name": "btn_add" }
+				]
+			}
+		},
+		"bones": {
+			"glow": {
+				"translate": [
+					{ "x": 1.2 }
+				],
+				"scale": [
+					{ "x": 0.8, "y": 0.8, "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.5333, "x": 1.2, "y": 1.2 }
+				]
+			},
+			"glow2": {
+				"translate": [
+					{ "x": 1.2 }
+				],
+				"scale": [
+					{ "x": 0.8, "y": 0.8, "curve": "stepped" },
+					{ "time": 0.3333, "x": 0.8, "y": 0.8, "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.8667, "x": 1.2, "y": 1.2 }
+				]
+			}
+		}
+	},
+	"btn_coin": {
+		"slots": {
+			"btn": {
+				"attachment": [
+					{ "name": "btn_coin" },
+					{ "time": 1, "name": "btn_coin" }
+				]
+			},
+			"coin_glow": {
+				"color": [
+					{ "color": "ffffff00", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.2667, "color": "ffffffc7", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.5333, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "coin_glow" }
+				]
+			},
+			"coin_glow2": {
+				"color": [
+					{ "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.2, "color": "ffffff00", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.4667, "color": "ffffffc7", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.7333, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "coin_glow" }
+				]
+			}
+		},
+		"bones": {
+			"glow": {
+				"translate": [
+					{ "y": 1.75 }
+				],
+				"scale": [
+					{ "x": 0.6, "y": 0.6, "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.5333, "x": 1.2, "y": 1.2 }
+				]
+			},
+			"glow2": {
+				"translate": [
+					{ "y": 1.75 }
+				],
+				"scale": [
+					{ "x": 0.6, "y": 0.6, "curve": "stepped" },
+					{ "time": 0.2, "x": 0.6, "y": 0.6, "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.7333, "x": 1.2, "y": 1.2 }
+				]
+			}
+		}
+	},
+	"btn_service": {
+		"slots": {
+			"btn": {
+				"attachment": [
+					{ "name": "btn_service" }
+				]
+			},
+			"service_glow": {
+				"color": [
+					{ "color": "ffffff64" }
+				],
+				"attachment": [
+					{ "name": "service_glow_24" },
+					{ "time": 0.0667, "name": "service_glow_26" },
+					{ "time": 0.1333, "name": "service_glow_28" },
+					{ "time": 0.2, "name": "service_glow_00" },
+					{ "time": 0.2667, "name": "service_glow_02" },
+					{ "time": 0.3333, "name": "service_glow_04" },
+					{ "time": 0.4, "name": "service_glow_06" },
+					{ "time": 0.4667, "name": "service_glow_08" },
+					{ "time": 0.5333, "name": "service_glow_10" },
+					{ "time": 0.6, "name": "service_glow_12" },
+					{ "time": 0.6667, "name": "service_glow_14" },
+					{ "time": 0.7333, "name": "service_glow_16" },
+					{ "time": 0.8, "name": "service_glow_18" },
+					{ "time": 0.8667, "name": "service_glow_20" },
+					{ "time": 0.9333, "name": "service_glow_22" },
+					{ "time": 1, "name": "service_glow_24" }
+				]
+			}
+		}
+	},
+	"btn_spin": {
+		"slots": {
+			"btn": {
+				"attachment": [
+					{ "name": "btn_spin" }
+				]
+			},
+			"spin_glow": {
+				"color": [
+					{ "color": "ffffff78", "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.5, "color": "ffffff95", "curve": 0.25, "c3": 0.75 },
+					{ "time": 1, "color": "ffffff78" }
+				],
+				"attachment": [
+					{ "name": "spin_glow_00" },
+					{ "time": 0.0667, "name": "spin_glow_02" },
+					{ "time": 0.1333, "name": "spin_glow_04" },
+					{ "time": 0.2, "name": "spin_glow_06" },
+					{ "time": 0.2667, "name": "spin_glow_08" },
+					{ "time": 0.3333, "name": "spin_glow_10" },
+					{ "time": 0.4, "name": "spin_glow_12" },
+					{ "time": 0.4667, "name": "spin_glow_14" },
+					{ "time": 0.5333, "name": "spin_glow_16" },
+					{ "time": 0.6, "name": "spin_glow_18" },
+					{ "time": 0.6667, "name": "spin_glow_20" },
+					{ "time": 0.7333, "name": "spin_glow_22" },
+					{ "time": 0.8, "name": "spin_glow_24" },
+					{ "time": 0.8667, "name": "spin_glow_26" },
+					{ "time": 0.9333, "name": "spin_glow_28" },
+					{ "time": 1, "name": "spin_glow_00" }
+				]
+			}
+		},
+		"bones": {
+			"glow": {
+				"translate": [
+					{ "x": 0.81, "y": 2.33 }
+				]
+			},
+			"glow2": {
+				"translate": [
+					{ "x": 0.81, "y": 2.33 }
+				]
+			}
+		}
+	}
+}
+}

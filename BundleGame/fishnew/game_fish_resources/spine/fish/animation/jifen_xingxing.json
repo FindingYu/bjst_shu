@@ -1,0 +1,139 @@
+{
+"skeleton": { "hash": "Pi4um7zJNtD2POrPipHQQvYkDC4", "spine": "3.3.07", "width": 155.51, "height": 76.95, "images": "" },
+"bones": [
+	{ "name": "root", "scaleX": 0.8, "scaleY": 0.8 },
+	{ "name": "glow", "parent": "root", "x": -89.99, "y": 41, "scaleX": 0.6, "scaleY": 0.6 },
+	{ "name": "glow2", "parent": "root", "x": 29, "y": 98, "scaleX": 0.6, "scaleY": 0.6 },
+	{ "name": "glow3", "parent": "root", "x": -33.99, "y": 51, "scaleX": 0.6, "scaleY": 0.6 },
+	{ "name": "glow4", "parent": "root", "x": 87, "y": 21, "scaleX": 0.6, "scaleY": 0.6 }
+],
+"slots": [
+	{ "name": "glow", "bone": "glow", "attachment": "4/乐园积分/glow", "blend": "additive" },
+	{ "name": "glow2", "bone": "glow2", "attachment": "4/乐园积分/glow", "blend": "additive" },
+	{ "name": "glow3", "bone": "glow3", "attachment": "4/乐园积分/glow", "blend": "additive" },
+	{ "name": "glow4", "bone": "glow4", "attachment": "4/乐园积分/glow", "blend": "additive" }
+],
+"skins": {
+	"default": {
+		"glow": {
+			"4/乐园积分/glow": { "width": 29, "height": 32 }
+		},
+		"glow2": {
+			"4/乐园积分/glow": { "width": 29, "height": 32 }
+		},
+		"glow3": {
+			"4/乐园积分/glow": { "width": 29, "height": 32 }
+		},
+		"glow4": {
+			"4/乐园积分/glow": { "width": 29, "height": 32 }
+		}
+	}
+},
+"animations": {
+	"animation": {
+		"slots": {
+			"glow": {
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.6666, "color": "ffffff00" },
+					{ "time": 0.8333, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 1.3333, "color": "ffffffff" },
+					{ "time": 1.6666, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "time": 0, "name": "4/乐园积分/glow" }
+				]
+			},
+			"glow2": {
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 1, "color": "ffffff00" },
+					{ "time": 1.1666, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 1.6666, "color": "ffffffff" },
+					{ "time": 2, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "time": 0, "name": "4/乐园积分/glow" },
+					{ "time": 1, "name": "4/乐园积分/glow" }
+				]
+			},
+			"glow3": {
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 1.3333, "color": "ffffff00" },
+					{ "time": 1.5, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 2, "color": "ffffffff" },
+					{ "time": 2.3333, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "time": 0, "name": "4/乐园积分/glow" },
+					{ "time": 1.3333, "name": "4/乐园积分/glow" }
+				]
+			},
+			"glow4": {
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 1.6666, "color": "ffffff00" },
+					{ "time": 1.8333, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 2.3333, "color": "ffffffff" },
+					{ "time": 2.6666, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "time": 0, "name": "4/乐园积分/glow" },
+					{ "time": 1.6666, "name": "4/乐园积分/glow" }
+				]
+			}
+		},
+		"bones": {
+			"glow": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 0.6666, "angle": 0 },
+					{ "time": 0.8333, "angle": 330 },
+					{ "time": 1, "angle": 300 },
+					{ "time": 1.1666, "angle": 270 },
+					{ "time": 1.3333, "angle": 240 },
+					{ "time": 1.5, "angle": 210 },
+					{ "time": 1.6666, "angle": 180 }
+				]
+			},
+			"glow2": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 1, "angle": 0 },
+					{ "time": 1.1666, "angle": 330 },
+					{ "time": 1.3333, "angle": 300 },
+					{ "time": 1.5, "angle": 270 },
+					{ "time": 1.6666, "angle": 240 },
+					{ "time": 1.8333, "angle": 210 },
+					{ "time": 2, "angle": 180 }
+				]
+			},
+			"glow3": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 1.3333, "angle": 0 },
+					{ "time": 1.5, "angle": 330 },
+					{ "time": 1.6666, "angle": 300 },
+					{ "time": 1.8333, "angle": 270 },
+					{ "time": 2, "angle": 240 },
+					{ "time": 2.1666, "angle": 210 },
+					{ "time": 2.3333, "angle": 180 }
+				]
+			},
+			"glow4": {
+				"rotate": [
+					{ "time": 0, "angle": 0, "curve": "stepped" },
+					{ "time": 1.6666, "angle": 0 },
+					{ "time": 1.8333, "angle": 330 },
+					{ "time": 2, "angle": -60 },
+					{ "time": 2.1666, "angle": -90 },
+					{ "time": 2.3333, "angle": -120 },
+					{ "time": 2.5, "angle": -150 },
+					{ "time": 2.6666, "angle": 180 }
+				]
+			}
+		}
+	}
+}
+}

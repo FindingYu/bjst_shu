@@ -1,0 +1,27 @@
+
+G2001_BigWin_BG.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Light_A
+  rotate: true
+  xy: 2, 2
+  size: 250, 280
+  orig: 250, 300
+  offset: 0, 10
+  index: -1
+Light_B
+  rotate: false
+  xy: 284, 2
+  size: 111, 111
+  orig: 111, 111
+  offset: 0, 0
+  index: -1
+Light_Point
+  rotate: false
+  xy: 284, 115
+  size: 132, 137
+  orig: 132, 137
+  offset: 0, 0
+  index: -1

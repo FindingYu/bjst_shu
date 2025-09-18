@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "dadeed5b-804a-480e-89d3-9374f2ee1d95",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 106,
+  "height": 50,
+  "platformSettings": {},
+  "subMetas": {
+    "走势框4": {
+      "ver": "1.0.4",
+      "uuid": "52c2a622-52e6-439a-9eec-c68265292416",
+      "rawTextureUuid": "dadeed5b-804a-480e-89d3-9374f2ee1d95",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 2,
+      "trimY": 2,
+      "width": 102,
+      "height": 46,
+      "rawWidth": 106,
+      "rawHeight": 50,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

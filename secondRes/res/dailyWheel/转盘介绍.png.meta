@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "3ee8efe4-a13d-4b3e-b4d5-17a1863ff7df",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 650,
+  "height": 923,
+  "platformSettings": {},
+  "subMetas": {
+    "转盘介绍": {
+      "ver": "1.0.4",
+      "uuid": "eb2a7338-bb0d-4647-aa2a-613faabeebf9",
+      "rawTextureUuid": "3ee8efe4-a13d-4b3e-b4d5-17a1863ff7df",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": -2.5,
+      "trimX": 1,
+      "trimY": 7,
+      "width": 648,
+      "height": 914,
+      "rawWidth": 650,
+      "rawHeight": 923,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

@@ -1,0 +1,83 @@
+
+jiangchibiaoti.png
+size: 955,232
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+biaoti
+  rotate: false
+  xy: 2, 117
+  size: 224, 113
+  orig: 224, 113
+  offset: 0, 0
+  index: -1
+biaoti_00000
+  rotate: true
+  xy: 840, 12
+  size: 86, 112
+  orig: 224, 113
+  offset: 0, 1
+  index: -1
+biaoti_00001
+  rotate: true
+  xy: 840, 100
+  size: 130, 113
+  orig: 224, 113
+  offset: 0, 0
+  index: -1
+biaoti_00002
+  rotate: false
+  xy: 446, 2
+  size: 172, 113
+  orig: 224, 113
+  offset: 0, 0
+  index: -1
+biaoti_00003
+  rotate: false
+  xy: 454, 117
+  size: 211, 113
+  orig: 224, 113
+  offset: 0, 0
+  index: -1
+biaoti_00004
+  rotate: false
+  xy: 2, 2
+  size: 224, 113
+  orig: 224, 113
+  offset: 0, 0
+  index: -1
+biaoti_00005
+  rotate: false
+  xy: 228, 117
+  size: 224, 113
+  orig: 224, 113
+  offset: 0, 0
+  index: -1
+biaoti_00006
+  rotate: false
+  xy: 228, 2
+  size: 216, 113
+  orig: 224, 113
+  offset: 8, 0
+  index: -1
+biaoti_00007
+  rotate: false
+  xy: 667, 117
+  size: 171, 113
+  orig: 224, 113
+  offset: 53, 0
+  index: -1
+biaoti_00008
+  rotate: false
+  xy: 620, 2
+  size: 131, 113
+  orig: 224, 113
+  offset: 93, 0
+  index: -1
+biaoti_00009
+  rotate: false
+  xy: 753, 3
+  size: 85, 112
+  orig: 224, 113
+  offset: 139, 0
+  index: -1

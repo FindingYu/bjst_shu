@@ -1,0 +1,55 @@
+
+gun_202101.png
+size: 691,266
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a
+  rotate: true
+  xy: 321, 133
+  size: 131, 283
+  orig: 131, 283
+  offset: 0, 0
+  index: -1
+b
+  rotate: true
+  xy: 2, 136
+  size: 128, 317
+  orig: 128, 317
+  offset: 0, 0
+  index: -1
+d
+  rotate: true
+  xy: 308, 23
+  size: 108, 196
+  orig: 108, 196
+  offset: 0, 0
+  index: -1
+g
+  rotate: true
+  xy: 2, 15
+  size: 119, 304
+  orig: 128, 317
+  offset: 8, 12
+  index: -1
+l
+  rotate: false
+  xy: 2, 2
+  size: 14, 11
+  orig: 14, 11
+  offset: 0, 0
+  index: -1
+sheji0
+  rotate: true
+  xy: 606, 156
+  size: 108, 83
+  orig: 110, 87
+  offset: 2, 0
+  index: -1
+sheji1
+  rotate: true
+  xy: 506, 17
+  size: 114, 95
+  orig: 114, 96
+  offset: 0, 1
+  index: -1

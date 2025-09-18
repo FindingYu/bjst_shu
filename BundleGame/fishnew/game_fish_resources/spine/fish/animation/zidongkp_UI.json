@@ -1,0 +1,46 @@
+{
+"skeleton": { "hash": "09LW8Sb+BrKC6iIPvhiTJkUs4Og", "spine": "3.3.07", "width": 0, "height": 0, "images": "" },
+"bones": [
+	{ "name": "root" }
+],
+"slots": [
+	{ "name": "02-捕鱼-2", "bone": "root" },
+	{ "name": "UI2/buyuchangnei/renwu/zidongkp_00000", "bone": "root", "attachment": "UI2/buyuchangnei/renwu/zidongkp_00000" }
+],
+"skins": {
+	"default": {
+		"UI2/buyuchangnei/renwu/zidongkp_00000": {
+			"UI2/buyuchangnei/renwu/zidongkp_00000": { "width": 150, "height": 150 },
+			"UI2/buyuchangnei/renwu/zidongkp_00001": { "width": 150, "height": 150 },
+			"UI2/buyuchangnei/renwu/zidongkp_00002": { "width": 150, "height": 150 },
+			"UI2/buyuchangnei/renwu/zidongkp_00003": { "width": 150, "height": 150 },
+			"UI2/buyuchangnei/renwu/zidongkp_00004": { "width": 150, "height": 150 },
+			"UI2/buyuchangnei/renwu/zidongkp_00005": { "width": 150, "height": 150 },
+			"UI2/buyuchangnei/renwu/zidongkp_00006": { "width": 150, "height": 150 },
+			"UI2/buyuchangnei/renwu/zidongkp_00007": { "width": 150, "height": 150 },
+			"UI2/buyuchangnei/renwu/zidongkp_00008": { "width": 150, "height": 150 },
+			"UI2/buyuchangnei/renwu/zidongkp_00009": { "width": 150, "height": 150 }
+		}
+	}
+},
+"animations": {
+	"animation": {
+		"slots": {
+			"UI2/buyuchangnei/renwu/zidongkp_00000": {
+				"attachment": [
+					{ "time": 0, "name": "UI2/buyuchangnei/renwu/zidongkp_00000" },
+					{ "time": 0.0666, "name": "UI2/buyuchangnei/renwu/zidongkp_00001" },
+					{ "time": 0.1333, "name": "UI2/buyuchangnei/renwu/zidongkp_00002" },
+					{ "time": 0.2, "name": "UI2/buyuchangnei/renwu/zidongkp_00003" },
+					{ "time": 0.2666, "name": "UI2/buyuchangnei/renwu/zidongkp_00004" },
+					{ "time": 0.3333, "name": "UI2/buyuchangnei/renwu/zidongkp_00005" },
+					{ "time": 0.4, "name": "UI2/buyuchangnei/renwu/zidongkp_00006" },
+					{ "time": 0.4666, "name": "UI2/buyuchangnei/renwu/zidongkp_00007" },
+					{ "time": 0.5333, "name": "UI2/buyuchangnei/renwu/zidongkp_00008" },
+					{ "time": 0.6, "name": "UI2/buyuchangnei/renwu/zidongkp_00009" }
+				]
+			}
+		}
+	}
+}
+}

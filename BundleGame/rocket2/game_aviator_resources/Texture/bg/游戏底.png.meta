@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "3dd4f42e-bc93-4747-bf54-2527c527893a",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 958,
+  "height": 471,
+  "platformSettings": {},
+  "subMetas": {
+    "游戏底": {
+      "ver": "1.0.4",
+      "uuid": "bdce2239-e9b3-489b-9aa4-8d597079122d",
+      "rawTextureUuid": "3dd4f42e-bc93-4747-bf54-2527c527893a",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 4,
+      "trimY": 5,
+      "width": 950,
+      "height": 461,
+      "rawWidth": 958,
+      "rawHeight": 471,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "ab426a98-28ee-43b9-a2e0-a60aaedc85ed",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 50,
+  "height": 50,
+  "platformSettings": {},
+  "subMetas": {
+    "icon_jinbi_diaoluo14": {
+      "ver": "1.0.4",
+      "uuid": "3787bb10-507c-48cd-9b2f-145dea205cac",
+      "rawTextureUuid": "ab426a98-28ee-43b9-a2e0-a60aaedc85ed",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 1,
+      "trimY": 2,
+      "width": 48,
+      "height": 46,
+      "rawWidth": 50,
+      "rawHeight": 50,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

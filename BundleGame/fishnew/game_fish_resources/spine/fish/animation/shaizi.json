@@ -1,0 +1,37 @@
+{
+"skeleton": { "hash": "1uJgWgH+k9D/UlZQiJjkQrEiSO4", "spine": "3.6.53", "width": 113, "height": 113 },
+"bones": [
+	{ "name": "root" },
+	{ "name": "shaizi", "parent": "root" }
+],
+"slots": [
+	{ "name": "H5Newfishes/2020.4.27-骰子鱼/1", "bone": "shaizi" }
+],
+"skins": {
+	"default": {
+		"H5Newfishes/2020.4.27-骰子鱼/1": {
+			"H5Newfishes/2020.4.27-骰子鱼/2": { "width": 121, "height": 132 },
+			"H5Newfishes/2020.4.27-骰子鱼/3": { "width": 117, "height": 127 },
+			"H5Newfishes/2020.4.27-骰子鱼/4": { "width": 119, "height": 123 },
+			"H5Newfishes/2020.4.27-骰子鱼/5": { "width": 121, "height": 132 },
+			"H5Newfishes/2020.4.27-骰子鱼/6": { "width": 117, "height": 127 }
+		}
+	}
+},
+"animations": {
+	"animation1": {
+		"slots": {
+			"H5Newfishes/2020.4.27-骰子鱼/1": {
+				"attachment": [
+					{ "time": 0, "name": "H5Newfishes/2020.4.27-骰子鱼/2" },
+					{ "time": 0.1333, "name": "H5Newfishes/2020.4.27-骰子鱼/3" },
+					{ "time": 0.2667, "name": "H5Newfishes/2020.4.27-骰子鱼/4" },
+					{ "time": 0.4, "name": "H5Newfishes/2020.4.27-骰子鱼/5" },
+					{ "time": 0.5333, "name": "H5Newfishes/2020.4.27-骰子鱼/6" },
+					{ "time": 0.6667, "name": "H5Newfishes/2020.4.27-骰子鱼/2" }
+				]
+			}
+		}
+	}
+}
+}

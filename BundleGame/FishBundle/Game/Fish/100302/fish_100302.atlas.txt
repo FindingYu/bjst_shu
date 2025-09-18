@@ -1,0 +1,146 @@
+
+fish_100302.png
+size: 976,990
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a
+  rotate: false
+  xy: 361, 638
+  size: 368, 143
+  orig: 368, 143
+  offset: 0, 0
+  index: -1
+b
+  rotate: false
+  xy: 2, 783
+  size: 733, 205
+  orig: 733, 205
+  offset: 0, 0
+  index: -1
+c
+  rotate: true
+  xy: 737, 934
+  size: 54, 32
+  orig: 54, 32
+  offset: 0, 0
+  index: -1
+d
+  rotate: false
+  xy: 876, 112
+  size: 55, 29
+  orig: 55, 29
+  offset: 0, 0
+  index: -1
+e
+  rotate: true
+  xy: 2, 105
+  size: 415, 179
+  orig: 415, 179
+  offset: 0, 0
+  index: -1
+f
+  rotate: false
+  xy: 2, 69
+  size: 148, 34
+  orig: 148, 34
+  offset: 0, 0
+  index: -1
+ice
+  rotate: false
+  xy: 2, 522
+  size: 357, 259
+  orig: 357, 259
+  offset: 0, 0
+  index: -1
+lang/l1
+  rotate: false
+  xy: 361, 537
+  size: 417, 99
+  orig: 461, 113
+  offset: 29, 6
+  index: -1
+lang/l11
+  rotate: true
+  xy: 681, 103
+  size: 432, 96
+  orig: 461, 113
+  offset: 24, 8
+  index: -1
+lang/l13
+  rotate: true
+  xy: 183, 88
+  size: 432, 100
+  orig: 461, 113
+  offset: 24, 5
+  index: -1
+lang/l15
+  rotate: true
+  xy: 481, 104
+  size: 431, 99
+  orig: 461, 113
+  offset: 24, 6
+  index: -1
+lang/l17
+  rotate: true
+  xy: 582, 104
+  size: 431, 97
+  orig: 461, 113
+  offset: 25, 8
+  index: -1
+lang/l19
+  rotate: true
+  xy: 780, 563
+  size: 425, 98
+  orig: 461, 113
+  offset: 25, 7
+  index: -1
+lang/l21
+  rotate: true
+  xy: 876, 143
+  size: 418, 98
+  orig: 461, 113
+  offset: 29, 7
+  index: -1
+lang/l23
+  rotate: false
+  xy: 382, 2
+  size: 415, 97
+  orig: 461, 113
+  offset: 30, 6
+  index: -1
+lang/l3
+  rotate: true
+  xy: 880, 569
+  size: 419, 93
+  orig: 461, 113
+  offset: 28, 12
+  index: -1
+lang/l5
+  rotate: true
+  xy: 779, 110
+  size: 425, 95
+  orig: 461, 113
+  offset: 26, 11
+  index: -1
+lang/l7
+  rotate: true
+  xy: 285, 88
+  size: 432, 95
+  orig: 461, 113
+  offset: 23, 10
+  index: -1
+lang/l9
+  rotate: true
+  xy: 382, 101
+  size: 434, 97
+  orig: 461, 113
+  offset: 23, 8
+  index: -1
+qipao
+  rotate: false
+  xy: 2, 23
+  size: 44, 44
+  orig: 58, 58
+  offset: 7, 7
+  index: -1

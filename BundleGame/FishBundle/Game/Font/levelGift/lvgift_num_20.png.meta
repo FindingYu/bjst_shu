@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "b2169b40-8f99-4218-b5d4-76ac53a4fdd5",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": false,
+  "width": 128,
+  "height": 64,
+  "platformSettings": {},
+  "subMetas": {
+    "lvgift_num_20": {
+      "ver": "1.0.4",
+      "uuid": "317667bf-91dc-446a-acc1-9190e6e9652e",
+      "rawTextureUuid": "b2169b40-8f99-4218-b5d4-76ac53a4fdd5",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -14,
+      "offsetY": 8,
+      "trimX": 1,
+      "trimY": 1,
+      "width": 98,
+      "height": 46,
+      "rawWidth": 128,
+      "rawHeight": 64,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

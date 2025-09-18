@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "f28cf3d3-511b-4fae-87ed-63170867b7e8",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 182,
+  "height": 75,
+  "platformSettings": {},
+  "subMetas": {
+    "房间信息底": {
+      "ver": "1.0.4",
+      "uuid": "ba4a3622-4142-453d-ad80-391de2b3a016",
+      "rawTextureUuid": "f28cf3d3-511b-4fae-87ed-63170867b7e8",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 182,
+      "height": 75,
+      "rawWidth": 182,
+      "rawHeight": 75,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

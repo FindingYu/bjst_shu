@@ -1,0 +1,50 @@
+{
+"skeleton": { "hash": "tBGXftq7bZ7LyauU6bSvnSB2PGs", "spine": "3.3.07", "width": 102.88, "height": 102.88, "images": "" },
+"bones": [
+	{ "name": "root", "scaleX": 0.8, "scaleY": 0.8 },
+	{ "name": "pai", "parent": "root" }
+],
+"slots": [
+	{ "name": "pai", "bone": "pai", "attachment": "4/乐园积分/pai" }
+],
+"skins": {
+	"default": {
+		"pai": {
+			"4/乐园积分/pai": { "rotation": 0.27, "width": 128, "height": 128 }
+		}
+	}
+},
+"animations": {
+	"animation": {
+		"slots": {
+			"pai": {
+				"color": [
+					{ "time": 0, "color": "ffffff00" },
+					{ "time": 0.1666, "color": "ffffffff" }
+				],
+				"attachment": [
+					{ "time": 0, "name": "4/乐园积分/pai" }
+				]
+			}
+		},
+		"bones": {
+			"pai": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.1666, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.3333, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.5, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.6666, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 },
+					{ "time": 0.1666, "x": 1.2, "y": 1.2 },
+					{ "time": 0.3333, "x": 1, "y": 1 },
+					{ "time": 0.5, "x": 1.1, "y": 1.1 },
+					{ "time": 0.6666, "x": 1, "y": 1 }
+				]
+			}
+		}
+	}
+}
+}

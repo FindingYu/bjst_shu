@@ -1,0 +1,125 @@
+
+net_202205.png
+size: 844,417
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a
+  rotate: false
+  xy: 733, 196
+  size: 109, 108
+  orig: 111, 110
+  offset: 1, 1
+  index: -1
+b
+  rotate: true
+  xy: 2, 159
+  size: 256, 211
+  orig: 258, 213
+  offset: 1, 1
+  index: -1
+d
+  rotate: true
+  xy: 723, 70
+  size: 56, 95
+  orig: 58, 97
+  offset: 1, 1
+  index: -1
+e
+  rotate: true
+  xy: 137, 35
+  size: 122, 77
+  orig: 124, 79
+  offset: 1, 1
+  index: -1
+f
+  rotate: true
+  xy: 65, 20
+  size: 137, 70
+  orig: 139, 72
+  offset: 1, 1
+  index: -1
+g
+  rotate: false
+  xy: 2, 7
+  size: 61, 150
+  orig: 63, 152
+  offset: 1, 1
+  index: -1
+h
+  rotate: true
+  xy: 644, 68
+  size: 66, 77
+  orig: 68, 79
+  offset: 1, 1
+  index: -1
+i
+  rotate: false
+  xy: 644, 2
+  size: 92, 64
+  orig: 94, 66
+  offset: 1, 1
+  index: -1
+j
+  rotate: true
+  xy: 729, 128
+  size: 66, 96
+  orig: 68, 98
+  offset: 1, 1
+  index: -1
+k
+  rotate: true
+  xy: 644, 136
+  size: 64, 83
+  orig: 66, 85
+  offset: 1, 1
+  index: -1
+ks_0
+  rotate: true
+  xy: 215, 198
+  size: 217, 174
+  orig: 217, 174
+  offset: 0, 0
+  index: -1
+ks_1
+  rotate: true
+  xy: 564, 202
+  size: 213, 167
+  orig: 217, 174
+  offset: 4, 0
+  index: -1
+ks_2
+  rotate: false
+  xy: 216, 24
+  size: 213, 172
+  orig: 217, 174
+  offset: 4, 2
+  index: -1
+ks_3
+  rotate: true
+  xy: 391, 200
+  size: 215, 171
+  orig: 217, 174
+  offset: 2, 3
+  index: -1
+ks_4
+  rotate: false
+  xy: 431, 27
+  size: 211, 171
+  orig: 217, 174
+  offset: 6, 3
+  index: -1
+l
+  rotate: false
+  xy: 733, 306
+  size: 109, 109
+  orig: 111, 111
+  offset: 1, 1
+  index: -1
+m
+  rotate: false
+  xy: 738, 13
+  size: 54, 55
+  orig: 56, 57
+  offset: 1, 1
+  index: -1

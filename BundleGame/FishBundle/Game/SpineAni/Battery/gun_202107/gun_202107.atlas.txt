@@ -1,0 +1,167 @@
+
+gun_202107.png
+size: 890,677
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a
+  rotate: true
+  xy: 542, 13
+  size: 130, 181
+  orig: 130, 181
+  offset: 0, 0
+  index: -1
+b
+  rotate: false
+  xy: 2, 177
+  size: 171, 326
+  orig: 171, 326
+  offset: 0, 0
+  index: -1
+d
+  rotate: true
+  xy: 175, 246
+  size: 257, 227
+  orig: 257, 227
+  offset: 0, 0
+  index: -1
+dz
+  rotate: false
+  xy: 725, 2
+  size: 148, 128
+  orig: 148, 128
+  offset: 0, 0
+  index: -1
+e
+  rotate: false
+  xy: 2, 505
+  size: 362, 170
+  orig: 362, 170
+  offset: 0, 0
+  index: -1
+fire_0
+  rotate: false
+  xy: 731, 319
+  size: 157, 174
+  orig: 184, 217
+  offset: 14, 1
+  index: -1
+fire_10
+  rotate: false
+  xy: 2, 2
+  size: 162, 173
+  orig: 184, 217
+  offset: 0, 15
+  index: -1
+fire_12
+  rotate: true
+  xy: 175, 87
+  size: 157, 187
+  orig: 184, 217
+  offset: 1, 16
+  index: -1
+fire_14
+  rotate: false
+  xy: 725, 132
+  size: 118, 184
+  orig: 184, 217
+  offset: 24, 12
+  index: -1
+fire_16
+  rotate: true
+  xy: 364, 32
+  size: 130, 176
+  orig: 184, 217
+  offset: 21, 6
+  index: -1
+fire_18
+  rotate: false
+  xy: 404, 321
+  size: 138, 184
+  orig: 184, 217
+  offset: 18, 7
+  index: -1
+fire_2
+  rotate: true
+  xy: 366, 507
+  size: 168, 177
+  orig: 184, 217
+  offset: 6, 4
+  index: -1
+fire_20
+  rotate: false
+  xy: 404, 164
+  size: 138, 155
+  orig: 184, 217
+  offset: 21, 3
+  index: -1
+fire_22
+  rotate: false
+  xy: 741, 509
+  size: 145, 166
+  orig: 184, 217
+  offset: 19, 3
+  index: -1
+fire_4
+  rotate: true
+  xy: 544, 145
+  size: 171, 179
+  orig: 184, 217
+  offset: 7, 8
+  index: -1
+fire_6
+  rotate: true
+  xy: 544, 318
+  size: 175, 185
+  orig: 184, 217
+  offset: 7, 13
+  index: -1
+fire_8
+  rotate: true
+  xy: 545, 495
+  size: 180, 194
+  orig: 184, 217
+  offset: 4, 16
+  index: -1
+g1
+  rotate: false
+  xy: 329, 24
+  size: 33, 61
+  orig: 33, 61
+  offset: 0, 0
+  index: -1
+l
+  rotate: false
+  xy: 364, 180
+  size: 25, 17
+  orig: 25, 17
+  offset: 0, 0
+  index: -1
+r
+  rotate: false
+  xy: 364, 199
+  size: 25, 18
+  orig: 25, 18
+  offset: 0, 0
+  index: -1
+sheji0
+  rotate: false
+  xy: 166, 12
+  size: 79, 73
+  orig: 79, 73
+  offset: 0, 0
+  index: -1
+sheji1
+  rotate: false
+  xy: 247, 26
+  size: 80, 59
+  orig: 80, 59
+  offset: 0, 0
+  index: -1
+z
+  rotate: false
+  xy: 364, 219
+  size: 25, 25
+  orig: 25, 25
+  offset: 0, 0
+  index: -1

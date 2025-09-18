@@ -1,0 +1,42 @@
+{
+"skeleton": { "hash": "KYuEDS1o3z9C62SK1HynXTGGBco", "spine": "3.3.07", "width": 0, "height": 0, "images": "" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "white", "parent": "root" },
+	{ "name": "yellow", "parent": "root" }
+],
+"slots": [
+	{ "name": "white", "bone": "white", "attachment": "3/抽奖奖券/white" },
+	{ "name": "yellow", "bone": "yellow", "attachment": "3/抽奖奖券/yellow" }
+],
+"skins": {
+	"default": {
+		"white": {
+			"3/抽奖奖券/white": { "width": 1233, "height": 367 }
+		},
+		"yellow": {
+			"3/抽奖奖券/yellow": { "width": 1237, "height": 373 }
+		}
+	}
+},
+"animations": {
+	"animation": {
+		"slots": {
+			"white": {
+				"color": [
+					{ "time": 0, "color": "ffffffff" },
+					{ "time": 0.1666, "color": "ffffff00" },
+					{ "time": 0.3333, "color": "ffffffff" }
+				]
+			},
+			"yellow": {
+				"color": [
+					{ "time": 0, "color": "ffffff00" },
+					{ "time": 0.1666, "color": "ffffffff" },
+					{ "time": 0.3333, "color": "ffffff00" }
+				]
+			}
+		}
+	}
+}
+}

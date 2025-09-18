@@ -1,0 +1,93 @@
+{
+"skeleton": { "hash": "l/uYoti6QmFFbn7u5wdXe9B8cYc", "spine": "3.6.53", "width": 0, "height": 0 },
+"bones": [
+	{ "name": "root", "scaleX": 0.76, "scaleY": 0.76 },
+	{ "name": "2", "parent": "root", "scaleX": 1.5, "scaleY": 1.5 },
+	{ "name": "texiao", "parent": "root", "x": 7.39, "y": 24.29 },
+	{ "name": "yuwang", "parent": "root", "x": 3.17, "y": -5.28 }
+],
+"slots": [
+	{ "name": "2", "bone": "2", "blend": "additive" },
+	{ "name": "xingxingdaji10/Resources/xingxingdaji10", "bone": "yuwang" },
+	{ "name": "xingxingdaji10/Resources/xingxingdaji10aaa0003", "bone": "texiao" }
+],
+"skins": {
+	"default": {
+		"2": {
+			"xingxingdaji10/Resources/xingxingdaji10bbb0001": { "width": 147, "height": 143 },
+			"xingxingdaji10/Resources/xingxingdaji10bbb0002": { "width": 147, "height": 143 },
+			"xingxingdaji10/Resources/xingxingdaji10bbb0003": { "width": 147, "height": 143 },
+			"xingxingdaji10/Resources/xingxingdaji10bbb0004": { "width": 147, "height": 143 },
+			"xingxingdaji10/Resources/xingxingdaji10bbb0005": { "width": 147, "height": 143 },
+			"xingxingdaji10/Resources/xingxingdaji10bbb0006": { "width": 147, "height": 143 },
+			"xingxingdaji10/Resources/xingxingdaji10bbb0007": { "width": 147, "height": 143 },
+			"xingxingdaji10/Resources/xingxingdaji10bbb0008": { "width": 147, "height": 143 }
+		},
+		"xingxingdaji10/Resources/xingxingdaji10": {
+			"xingxingdaji10/Resources/xingxingdaji10": { "width": 225, "height": 221 }
+		},
+		"xingxingdaji10/Resources/xingxingdaji10aaa0003": {
+			"xingxingdaji10/Resources/xingxingdaji10aaa0003": { "width": 216, "height": 198 },
+			"xingxingdaji10/Resources/xingxingdaji10aaa0004": { "width": 216, "height": 198 },
+			"xingxingdaji10/Resources/xingxingdaji10aaa0005": { "width": 216, "height": 198 },
+			"xingxingdaji10/Resources/xingxingdaji10aaa0006": { "width": 216, "height": 198 },
+			"xingxingdaji10/Resources/xingxingdaji10aaa0007": { "width": 216, "height": 198 },
+			"xingxingdaji10/Resources/xingxingdaji10aaa0008": { "width": 216, "height": 198 }
+		}
+	}
+},
+"animations": {
+	"animation": {
+		"slots": {
+			"2": {
+				"attachment": [
+					{ "time": 0, "name": null },
+					{ "time": 0.2333, "name": null },
+					{ "time": 0.2667, "name": "xingxingdaji10/Resources/xingxingdaji10bbb0001" },
+					{ "time": 0.3, "name": "xingxingdaji10/Resources/xingxingdaji10bbb0002" },
+					{ "time": 0.3333, "name": "xingxingdaji10/Resources/xingxingdaji10bbb0003" },
+					{ "time": 0.3667, "name": "xingxingdaji10/Resources/xingxingdaji10bbb0004" },
+					{ "time": 0.4, "name": "xingxingdaji10/Resources/xingxingdaji10bbb0005" },
+					{ "time": 0.4333, "name": "xingxingdaji10/Resources/xingxingdaji10bbb0006" },
+					{ "time": 0.4667, "name": "xingxingdaji10/Resources/xingxingdaji10bbb0007" },
+					{ "time": 0.5, "name": "xingxingdaji10/Resources/xingxingdaji10bbb0008" },
+					{ "time": 0.5333, "name": null }
+				]
+			},
+			"xingxingdaji10/Resources/xingxingdaji10": {
+				"color": [
+					{ "time": 0, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 0.3667, "color": "ffffffff" },
+					{ "time": 0.4333, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "time": 0, "name": "xingxingdaji10/Resources/xingxingdaji10" }
+				]
+			},
+			"xingxingdaji10/Resources/xingxingdaji10aaa0003": {
+				"attachment": [
+					{ "time": 0, "name": null },
+					{ "time": 0.0333, "name": "xingxingdaji10/Resources/xingxingdaji10aaa0003" },
+					{ "time": 0.0667, "name": "xingxingdaji10/Resources/xingxingdaji10aaa0004" },
+					{ "time": 0.1, "name": "xingxingdaji10/Resources/xingxingdaji10aaa0005" },
+					{ "time": 0.1333, "name": "xingxingdaji10/Resources/xingxingdaji10aaa0006" },
+					{ "time": 0.1667, "name": "xingxingdaji10/Resources/xingxingdaji10aaa0007" },
+					{ "time": 0.2, "name": "xingxingdaji10/Resources/xingxingdaji10aaa0008" },
+					{ "time": 0.2333, "name": null }
+				]
+			}
+		},
+		"bones": {
+			"yuwang": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.1, "x": 1, "y": 1 },
+					{ "time": 0.2, "x": 0.9, "y": 0.9 },
+					{ "time": 0.3, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.3667, "x": 1, "y": 1 }
+				]
+			}
+		}
+	}
+}
+}

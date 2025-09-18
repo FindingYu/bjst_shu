@@ -1,0 +1,146 @@
+
+fish_100205.png
+size: 1005,411
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a
+  rotate: true
+  xy: 2, 2
+  size: 29, 21
+  orig: 29, 21
+  offset: 0, 0
+  index: -1
+b
+  rotate: true
+  xy: 25, 2
+  size: 29, 21
+  orig: 29, 21
+  offset: 0, 0
+  index: -1
+c
+  rotate: true
+  xy: 2, 186
+  size: 223, 193
+  orig: 223, 193
+  offset: 0, 0
+  index: -1
+glow01
+  rotate: false
+  xy: 868, 4
+  size: 132, 132
+  orig: 132, 132
+  offset: 0, 0
+  index: -1
+ice
+  rotate: false
+  xy: 2, 33
+  size: 208, 151
+  orig: 208, 151
+  offset: 0, 0
+  index: -1
+jiaoshanghuoyan1
+  rotate: true
+  xy: 614, 8
+  size: 121, 137
+  orig: 150, 150
+  offset: 13, 6
+  index: -1
+jiaoshanghuoyan11
+  rotate: false
+  xy: 469, 130
+  size: 132, 138
+  orig: 150, 150
+  offset: 12, 7
+  index: -1
+jiaoshanghuoyan13
+  rotate: false
+  xy: 732, 133
+  size: 134, 137
+  orig: 150, 150
+  offset: 10, 9
+  index: -1
+jiaoshanghuoyan15
+  rotate: false
+  xy: 456, 270
+  size: 136, 139
+  orig: 150, 150
+  offset: 10, 8
+  index: -1
+jiaoshanghuoyan17
+  rotate: false
+  xy: 726, 272
+  size: 136, 137
+  orig: 150, 150
+  offset: 10, 9
+  index: -1
+jiaoshanghuoyan19
+  rotate: false
+  xy: 864, 273
+  size: 135, 136
+  orig: 150, 150
+  offset: 10, 10
+  index: -1
+jiaoshanghuoyan21
+  rotate: true
+  xy: 868, 138
+  size: 133, 135
+  orig: 150, 150
+  offset: 10, 11
+  index: -1
+jiaoshanghuoyan23
+  rotate: false
+  xy: 325, 268
+  size: 129, 141
+  orig: 150, 150
+  offset: 10, 5
+  index: -1
+jiaoshanghuoyan25
+  rotate: false
+  xy: 197, 267
+  size: 126, 142
+  orig: 150, 150
+  offset: 11, 5
+  index: -1
+jiaoshanghuoyan27
+  rotate: false
+  xy: 212, 123
+  size: 122, 142
+  orig: 150, 150
+  offset: 12, 5
+  index: -1
+jiaoshanghuoyan29
+  rotate: true
+  xy: 336, 2
+  size: 122, 139
+  orig: 150, 150
+  offset: 12, 6
+  index: -1
+jiaoshanghuoyan3
+  rotate: true
+  xy: 477, 4
+  size: 124, 135
+  orig: 150, 150
+  offset: 13, 8
+  index: -1
+jiaoshanghuoyan5
+  rotate: false
+  xy: 603, 131
+  size: 127, 138
+  orig: 150, 150
+  offset: 14, 8
+  index: -1
+jiaoshanghuoyan7
+  rotate: false
+  xy: 594, 271
+  size: 130, 138
+  orig: 150, 150
+  offset: 12, 8
+  index: -1
+jiaoshanghuoyan9
+  rotate: false
+  xy: 336, 126
+  size: 131, 140
+  orig: 150, 150
+  offset: 12, 6
+  index: -1

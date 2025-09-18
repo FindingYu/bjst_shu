@@ -1,0 +1,39 @@
+{
+"skeleton": { "hash": "9SmvTbhJfnezfSmVHS2rhDCUTBo", "spine": "3.3.07", "width": 454, "height": 422, "images": "" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "11", "parent": "root" }
+],
+"slots": [
+	{ "name": "shengjishi/2", "bone": "11", "attachment": "shengjishi/2", "blend": "additive" }
+],
+"skins": {
+	"default": {
+		"shengjishi/2": {
+			"shengjishi/2": { "width": 454, "height": 422 }
+		}
+	}
+},
+"animations": {
+	"animation": {
+		"slots": {
+			"shengjishi/2": {
+				"color": [
+					{ "time": 0, "color": "ffffff00" },
+					{ "time": 0.1666, "color": "ffffffff" },
+					{ "time": 0.3333, "color": "ffffff00" }
+				]
+			}
+		},
+		"bones": {
+			"11": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.1666, "x": 1, "y": 1 },
+					{ "time": 0.3333, "x": 1.5, "y": 1.5 }
+				]
+			}
+		}
+	}
+}
+}

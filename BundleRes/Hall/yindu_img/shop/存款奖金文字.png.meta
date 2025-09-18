@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "6ae2d6a1-1c8d-4cd5-a282-c2098bd33290",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 181,
+  "height": 25,
+  "platformSettings": {},
+  "subMetas": {
+    "存款奖金文字": {
+      "ver": "1.0.4",
+      "uuid": "40ff67b8-a700-4084-8e21-e2e407af43a3",
+      "rawTextureUuid": "6ae2d6a1-1c8d-4cd5-a282-c2098bd33290",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -0.5,
+      "offsetY": -1,
+      "trimX": 5,
+      "trimY": 2,
+      "width": 170,
+      "height": 23,
+      "rawWidth": 181,
+      "rawHeight": 25,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

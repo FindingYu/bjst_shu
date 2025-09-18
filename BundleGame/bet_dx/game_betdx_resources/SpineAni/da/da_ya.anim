@@ -1,0 +1,43 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "da_ya",
+  "_objFlags": 0,
+  "_native": "",
+  "_duration": 0.06666666666666667,
+  "sample": 60,
+  "speed": 1,
+  "wrapMode": 1,
+  "curveData": {
+    "comps": {
+      "cc.Sprite": {
+        "spriteFrame": [
+          {
+            "frame": 0,
+            "value": {
+              "__uuid__": "f20dc832-e7c1-43c6-af1d-8ad6654fca17"
+            }
+          },
+          {
+            "frame": 0.016666666666666666,
+            "value": {
+              "__uuid__": "66f7eaaf-10f0-4cba-9d38-d2e483844838"
+            }
+          },
+          {
+            "frame": 0.03333333333333333,
+            "value": {
+              "__uuid__": "b498a435-7872-47d4-bc02-760841ab1868"
+            }
+          },
+          {
+            "frame": 0.05,
+            "value": {
+              "__uuid__": "8c4c9f6f-7519-45e8-bf40-49ef66355f07"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "events": []
+}

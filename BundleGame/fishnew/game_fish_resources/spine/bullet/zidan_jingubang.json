@@ -1,0 +1,19 @@
+{
+"skeleton": { "hash": "lL5NuSZ3CwmCk4mxUc7XDl9K58A", "spine": "3.6.53", "width": 0, "height": 0 },
+"bones": [
+	{ "name": "root", "scaleX": 0.8, "scaleY": 0.8 }
+],
+"slots": [
+	{ "name": "渔网修改/jingubangCannon/new/zidan", "bone": "root", "attachment": "渔网修改/jingubangCannon/new/zidan" }
+],
+"skins": {
+	"default": {
+		"渔网修改/jingubangCannon/new/zidan": {
+			"渔网修改/jingubangCannon/new/zidan": { "width": 87, "height": 176 }
+		}
+	}
+},
+"animations": {
+	"animation": {}
+}
+}

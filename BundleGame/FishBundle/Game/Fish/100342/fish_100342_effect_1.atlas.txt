@@ -1,0 +1,13 @@
+
+fish_100342_effect_1.png
+size: 258,240
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+yanwu
+  rotate: false
+  xy: 2, 2
+  size: 254, 236
+  orig: 256, 256
+  offset: 1, 11
+  index: -1

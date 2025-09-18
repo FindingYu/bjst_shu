@@ -1,0 +1,230 @@
+{
+"skeleton": { "hash": "+7xgqy77EE+o210JFN2wZplC460", "spine": "3.3.07", "width": 622.85, "height": 361.45, "images": "" },
+"bones": [
+	{ "name": "root" },
+	{
+		"name": "Buyu_inside/luoxuanjiang/feichuan",
+		"parent": "root",
+		"length": 111.36,
+		"rotation": -0.49,
+		"x": -35.01,
+		"y": 12.18,
+		"scaleX": 0.9
+	},
+	{
+		"name": "Buyu_inside/luoxuanjiang/putong2",
+		"parent": "Buyu_inside/luoxuanjiang/feichuan",
+		"length": 115.42,
+		"rotation": 0.49,
+		"x": -72.46,
+		"y": -59.86
+	},
+	{ "name": "bone", "parent": "Buyu_inside/luoxuanjiang/putong2", "length": 93.63, "rotation": 2.09, "x": 151.62 },
+	{
+		"name": "Buyu_inside/luoxuanjiang/2",
+		"parent": "bone",
+		"length": 24.77,
+		"rotation": -2.09,
+		"x": 114.41,
+		"y": -5.17,
+		"scaleY": 0.9
+	},
+	{
+		"name": "fire-",
+		"parent": "Buyu_inside/luoxuanjiang/feichuan",
+		"rotation": -3.28,
+		"x": -294.06,
+		"y": 3.85,
+		"scaleX": 0.9,
+		"scaleY": 0.9
+	},
+	{ "name": "fire", "parent": "fire-", "rotation": -97.41, "x": 5.24, "y": 5.91, "scaleX": 1.5, "scaleY": 2.5 },
+	{ "name": "fire2", "parent": "fire-", "rotation": -92.33, "x": 1.95, "y": 18.7, "scaleX": 1.2, "scaleY": 3.552 },
+	{ "name": "fire3", "parent": "fire-", "rotation": -90.87, "x": -1.45, "y": 16.41, "scaleX": 2, "scaleY": 3 }
+],
+"slots": [
+	{ "name": "Buyu_inside/luoxuanjiang/paodan1", "bone": "fire", "attachment": "Buyu_inside/luoxuanjiang/paodan1" },
+	{ "name": "Buyu_inside/luoxuanjiang/paodan3", "bone": "fire3", "attachment": "Buyu_inside/luoxuanjiang/paodan1" },
+	{
+		"name": "Buyu_inside/luoxuanjiang/paodan2",
+		"bone": "fire2",
+		"attachment": "Buyu_inside/luoxuanjiang/paodan1",
+		"blend": "additive"
+	},
+	{
+		"name": "Buyu_inside/luoxuanjiang/feichuan",
+		"bone": "Buyu_inside/luoxuanjiang/feichuan",
+		"attachment": "Buyu_inside/luoxuanjiang/gaoji1"
+	},
+	{ "name": "Buyu_inside/luoxuanjiang/2", "bone": "Buyu_inside/luoxuanjiang/2", "attachment": "Buyu_inside/luoxuanjiang/2" },
+	{
+		"name": "Buyu_inside/luoxuanjiang/putong2",
+		"bone": "Buyu_inside/luoxuanjiang/putong2",
+		"attachment": "Buyu_inside/luoxuanjiang/gaoji2"
+	}
+],
+"skins": {
+	"default": {
+		"Buyu_inside/luoxuanjiang/2": {
+			"Buyu_inside/luoxuanjiang/2": { "x": 22.42, "y": 2.62, "rotation": -90, "width": 65, "height": 67 }
+		},
+		"Buyu_inside/luoxuanjiang/feichuan": {
+			"Buyu_inside/luoxuanjiang/gaoji1": { "rotation": 0.49, "width": 531, "height": 361 }
+		},
+		"Buyu_inside/luoxuanjiang/paodan1": {
+			"Buyu_inside/luoxuanjiang/paodan1": { "x": -6.31, "width": 57, "height": 83 },
+			"Buyu_inside/luoxuanjiang/paodan2": { "rotation": 13.22, "width": 55, "height": 88 },
+			"Buyu_inside/luoxuanjiang/paodan3": { "rotation": 13.22, "width": 56, "height": 90 },
+			"Buyu_inside/luoxuanjiang/paodan4": { "rotation": 13.22, "width": 53, "height": 84 },
+			"Buyu_inside/luoxuanjiang/paodan5": { "rotation": 13.22, "width": 51, "height": 89 }
+		},
+		"Buyu_inside/luoxuanjiang/paodan2": {
+			"Buyu_inside/luoxuanjiang/paodan1": { "width": 57, "height": 83 },
+			"Buyu_inside/luoxuanjiang/paodan2": { "rotation": 13.22, "width": 55, "height": 88 },
+			"Buyu_inside/luoxuanjiang/paodan3": { "rotation": 13.22, "width": 56, "height": 90 },
+			"Buyu_inside/luoxuanjiang/paodan4": { "rotation": 13.22, "width": 53, "height": 84 },
+			"Buyu_inside/luoxuanjiang/paodan5": { "rotation": 13.22, "width": 51, "height": 89 }
+		},
+		"Buyu_inside/luoxuanjiang/paodan3": {
+			"Buyu_inside/luoxuanjiang/paodan1": { "width": 57, "height": 83 },
+			"Buyu_inside/luoxuanjiang/paodan2": { "rotation": 13.22, "width": 55, "height": 88 },
+			"Buyu_inside/luoxuanjiang/paodan3": { "rotation": 13.22, "width": 56, "height": 90 },
+			"Buyu_inside/luoxuanjiang/paodan4": { "rotation": 13.22, "width": 53, "height": 84 },
+			"Buyu_inside/luoxuanjiang/paodan5": { "rotation": 13.22, "width": 51, "height": 89 }
+		},
+		"Buyu_inside/luoxuanjiang/putong2": {
+			"Buyu_inside/luoxuanjiang/gaoji2": {
+				"type": "mesh",
+				"uvs": [ 0, 0, 0.25, 0, 0.5, 0, 0.75, 0, 1, 0, 1, 0.25, 1, 0.5, 1, 0.75, 1, 1, 0.75, 1, 0.5, 1, 0.25, 1, 0, 1, 0, 0.75, 0, 0.5, 0, 0.25, 0.25, 0.25, 0.25, 0.5, 0.25, 0.75, 0.5, 0.25, 0.5, 0.5, 0.5, 0.75, 0.75, 0.25, 0.75, 0.5, 0.75, 0.75 ],
+				"triangles": [ 22, 3, 4, 19, 3, 22, 22, 4, 5, 23, 22, 5, 20, 22, 23, 23, 5, 6, 24, 23, 6, 21, 23, 24, 24, 6, 7, 9, 24, 7, 10, 24, 9, 9, 7, 8, 15, 0, 1, 16, 1, 2, 15, 1, 16, 19, 2, 3, 16, 2, 19, 14, 15, 16, 17, 16, 19, 14, 16, 17, 20, 19, 22, 17, 19, 20, 13, 14, 17, 18, 17, 20, 13, 17, 18, 21, 20, 23, 18, 20, 21, 12, 13, 18, 11, 18, 21, 12, 18, 11, 11, 21, 10, 10, 21, 24 ],
+				"vertices": [ 1, 2, -25.3, 56.52, 1, 1, 2, 46.69, 56.45, 1, 1, 2, 118.69, 56.38, 1, 1, 3, 41.09, 54.85, 1, 1, 3, 113.04, 52.15, 1, 1, 3, 111.99, 23.92, 1, 1, 3, 110.93, -4.3, 1, 1, 3, 109.87, -32.53, 1, 1, 3, 108.81, -60.76, 1, 1, 3, 36.86, -58.06, 1, 1, 2, 118.58, -56.61, 1, 2, 2, 46.58, -56.54, 0.99973, 3, -107.02, -52.67, 2.6E-4, 1, 2, -25.41, -56.47, 1, 1, 2, -25.38, -28.22, 1, 1, 2, -25.35, 0.02, 1, 1, 2, -25.32, 28.27, 1, 1, 2, 46.67, 28.2, 1, 1, 2, 46.64, -0.04, 1, 1, 2, 46.61, -28.29, 1, 1, 2, 118.67, 28.13, 1, 1, 2, 118.64, -0.11, 1, 1, 2, 118.61, -28.36, 1, 1, 3, 40.04, 26.62, 1, 1, 3, 38.98, -1.6, 1, 1, 3, 37.91999, -29.83, 1 ],
+				"hull": 16,
+				"edges": [ 0, 2, 2, 4, 4, 6, 6, 8, 8, 10, 10, 12, 12, 14, 14, 16, 16, 18, 18, 20, 20, 22, 22, 24, 24, 26, 26, 28, 28, 30, 30, 0 ],
+				"width": 288,
+				"height": 113
+			}
+		}
+	}
+},
+"animations": {
+	"animation": {
+		"slots": {
+			"Buyu_inside/luoxuanjiang/2": {
+				"attachment": [
+					{ "time": 0, "name": "Buyu_inside/luoxuanjiang/2" },
+					{ "time": 0.1, "name": null },
+					{ "time": 0.2, "name": "Buyu_inside/luoxuanjiang/2" },
+					{ "time": 0.3, "name": null },
+					{ "time": 0.4, "name": "Buyu_inside/luoxuanjiang/2" },
+					{ "time": 0.5, "name": null },
+					{ "time": 0.6, "name": "Buyu_inside/luoxuanjiang/2" },
+					{ "time": 0.7, "name": null },
+					{ "time": 0.8, "name": "Buyu_inside/luoxuanjiang/2" }
+				]
+			},
+			"Buyu_inside/luoxuanjiang/paodan1": {
+				"attachment": [
+					{ "time": 0, "name": "Buyu_inside/luoxuanjiang/paodan1" },
+					{ "time": 0.0333, "name": "Buyu_inside/luoxuanjiang/paodan2" },
+					{ "time": 0.0666, "name": "Buyu_inside/luoxuanjiang/paodan3" },
+					{ "time": 0.1, "name": "Buyu_inside/luoxuanjiang/paodan4" },
+					{ "time": 0.1333, "name": "Buyu_inside/luoxuanjiang/paodan5" },
+					{ "time": 0.1666, "name": "Buyu_inside/luoxuanjiang/paodan1" },
+					{ "time": 0.2, "name": "Buyu_inside/luoxuanjiang/paodan2" },
+					{ "time": 0.2333, "name": "Buyu_inside/luoxuanjiang/paodan3" },
+					{ "time": 0.2666, "name": "Buyu_inside/luoxuanjiang/paodan4" },
+					{ "time": 0.3, "name": "Buyu_inside/luoxuanjiang/paodan5" },
+					{ "time": 0.3333, "name": "Buyu_inside/luoxuanjiang/paodan1" },
+					{ "time": 0.3666, "name": "Buyu_inside/luoxuanjiang/paodan2" },
+					{ "time": 0.4, "name": "Buyu_inside/luoxuanjiang/paodan3" },
+					{ "time": 0.4333, "name": "Buyu_inside/luoxuanjiang/paodan4" },
+					{ "time": 0.4666, "name": "Buyu_inside/luoxuanjiang/paodan5" },
+					{ "time": 0.5, "name": "Buyu_inside/luoxuanjiang/paodan1" },
+					{ "time": 0.5333, "name": "Buyu_inside/luoxuanjiang/paodan2" },
+					{ "time": 0.5666, "name": "Buyu_inside/luoxuanjiang/paodan3" },
+					{ "time": 0.6, "name": "Buyu_inside/luoxuanjiang/paodan4" },
+					{ "time": 0.6333, "name": "Buyu_inside/luoxuanjiang/paodan5" },
+					{ "time": 0.6666, "name": "Buyu_inside/luoxuanjiang/paodan1" },
+					{ "time": 0.7, "name": "Buyu_inside/luoxuanjiang/paodan2" },
+					{ "time": 0.7333, "name": "Buyu_inside/luoxuanjiang/paodan3" },
+					{ "time": 0.7666, "name": "Buyu_inside/luoxuanjiang/paodan4" },
+					{ "time": 0.8, "name": "Buyu_inside/luoxuanjiang/paodan5" }
+				]
+			},
+			"Buyu_inside/luoxuanjiang/paodan2": {
+				"attachment": [
+					{ "time": 0, "name": "Buyu_inside/luoxuanjiang/paodan1" },
+					{ "time": 0.0333, "name": "Buyu_inside/luoxuanjiang/paodan2" },
+					{ "time": 0.0666, "name": "Buyu_inside/luoxuanjiang/paodan3" },
+					{ "time": 0.1, "name": "Buyu_inside/luoxuanjiang/paodan4" },
+					{ "time": 0.1333, "name": "Buyu_inside/luoxuanjiang/paodan5" },
+					{ "time": 0.1666, "name": "Buyu_inside/luoxuanjiang/paodan1" },
+					{ "time": 0.2, "name": "Buyu_inside/luoxuanjiang/paodan2" },
+					{ "time": 0.2333, "name": "Buyu_inside/luoxuanjiang/paodan3" },
+					{ "time": 0.2666, "name": "Buyu_inside/luoxuanjiang/paodan4" },
+					{ "time": 0.3, "name": "Buyu_inside/luoxuanjiang/paodan5" },
+					{ "time": 0.3333, "name": "Buyu_inside/luoxuanjiang/paodan1" },
+					{ "time": 0.3666, "name": "Buyu_inside/luoxuanjiang/paodan2" },
+					{ "time": 0.4, "name": "Buyu_inside/luoxuanjiang/paodan3" },
+					{ "time": 0.4333, "name": "Buyu_inside/luoxuanjiang/paodan4" },
+					{ "time": 0.4666, "name": "Buyu_inside/luoxuanjiang/paodan5" },
+					{ "time": 0.5, "name": "Buyu_inside/luoxuanjiang/paodan1" },
+					{ "time": 0.5333, "name": "Buyu_inside/luoxuanjiang/paodan2" },
+					{ "time": 0.5666, "name": "Buyu_inside/luoxuanjiang/paodan3" },
+					{ "time": 0.6, "name": "Buyu_inside/luoxuanjiang/paodan4" },
+					{ "time": 0.6333, "name": "Buyu_inside/luoxuanjiang/paodan5" },
+					{ "time": 0.6666, "name": "Buyu_inside/luoxuanjiang/paodan1" },
+					{ "time": 0.7, "name": "Buyu_inside/luoxuanjiang/paodan2" },
+					{ "time": 0.7333, "name": "Buyu_inside/luoxuanjiang/paodan3" },
+					{ "time": 0.7666, "name": "Buyu_inside/luoxuanjiang/paodan4" },
+					{ "time": 0.8, "name": "Buyu_inside/luoxuanjiang/paodan5" }
+				]
+			},
+			"Buyu_inside/luoxuanjiang/paodan3": {
+				"attachment": [
+					{ "time": 0, "name": "Buyu_inside/luoxuanjiang/paodan1" },
+					{ "time": 0.0333, "name": "Buyu_inside/luoxuanjiang/paodan2" },
+					{ "time": 0.0666, "name": "Buyu_inside/luoxuanjiang/paodan3" },
+					{ "time": 0.1, "name": "Buyu_inside/luoxuanjiang/paodan4" },
+					{ "time": 0.1333, "name": "Buyu_inside/luoxuanjiang/paodan5" },
+					{ "time": 0.1666, "name": "Buyu_inside/luoxuanjiang/paodan1" },
+					{ "time": 0.2, "name": "Buyu_inside/luoxuanjiang/paodan2" },
+					{ "time": 0.2333, "name": "Buyu_inside/luoxuanjiang/paodan3" },
+					{ "time": 0.2666, "name": "Buyu_inside/luoxuanjiang/paodan4" },
+					{ "time": 0.3, "name": "Buyu_inside/luoxuanjiang/paodan5" },
+					{ "time": 0.3333, "name": "Buyu_inside/luoxuanjiang/paodan1" },
+					{ "time": 0.3666, "name": "Buyu_inside/luoxuanjiang/paodan2" },
+					{ "time": 0.4, "name": "Buyu_inside/luoxuanjiang/paodan3" },
+					{ "time": 0.4333, "name": "Buyu_inside/luoxuanjiang/paodan4" },
+					{ "time": 0.4666, "name": "Buyu_inside/luoxuanjiang/paodan5" },
+					{ "time": 0.5, "name": "Buyu_inside/luoxuanjiang/paodan1" },
+					{ "time": 0.5333, "name": "Buyu_inside/luoxuanjiang/paodan2" },
+					{ "time": 0.5666, "name": "Buyu_inside/luoxuanjiang/paodan3" },
+					{ "time": 0.6, "name": "Buyu_inside/luoxuanjiang/paodan4" },
+					{ "time": 0.6333, "name": "Buyu_inside/luoxuanjiang/paodan5" },
+					{ "time": 0.6666, "name": "Buyu_inside/luoxuanjiang/paodan1" },
+					{ "time": 0.7, "name": "Buyu_inside/luoxuanjiang/paodan2" },
+					{ "time": 0.7333, "name": "Buyu_inside/luoxuanjiang/paodan3" },
+					{ "time": 0.7666, "name": "Buyu_inside/luoxuanjiang/paodan4" },
+					{ "time": 0.8, "name": "Buyu_inside/luoxuanjiang/paodan5" }
+				]
+			}
+		},
+		"bones": {
+			"bone": {
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 },
+					{ "time": 0.1, "x": 0.7, "y": 1 },
+					{ "time": 0.2, "x": 1, "y": 1 },
+					{ "time": 0.3, "x": 0.7, "y": 1 },
+					{ "time": 0.4, "x": 1, "y": 1 },
+					{ "time": 0.5, "x": 0.7, "y": 1 },
+					{ "time": 0.6, "x": 1, "y": 1 },
+					{ "time": 0.7, "x": 0.7, "y": 1 },
+					{ "time": 0.8, "x": 1, "y": 1 }
+				]
+			}
+		}
+	}
+}
+}

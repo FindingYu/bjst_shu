@@ -1,0 +1,167 @@
+
+effect_hd_bz4.png
+size: 962,730
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: false
+  xy: 882, 326
+  size: 66, 102
+  orig: 66, 102
+  offset: 0, 0
+  index: -1
+2
+  rotate: true
+  xy: 753, 430
+  size: 111, 187
+  orig: 111, 187
+  offset: 0, 0
+  index: -1
+3
+  rotate: false
+  xy: 219, 16
+  size: 122, 203
+  orig: 122, 203
+  offset: 0, 0
+  index: -1
+4
+  rotate: true
+  xy: 694, 304
+  size: 124, 186
+  orig: 124, 186
+  offset: 0, 0
+  index: -1
+5
+  rotate: true
+  xy: 661, 177
+  size: 125, 165
+  orig: 125, 165
+  offset: 0, 0
+  index: -1
+6
+  rotate: true
+  xy: 645, 50
+  size: 125, 150
+  orig: 125, 150
+  offset: 0, 0
+  index: -1
+7
+  rotate: false
+  xy: 253, 221
+  size: 124, 114
+  orig: 124, 114
+  offset: 0, 0
+  index: -1
+8
+  rotate: true
+  xy: 381, 246
+  size: 116, 94
+  orig: 116, 94
+  offset: 0, 0
+  index: -1
+a
+  rotate: false
+  xy: 753, 543
+  size: 181, 185
+  orig: 256, 256
+  offset: 43, 40
+  index: -1
+c
+  rotate: false
+  xy: 504, 486
+  size: 247, 242
+  orig: 256, 256
+  offset: 4, 9
+  index: -1
+d
+  rotate: false
+  xy: 2, 5
+  size: 215, 214
+  orig: 215, 215
+  offset: 0, 1
+  index: -1
+e
+  rotate: false
+  xy: 2, 472
+  size: 252, 256
+  orig: 256, 256
+  offset: 4, 0
+  index: -1
+f
+  rotate: false
+  xy: 256, 477
+  size: 246, 251
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+g
+  rotate: false
+  xy: 2, 221
+  size: 249, 249
+  orig: 249, 249
+  offset: 0, 0
+  index: -1
+glow01
+  rotate: false
+  xy: 828, 170
+  size: 132, 132
+  orig: 132, 132
+  offset: 0, 0
+  index: -1
+h
+  rotate: false
+  xy: 797, 29
+  size: 141, 139
+  orig: 141, 139
+  offset: 0, 0
+  index: -1
+yan1
+  rotate: false
+  xy: 343, 2
+  size: 35, 35
+  orig: 35, 35
+  offset: 0, 0
+  index: -1
+yan2
+  rotate: false
+  xy: 381, 364
+  size: 110, 111
+  orig: 200, 159
+  offset: 52, 22
+  index: -1
+yan3
+  rotate: true
+  xy: 253, 337
+  size: 133, 126
+  orig: 200, 159
+  offset: 40, 15
+  index: -1
+yan4
+  rotate: false
+  xy: 492, 45
+  size: 151, 140
+  orig: 200, 159
+  offset: 30, 8
+  index: -1
+yan5
+  rotate: false
+  xy: 492, 187
+  size: 167, 148
+  orig: 200, 159
+  offset: 18, 6
+  index: -1
+yan6
+  rotate: true
+  xy: 343, 39
+  size: 180, 147
+  orig: 200, 159
+  offset: 10, 6
+  index: -1
+yan7
+  rotate: false
+  xy: 504, 337
+  size: 188, 147
+  orig: 200, 159
+  offset: 7, 6
+  index: -1

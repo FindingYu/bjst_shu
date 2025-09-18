@@ -1,0 +1,48 @@
+
+gun_202203.png
+size: 366,142
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a
+  rotate: true
+  xy: 253, 78
+  size: 62, 64
+  orig: 62, 64
+  offset: 0, 0
+  index: -1
+b
+  rotate: true
+  xy: 319, 36
+  size: 53, 39
+  orig: 53, 39
+  offset: 0, 0
+  index: -1
+c
+  rotate: true
+  xy: 319, 91
+  size: 49, 45
+  orig: 49, 45
+  offset: 0, 0
+  index: -1
+d
+  rotate: false
+  xy: 2, 2
+  size: 134, 138
+  orig: 134, 138
+  offset: 0, 0
+  index: -1
+e
+  rotate: true
+  xy: 138, 10
+  size: 130, 113
+  orig: 130, 113
+  offset: 0, 0
+  index: -1
+f
+  rotate: false
+  xy: 253, 26
+  size: 59, 50
+  orig: 59, 50
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,54 @@
+{
+"skeleton": { "hash": "ggghJafDcDBFBkJ1SFbttMVJy5w", "spine": "3.6.53", "width": 0, "height": 0 },
+"bones": [
+	{ "name": "root", "scaleX": 0.8, "scaleY": 0.8 },
+	{ "name": "da", "parent": "root", "scaleX": 0.7 },
+	{ "name": "xiao1", "parent": "root", "x": -25, "y": -20, "scaleX": 0.5, "scaleY": 0.8 },
+	{ "name": "xiao2", "parent": "root", "x": 25, "y": -20, "scaleX": 0.5, "scaleY": 0.8 }
+],
+"slots": [
+	{ "name": "zidan3", "bone": "da", "attachment": "渔网修改/子弹/zidan8/Resources/zidan8" },
+	{ "name": "zidan4", "bone": "xiao1", "attachment": "渔网修改/子弹/zidan8/Resources/zidan9" },
+	{ "name": "zidan5", "bone": "xiao2", "attachment": "渔网修改/子弹/zidan8/Resources/zidan10" }
+],
+"skins": {
+	"default": {
+		"zidan3": {
+			"渔网修改/子弹/zidan8/Resources/zidan8": { "width": 47, "height": 126 }
+		},
+		"zidan4": {
+			"渔网修改/子弹/zidan8/Resources/zidan9": { "path": "渔网修改/子弹/zidan8/Resources/zidan8", "width": 47, "height": 126 }
+		},
+		"zidan5": {
+			"渔网修改/子弹/zidan8/Resources/zidan10": { "path": "渔网修改/子弹/zidan8/Resources/zidan8", "width": 47, "height": 126 }
+		}
+	}
+},
+"animations": {
+	"animation": {
+		"bones": {
+			"da": {
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 },
+					{ "time": 0.1667, "x": 0.857, "y": 1 },
+					{ "time": 0.3333, "x": 1, "y": 1 }
+				]
+			},
+			"xiao1": {
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 },
+					{ "time": 0.1667, "x": 0.8, "y": 1 },
+					{ "time": 0.3333, "x": 1, "y": 1 }
+				]
+			},
+			"xiao2": {
+				"scale": [
+					{ "time": 0, "x": 1, "y": 1 },
+					{ "time": 0.1667, "x": 0.8, "y": 1 },
+					{ "time": 0.3333, "x": 1, "y": 1 }
+				]
+			}
+		}
+	}
+}
+}

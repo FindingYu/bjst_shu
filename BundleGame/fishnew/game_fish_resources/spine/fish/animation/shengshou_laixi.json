@@ -1,0 +1,1072 @@
+{
+"skeleton": { "hash": "me9tfDTy5p4VdTZjkjBQfCDu1HI", "spine": "3.6.53", "width": 1280, "height": 534 },
+"bones": [
+	{ "name": "root" },
+	{ "name": "boss", "parent": "root", "x": 150.43, "y": -32.62 },
+	{ "name": "caishen", "parent": "root", "x": -277.67, "y": 27.78 },
+	{ "name": "di", "parent": "root" },
+	{ "name": "dikuang", "parent": "root", "x": 155.88, "y": 15.85 },
+	{ "name": "guangdian", "parent": "root", "x": 110.53, "y": 52.75 },
+	{ "name": "zuigao", "parent": "root", "x": 339.54, "y": -103.04 }
+],
+"slots": [
+	{ "name": "dk", "bone": "di", "attachment": "boss_laixi/caishen/dk_bosslaixi" },
+	{ "name": "di2_k", "bone": "dikuang", "attachment": "boss_laixi/caishen/dk_boss" },
+	{ "name": "boss_laixi/caishen/guang2", "bone": "caishen", "attachment": "boss_laixi/caishen/guangzy", "blend": "additive" },
+	{ "name": "boss_laixi/jukunlaixi/texiao2", "bone": "zuigao", "attachment": "boss_laixi/caishen/text_caiquanjiangli" },
+	{ "name": "caishen", "bone": "caishen", "attachment": "boss_laixi/caishen/yuanbaogui" },
+	{ "name": "text", "bone": "boss", "attachment": "boss_laixi/caishen/boss" },
+	{ "name": "boss_laixi/caishen/guangdian", "bone": "di", "attachment": "boss_laixi/caishen/guangdian" },
+	{ "name": "boss_laixi/caishen/faguang", "bone": "guangdian", "attachment": "boss_laixi/caishen/faguang", "blend": "additive" },
+	{ "name": "boss_laixi/caishen/xiaolongnv", "bone": "root" },
+	{ "name": "boss_laixi/caishen/guang", "bone": "caishen", "blend": "additive" }
+],
+"skins": {
+	"default": {
+		"boss_laixi/caishen/faguang": {
+			"boss_laixi/caishen/faguang": { "width": 57, "height": 56 }
+		},
+		"boss_laixi/caishen/guang": {
+			"boss_laixi/caishen/guang": { "x": -0.84, "y": -122.11, "width": 418, "height": 156 }
+		},
+		"boss_laixi/caishen/guang2": {
+			"boss_laixi/caishen/guangzy": { "width": 503, "height": 534 }
+		},
+		"boss_laixi/caishen/guangdian": {
+			"boss_laixi/caishen/guangdian": { "x": 3.77, "y": -25.12, "width": 1107, "height": 277 }
+		},
+		"boss_laixi/jukunlaixi/texiao2": {
+			"boss_laixi/caishen/jishahouchufa": { "width": 236, "height": 50 },
+			"boss_laixi/caishen/jishahoukehuode": { "width": 369, "height": 40 },
+			"boss_laixi/caishen/jishayoujilv": { "width": 327, "height": 51 },
+			"boss_laixi/caishen/text_caiquanjiangli": { "width": 334, "height": 55 },
+			"boss_laixi/caishen/text_moshijiangli": { "width": 205, "height": 57 },
+			"boss_laixi/caishen/text_moshijiangli2": { "x": -31.98, "y": 0.98, "width": 334, "height": 56 },
+			"boss_laixi/caishen/zuigaokehuo": { "width": 459, "height": 40 }
+		},
+		"caishen": {
+			"boss_laixi/caishen/ZHUTU": { "width": 318, "height": 389 },
+			"boss_laixi/caishen/baihu": { "width": 631, "height": 348 },
+			"boss_laixi/caishen/caishen": { "width": 318, "height": 372 },
+			"boss_laixi/caishen/img_longwang": { "width": 307, "height": 407 },
+			"boss_laixi/caishen/xiaolongnv": { "x": -4.94, "y": -18.35, "width": 365, "height": 441 },
+			"boss_laixi/caishen/xuanwu": { "width": 446, "height": 410 },
+			"boss_laixi/caishen/yuanbaogui": { "width": 354, "height": 374 },
+			"boss_laixi/caishen/zhangyu": { "x": -24.16, "width": 325, "height": 366 },
+			"boss_laixi/caishen/zhuque": { "width": 351, "height": 356 }
+		},
+		"di2_k": {
+			"boss_laixi/caishen/dk_boss": { "width": 504, "height": 120 }
+		},
+		"dk": {
+			"boss_laixi/caishen/dk_bosslaixi": { "width": 1280, "height": 338 }
+		},
+		"text": {
+			"boss_laixi/caishen/boss": { "x": 27.28, "width": 359, "height": 215 },
+			"boss_laixi/caishen/text": { "x": 105.84, "y": 11.43, "width": 746, "height": 197 }
+		}
+	}
+},
+"events": {
+	"shuzi": {}
+},
+"animations": {
+	"baihu": {
+		"slots": {
+			"boss_laixi/caishen/faguang": {
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.5, "color": "ffffff00" },
+					{ "time": 0.8333, "color": "ffffffff" },
+					{ "time": 1.3333, "color": "ffffff00" }
+				]
+			},
+			"boss_laixi/caishen/guang": {
+				"color": [
+					{ "time": 0, "color": "ffffff00" },
+					{ "time": 0.3, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 0.5, "color": "ffffffff" },
+					{ "time": 0.8333, "color": "ffffffb3" },
+					{ "time": 1.1667, "color": "ffffffff" },
+					{ "time": 1.5, "color": "ffffffb3" },
+					{ "time": 1.8333, "color": "ffffffff" }
+				],
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"boss_laixi/caishen/guang2": {
+				"color": [
+					{ "time": 0, "color": "ffffff00" },
+					{ "time": 0.3, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 0.5, "color": "ffffffff" },
+					{ "time": 0.8333, "color": "ffffffb3" },
+					{ "time": 1.1667, "color": "ffffffff" },
+					{ "time": 1.5, "color": "ffffffb3" },
+					{ "time": 1.8333, "color": "ffffffff" }
+				],
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"boss_laixi/jukunlaixi/texiao2": {
+				"attachment": [
+					{ "time": 0, "name": "boss_laixi/caishen/jishayoujilv" }
+				]
+			},
+			"caishen": {
+				"attachment": [
+					{ "time": 0, "name": "boss_laixi/caishen/baihu" }
+				]
+			},
+			"text": {
+				"attachment": [
+					{ "time": 0, "name": "boss_laixi/caishen/boss" }
+				]
+			}
+		},
+		"bones": {
+			"di": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.1667, "x": 1.5, "y": 1.5 },
+					{ "time": 0.3, "x": 1, "y": 1 }
+				]
+			},
+			"caishen": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.1667, "x": 0, "y": 0 },
+					{ "time": 0.3, "x": 1.5, "y": 1.5 },
+					{ "time": 0.4, "x": 1, "y": 1 }
+				]
+			},
+			"boss": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.2333, "x": 0, "y": 0 },
+					{ "time": 0.4, "x": 1.2, "y": 1.2 },
+					{ "time": 0.5, "x": 1, "y": 1 }
+				]
+			},
+			"zuigao": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 1, "curve": "stepped" },
+					{ "time": 0.4, "x": 0, "y": 1 },
+					{ "time": 0.5, "x": 1, "y": 1 }
+				]
+			},
+			"dikuang": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 1, "curve": "stepped" },
+					{ "time": 0.2333, "x": 0, "y": 1 },
+					{ "time": 0.3667, "x": 1.2, "y": 1 },
+					{ "time": 0.4667, "x": 1, "y": 1 }
+				]
+			},
+			"guangdian": {
+				"rotate": [
+					{ "time": 0.5, "angle": 0 },
+					{ "time": 1.3333, "angle": -90.78 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.5, "x": 0, "y": 0 },
+					{ "time": 0.8333, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 1.3333, "x": 1, "y": 1 }
+				]
+			}
+		},
+		"events": [
+			{ "time": 0.6333, "name": "shuzi" }
+		]
+	},
+	"caishen": {
+		"slots": {
+			"boss_laixi/caishen/faguang": {
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.5, "color": "ffffff00" },
+					{ "time": 0.8333, "color": "ffffffff" },
+					{ "time": 1.3333, "color": "ffffff00" }
+				]
+			},
+			"boss_laixi/caishen/guang": {
+				"color": [
+					{ "time": 0, "color": "ffffff00" },
+					{ "time": 0.3, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 0.5, "color": "ffffffff" },
+					{ "time": 0.8333, "color": "ffffffb3" },
+					{ "time": 1.1667, "color": "ffffffff" },
+					{ "time": 1.5, "color": "ffffffb3" },
+					{ "time": 1.8333, "color": "ffffffff" }
+				],
+				"attachment": [
+					{ "time": 0, "name": "boss_laixi/caishen/guang" }
+				]
+			},
+			"boss_laixi/caishen/guang2": {
+				"color": [
+					{ "time": 0, "color": "ffffff00" },
+					{ "time": 0.3, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 0.5, "color": "ffffffff" },
+					{ "time": 0.8333, "color": "ffffffb3" },
+					{ "time": 1.1667, "color": "ffffffff" },
+					{ "time": 1.5, "color": "ffffffb3" },
+					{ "time": 1.8333, "color": "ffffffff" }
+				],
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"boss_laixi/jukunlaixi/texiao2": {
+				"attachment": [
+					{ "time": 0, "name": "boss_laixi/caishen/zuigaokehuo" }
+				]
+			},
+			"caishen": {
+				"attachment": [
+					{ "time": 0, "name": "boss_laixi/caishen/caishen" }
+				]
+			},
+			"text": {
+				"attachment": [
+					{ "time": 0, "name": "boss_laixi/caishen/boss" }
+				]
+			}
+		},
+		"bones": {
+			"di": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.1667, "x": 1.5, "y": 1.5 },
+					{ "time": 0.3, "x": 1, "y": 1 }
+				]
+			},
+			"caishen": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.1667, "x": 0, "y": 0 },
+					{ "time": 0.3, "x": 1.5, "y": 1.5 },
+					{ "time": 0.4, "x": 1, "y": 1 }
+				]
+			},
+			"boss": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.2333, "x": 0, "y": 0 },
+					{ "time": 0.4, "x": 1.2, "y": 1.2 },
+					{ "time": 0.5, "x": 1, "y": 1 }
+				]
+			},
+			"zuigao": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 1, "curve": "stepped" },
+					{ "time": 0.4, "x": 0, "y": 1 },
+					{ "time": 0.5, "x": 1, "y": 1 }
+				]
+			},
+			"dikuang": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 1, "curve": "stepped" },
+					{ "time": 0.2333, "x": 0, "y": 1 },
+					{ "time": 0.3667, "x": 1.2, "y": 1 },
+					{ "time": 0.4667, "x": 1, "y": 1 }
+				]
+			},
+			"guangdian": {
+				"rotate": [
+					{ "time": 0.5, "angle": 0 },
+					{ "time": 1.3333, "angle": -90.78 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.5, "x": 0, "y": 0 },
+					{ "time": 0.8333, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 1.3333, "x": 1, "y": 1 }
+				]
+			}
+		},
+		"drawOrder": [
+			{
+				"time": 0,
+				"offsets": [
+					{ "slot": "caishen", "offset": 3 }
+				]
+			}
+		],
+		"events": [
+			{ "time": 0.6333, "name": "shuzi" }
+		]
+	},
+	"dazhangyu": {
+		"slots": {
+			"boss_laixi/caishen/faguang": {
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.5, "color": "ffffff00" },
+					{ "time": 0.8333, "color": "ffffffff" },
+					{ "time": 1.3333, "color": "ffffff00" }
+				]
+			},
+			"boss_laixi/caishen/guang": {
+				"color": [
+					{ "time": 0, "color": "ffffff00" },
+					{ "time": 0.3, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 0.5, "color": "ffffffff" },
+					{ "time": 0.8333, "color": "ffffffb3" },
+					{ "time": 1.1667, "color": "ffffffff" },
+					{ "time": 1.5, "color": "ffffffb3" },
+					{ "time": 1.8333, "color": "ffffffff" }
+				]
+			},
+			"boss_laixi/caishen/guang2": {
+				"color": [
+					{ "time": 0, "color": "ffffff00" },
+					{ "time": 0.3, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 0.5, "color": "ffffffff" },
+					{ "time": 0.8333, "color": "ffffffb3" },
+					{ "time": 1.1667, "color": "ffffffff" },
+					{ "time": 1.5, "color": "ffffffb3" },
+					{ "time": 1.8333, "color": "ffffffff" }
+				]
+			},
+			"boss_laixi/jukunlaixi/texiao2": {
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"caishen": {
+				"attachment": [
+					{ "time": 0, "name": "boss_laixi/caishen/zhangyu" }
+				]
+			},
+			"text": {
+				"attachment": [
+					{ "time": 0, "name": "boss_laixi/caishen/text" }
+				]
+			}
+		},
+		"bones": {
+			"di": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.1667, "x": 1.5, "y": 1.5 },
+					{ "time": 0.3, "x": 1, "y": 1 }
+				]
+			},
+			"caishen": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.1667, "x": 0, "y": 0 },
+					{ "time": 0.3, "x": 1.5, "y": 1.5 },
+					{ "time": 0.4, "x": 1, "y": 1 }
+				]
+			},
+			"boss": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.2333, "x": 0, "y": 0 },
+					{ "time": 0.4, "x": 1.2, "y": 1.2 },
+					{ "time": 0.5, "x": 1, "y": 1 }
+				]
+			},
+			"zuigao": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 1, "curve": "stepped" },
+					{ "time": 0.4, "x": 0, "y": 1 },
+					{ "time": 0.5, "x": 1, "y": 1 }
+				]
+			},
+			"dikuang": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 1, "curve": "stepped" },
+					{ "time": 0.2333, "x": 0, "y": 1 },
+					{ "time": 0.3667, "x": 1.2, "y": 1 },
+					{ "time": 0.4667, "x": 1, "y": 1 }
+				]
+			},
+			"guangdian": {
+				"rotate": [
+					{ "time": 0.5, "angle": 0 },
+					{ "time": 1.3333, "angle": -90.78 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 7.25 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.5, "x": 0, "y": 0 },
+					{ "time": 0.8333, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 1.3333, "x": 1, "y": 1 }
+				]
+			}
+		},
+		"drawOrder": [
+			{
+				"time": 0,
+				"offsets": [
+					{ "slot": "boss_laixi/caishen/guang", "offset": -5 }
+				]
+			}
+		],
+		"events": [
+			{ "time": 0.6333, "name": "shuzi" }
+		]
+	},
+	"longtaizi": {
+		"slots": {
+			"boss_laixi/caishen/faguang": {
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.5, "color": "ffffff00" },
+					{ "time": 0.8333, "color": "ffffffff" },
+					{ "time": 1.3333, "color": "ffffff00" }
+				]
+			},
+			"boss_laixi/caishen/guang": {
+				"color": [
+					{ "time": 0, "color": "ffffff00" },
+					{ "time": 0.3, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 0.5, "color": "ffffffff" },
+					{ "time": 0.8333, "color": "ffffffb3" },
+					{ "time": 1.1667, "color": "ffffffff" },
+					{ "time": 1.5, "color": "ffffffb3" },
+					{ "time": 1.8333, "color": "ffffffff" }
+				],
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"boss_laixi/caishen/guang2": {
+				"color": [
+					{ "time": 0, "color": "ffffff00" },
+					{ "time": 0.3, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 0.5, "color": "ffffffff" },
+					{ "time": 0.8333, "color": "ffffffb3" },
+					{ "time": 1.1667, "color": "ffffffff" },
+					{ "time": 1.5, "color": "ffffffb3" },
+					{ "time": 1.8333, "color": "ffffffff" }
+				],
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"boss_laixi/jukunlaixi/texiao2": {
+				"attachment": [
+					{ "time": 0, "name": "boss_laixi/caishen/text_moshijiangli2" }
+				]
+			},
+			"caishen": {
+				"attachment": [
+					{ "time": 0, "name": "boss_laixi/caishen/ZHUTU" }
+				]
+			},
+			"text": {
+				"attachment": [
+					{ "time": 0, "name": "boss_laixi/caishen/boss" }
+				]
+			}
+		},
+		"bones": {
+			"di": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.1667, "x": 1.5, "y": 1.5 },
+					{ "time": 0.3, "x": 1, "y": 1 }
+				]
+			},
+			"caishen": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.1667, "x": 0, "y": 0 },
+					{ "time": 0.3, "x": 1.5, "y": 1.5 },
+					{ "time": 0.4, "x": 1, "y": 1 }
+				]
+			},
+			"boss": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.2333, "x": 0, "y": 0 },
+					{ "time": 0.4, "x": 1.2, "y": 1.2 },
+					{ "time": 0.5, "x": 1, "y": 1 }
+				]
+			},
+			"zuigao": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 1, "curve": "stepped" },
+					{ "time": 0.4, "x": 0, "y": 1 },
+					{ "time": 0.5, "x": 1, "y": 1 }
+				]
+			},
+			"dikuang": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 1, "curve": "stepped" },
+					{ "time": 0.2333, "x": 0, "y": 1 },
+					{ "time": 0.3667, "x": 1.2, "y": 1 },
+					{ "time": 0.4667, "x": 1, "y": 1 }
+				]
+			},
+			"guangdian": {
+				"rotate": [
+					{ "time": 0.5, "angle": 0 },
+					{ "time": 1.3333, "angle": -90.78 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.5, "x": 0, "y": 0 },
+					{ "time": 0.8333, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 1.3333, "x": 1, "y": 1 }
+				]
+			}
+		},
+		"events": [
+			{ "time": 0.6333, "name": "shuzi" }
+		]
+	},
+	"longwang": {
+		"slots": {
+			"boss_laixi/caishen/faguang": {
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.5, "color": "ffffff00" },
+					{ "time": 0.8333, "color": "ffffffff" },
+					{ "time": 1.3333, "color": "ffffff00" }
+				]
+			},
+			"boss_laixi/caishen/guang": {
+				"color": [
+					{ "time": 0, "color": "ffffff00" },
+					{ "time": 0.3, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 0.5, "color": "ffffffff" },
+					{ "time": 0.8333, "color": "ffffffb3" },
+					{ "time": 1.1667, "color": "ffffffff" },
+					{ "time": 1.5, "color": "ffffffb3" },
+					{ "time": 1.8333, "color": "ffffffff" }
+				]
+			},
+			"boss_laixi/caishen/guang2": {
+				"color": [
+					{ "time": 0, "color": "ffffff00" },
+					{ "time": 0.3, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 0.5, "color": "ffffffff" },
+					{ "time": 0.8333, "color": "ffffffb3" },
+					{ "time": 1.1667, "color": "ffffffff" },
+					{ "time": 1.5, "color": "ffffffb3" },
+					{ "time": 1.8333, "color": "ffffffff" }
+				],
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"boss_laixi/jukunlaixi/texiao2": {
+				"attachment": [
+					{ "time": 0, "name": "boss_laixi/caishen/text_moshijiangli" }
+				]
+			},
+			"caishen": {
+				"attachment": [
+					{ "time": 0, "name": "boss_laixi/caishen/img_longwang" }
+				]
+			},
+			"text": {
+				"attachment": [
+					{ "time": 0, "name": "boss_laixi/caishen/boss" }
+				]
+			}
+		},
+		"bones": {
+			"di": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.1667, "x": 1.5, "y": 1.5 },
+					{ "time": 0.3, "x": 1, "y": 1 }
+				]
+			},
+			"caishen": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.1667, "x": 0, "y": 0 },
+					{ "time": 0.3, "x": 1.5, "y": 1.5 },
+					{ "time": 0.4, "x": 1, "y": 1 }
+				]
+			},
+			"boss": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.2333, "x": 0, "y": 0 },
+					{ "time": 0.4, "x": 1.2, "y": 1.2 },
+					{ "time": 0.5, "x": 1, "y": 1 }
+				]
+			},
+			"zuigao": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 1, "curve": "stepped" },
+					{ "time": 0.4, "x": 0, "y": 1 },
+					{ "time": 0.5, "x": 1, "y": 1 }
+				]
+			},
+			"dikuang": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 1, "curve": "stepped" },
+					{ "time": 0.2333, "x": 0, "y": 1 },
+					{ "time": 0.3667, "x": 1.2, "y": 1 },
+					{ "time": 0.4667, "x": 1, "y": 1 }
+				]
+			},
+			"guangdian": {
+				"rotate": [
+					{ "time": 0.5, "angle": 0 },
+					{ "time": 1.3333, "angle": -90.78 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.5, "x": 0, "y": 0 },
+					{ "time": 0.8333, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 1.3333, "x": 1, "y": 1 }
+				]
+			}
+		},
+		"events": [
+			{ "time": 0.6333, "name": "shuzi" }
+		]
+	},
+	"xiaolongnv": {
+		"slots": {
+			"boss_laixi/caishen/faguang": {
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.5, "color": "ffffff00" },
+					{ "time": 0.8333, "color": "ffffffff" },
+					{ "time": 1.3333, "color": "ffffff00" }
+				]
+			},
+			"boss_laixi/caishen/guang": {
+				"color": [
+					{ "time": 0, "color": "ffffff00" },
+					{ "time": 0.3, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 0.5, "color": "ffffffff" },
+					{ "time": 0.8333, "color": "ffffffb3" },
+					{ "time": 1.1667, "color": "ffffffff" },
+					{ "time": 1.5, "color": "ffffffb3" },
+					{ "time": 1.8333, "color": "ffffffff" }
+				],
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"boss_laixi/caishen/guang2": {
+				"color": [
+					{ "time": 0, "color": "ffffff00" },
+					{ "time": 0.3, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 0.5, "color": "ffffffff" },
+					{ "time": 0.8333, "color": "ffffffb3" },
+					{ "time": 1.1667, "color": "ffffffff" },
+					{ "time": 1.5, "color": "ffffffb3" },
+					{ "time": 1.8333, "color": "ffffffff" }
+				],
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"boss_laixi/jukunlaixi/texiao2": {
+				"attachment": [
+					{ "time": 0, "name": "boss_laixi/caishen/text_moshijiangli2" }
+				]
+			},
+			"caishen": {
+				"attachment": [
+					{ "time": 0, "name": "boss_laixi/caishen/xiaolongnv" }
+				]
+			},
+			"text": {
+				"attachment": [
+					{ "time": 0, "name": "boss_laixi/caishen/boss" }
+				]
+			}
+		},
+		"bones": {
+			"di": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.1667, "x": 1.5, "y": 1.5 },
+					{ "time": 0.3, "x": 1, "y": 1 }
+				]
+			},
+			"caishen": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.1667, "x": 0, "y": 0 },
+					{ "time": 0.3, "x": 1.5, "y": 1.5 },
+					{ "time": 0.4, "x": 1, "y": 1 }
+				]
+			},
+			"boss": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.2333, "x": 0, "y": 0 },
+					{ "time": 0.4, "x": 1.2, "y": 1.2 },
+					{ "time": 0.5, "x": 1, "y": 1 }
+				]
+			},
+			"zuigao": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 1, "curve": "stepped" },
+					{ "time": 0.4, "x": 0, "y": 1 },
+					{ "time": 0.5, "x": 1, "y": 1 }
+				]
+			},
+			"dikuang": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 1, "curve": "stepped" },
+					{ "time": 0.2333, "x": 0, "y": 1 },
+					{ "time": 0.3667, "x": 1.2, "y": 1 },
+					{ "time": 0.4667, "x": 1, "y": 1 }
+				]
+			},
+			"guangdian": {
+				"rotate": [
+					{ "time": 0.5, "angle": 0 },
+					{ "time": 1.3333, "angle": -90.78 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.5, "x": 0, "y": 0 },
+					{ "time": 0.8333, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 1.3333, "x": 1, "y": 1 }
+				]
+			}
+		},
+		"events": [
+			{ "time": 0.6333, "name": "shuzi" }
+		]
+	},
+	"xuanwu": {
+		"slots": {
+			"boss_laixi/caishen/faguang": {
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.5, "color": "ffffff00" },
+					{ "time": 0.8333, "color": "ffffffff" },
+					{ "time": 1.3333, "color": "ffffff00" }
+				]
+			},
+			"boss_laixi/caishen/guang": {
+				"color": [
+					{ "time": 0, "color": "ffffff00" },
+					{ "time": 0.3, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 0.5, "color": "ffffffff" },
+					{ "time": 0.8333, "color": "ffffffb3" },
+					{ "time": 1.1667, "color": "ffffffff" },
+					{ "time": 1.5, "color": "ffffffb3" },
+					{ "time": 1.8333, "color": "ffffffff" }
+				],
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"boss_laixi/caishen/guang2": {
+				"color": [
+					{ "time": 0, "color": "ffffff00" },
+					{ "time": 0.3, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 0.5, "color": "ffffffff" },
+					{ "time": 0.8333, "color": "ffffffb3" },
+					{ "time": 1.1667, "color": "ffffffff" },
+					{ "time": 1.5, "color": "ffffffb3" },
+					{ "time": 1.8333, "color": "ffffffff" }
+				],
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"boss_laixi/jukunlaixi/texiao2": {
+				"attachment": [
+					{ "time": 0, "name": "boss_laixi/caishen/jishahoukehuode" }
+				]
+			},
+			"caishen": {
+				"attachment": [
+					{ "time": 0, "name": "boss_laixi/caishen/xuanwu" }
+				]
+			},
+			"text": {
+				"attachment": [
+					{ "time": 0, "name": "boss_laixi/caishen/boss" }
+				]
+			}
+		},
+		"bones": {
+			"di": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.1667, "x": 1.5, "y": 1.5 },
+					{ "time": 0.3, "x": 1, "y": 1 }
+				]
+			},
+			"caishen": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.1667, "x": 0, "y": 0 },
+					{ "time": 0.3, "x": 1.5, "y": 1.5 },
+					{ "time": 0.4, "x": 1, "y": 1 }
+				]
+			},
+			"boss": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.2333, "x": 0, "y": 0 },
+					{ "time": 0.4, "x": 1.2, "y": 1.2 },
+					{ "time": 0.5, "x": 1, "y": 1 }
+				]
+			},
+			"zuigao": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 1, "curve": "stepped" },
+					{ "time": 0.4, "x": 0, "y": 1 },
+					{ "time": 0.5, "x": 1, "y": 1 }
+				]
+			},
+			"dikuang": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 1, "curve": "stepped" },
+					{ "time": 0.2333, "x": 0, "y": 1 },
+					{ "time": 0.3667, "x": 1.2, "y": 1 },
+					{ "time": 0.4667, "x": 1, "y": 1 }
+				]
+			},
+			"guangdian": {
+				"rotate": [
+					{ "time": 0.5, "angle": 0 },
+					{ "time": 1.3333, "angle": -90.78 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.5, "x": 0, "y": 0 },
+					{ "time": 0.8333, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 1.3333, "x": 1, "y": 1 }
+				]
+			}
+		},
+		"events": [
+			{ "time": 0.6333, "name": "shuzi" }
+		]
+	},
+	"yuanbaogui": {
+		"slots": {
+			"boss_laixi/caishen/faguang": {
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.5, "color": "ffffff00" },
+					{ "time": 0.8333, "color": "ffffffff" },
+					{ "time": 1.3333, "color": "ffffff00" }
+				]
+			},
+			"boss_laixi/caishen/guang": {
+				"color": [
+					{ "time": 0, "color": "ffffff00" },
+					{ "time": 0.3, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 0.5, "color": "ffffffff" },
+					{ "time": 0.8333, "color": "ffffffb3" },
+					{ "time": 1.1667, "color": "ffffffff" },
+					{ "time": 1.5, "color": "ffffffb3" },
+					{ "time": 1.8333, "color": "ffffffff" }
+				]
+			},
+			"boss_laixi/caishen/guang2": {
+				"color": [
+					{ "time": 0, "color": "ffffff00" },
+					{ "time": 0.3, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 0.5, "color": "ffffffff" },
+					{ "time": 0.8333, "color": "ffffffb3" },
+					{ "time": 1.1667, "color": "ffffffff" },
+					{ "time": 1.5, "color": "ffffffb3" },
+					{ "time": 1.8333, "color": "ffffffff" }
+				]
+			},
+			"boss_laixi/jukunlaixi/texiao2": {
+				"attachment": [
+					{ "time": 0, "name": "boss_laixi/caishen/text_caiquanjiangli" }
+				]
+			},
+			"caishen": {
+				"attachment": [
+					{ "time": 0, "name": "boss_laixi/caishen/yuanbaogui" }
+				]
+			},
+			"text": {
+				"attachment": [
+					{ "time": 0, "name": "boss_laixi/caishen/boss" }
+				]
+			}
+		},
+		"bones": {
+			"di": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.1667, "x": 1.5, "y": 1.5 },
+					{ "time": 0.3, "x": 1, "y": 1 }
+				]
+			},
+			"caishen": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.1667, "x": 0, "y": 0 },
+					{ "time": 0.3, "x": 1.5, "y": 1.5 },
+					{ "time": 0.4, "x": 1, "y": 1 }
+				]
+			},
+			"boss": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.2333, "x": 0, "y": 0 },
+					{ "time": 0.4, "x": 1.2, "y": 1.2 },
+					{ "time": 0.5, "x": 1, "y": 1 }
+				]
+			},
+			"zuigao": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 1, "curve": "stepped" },
+					{ "time": 0.4, "x": 0, "y": 1 },
+					{ "time": 0.5, "x": 1, "y": 1 }
+				]
+			},
+			"dikuang": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 1, "curve": "stepped" },
+					{ "time": 0.2333, "x": 0, "y": 1 },
+					{ "time": 0.3667, "x": 1.2, "y": 1 },
+					{ "time": 0.4667, "x": 1, "y": 1 }
+				]
+			},
+			"guangdian": {
+				"rotate": [
+					{ "time": 0.5, "angle": 0 },
+					{ "time": 1.3333, "angle": -90.78 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 7.25 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.5, "x": 0, "y": 0 },
+					{ "time": 0.8333, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 1.3333, "x": 1, "y": 1 }
+				]
+			}
+		},
+		"events": [
+			{ "time": 0.6333, "name": "shuzi" }
+		]
+	},
+	"zhuque": {
+		"slots": {
+			"boss_laixi/caishen/faguang": {
+				"color": [
+					{ "time": 0, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.5, "color": "ffffff00" },
+					{ "time": 0.8333, "color": "ffffffff" },
+					{ "time": 1.3333, "color": "ffffff00" }
+				]
+			},
+			"boss_laixi/caishen/guang": {
+				"color": [
+					{ "time": 0, "color": "ffffff00" },
+					{ "time": 0.3, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 0.5, "color": "ffffffff" },
+					{ "time": 0.8333, "color": "ffffffb3" },
+					{ "time": 1.1667, "color": "ffffffff" },
+					{ "time": 1.5, "color": "ffffffb3" },
+					{ "time": 1.8333, "color": "ffffffff" }
+				],
+				"attachment": [
+					{ "time": 0, "name": "boss_laixi/caishen/guang" }
+				]
+			},
+			"boss_laixi/caishen/guang2": {
+				"color": [
+					{ "time": 0, "color": "ffffff00" },
+					{ "time": 0.3, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 0.5, "color": "ffffffff" },
+					{ "time": 0.8333, "color": "ffffffb3" },
+					{ "time": 1.1667, "color": "ffffffff" },
+					{ "time": 1.5, "color": "ffffffb3" },
+					{ "time": 1.8333, "color": "ffffffff" }
+				],
+				"attachment": [
+					{ "time": 0, "name": null }
+				]
+			},
+			"boss_laixi/jukunlaixi/texiao2": {
+				"attachment": [
+					{ "time": 0, "name": "boss_laixi/caishen/jishahouchufa" }
+				]
+			},
+			"caishen": {
+				"attachment": [
+					{ "time": 0, "name": "boss_laixi/caishen/zhuque" }
+				]
+			},
+			"text": {
+				"attachment": [
+					{ "time": 0, "name": "boss_laixi/caishen/boss" }
+				]
+			}
+		},
+		"bones": {
+			"di": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.1667, "x": 1.5, "y": 1.5 },
+					{ "time": 0.3, "x": 1, "y": 1 }
+				]
+			},
+			"caishen": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.1667, "x": 0, "y": 0 },
+					{ "time": 0.3, "x": 1.5, "y": 1.5 },
+					{ "time": 0.4, "x": 1, "y": 1 }
+				]
+			},
+			"boss": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.2333, "x": 0, "y": 0 },
+					{ "time": 0.4, "x": 1.2, "y": 1.2 },
+					{ "time": 0.5, "x": 1, "y": 1 }
+				]
+			},
+			"zuigao": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 1, "curve": "stepped" },
+					{ "time": 0.4, "x": 0, "y": 1 },
+					{ "time": 0.5, "x": 1, "y": 1 }
+				]
+			},
+			"dikuang": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 1, "curve": "stepped" },
+					{ "time": 0.2333, "x": 0, "y": 1 },
+					{ "time": 0.3667, "x": 1.2, "y": 1 },
+					{ "time": 0.4667, "x": 1, "y": 1 }
+				]
+			},
+			"guangdian": {
+				"rotate": [
+					{ "time": 0.5, "angle": 0 },
+					{ "time": 1.3333, "angle": -90.78 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.5, "x": 0, "y": 0 },
+					{ "time": 0.8333, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 1.3333, "x": 1, "y": 1 }
+				]
+			}
+		},
+		"events": [
+			{ "time": 0.6333, "name": "shuzi" }
+		]
+	}
+}
+}

@@ -1,0 +1,20 @@
+{
+"skeleton": { "hash": "dQbSgMYh45CNLi+GntwT6IIqw6k", "spine": "3.6.53", "width": 0, "height": 0 },
+"bones": [
+	{ "name": "root", "scaleX": 0.2, "scaleY": 0.2 },
+	{ "name": "zidan1", "parent": "root" }
+],
+"slots": [
+	{ "name": "zidan1", "bone": "zidan1", "attachment": "zidan1" }
+],
+"skins": {
+	"default": {
+		"zidan1": {
+			"zidan1": { "width": 230, "height": 419 }
+		}
+	}
+},
+"animations": {
+	"animation": {}
+}
+}

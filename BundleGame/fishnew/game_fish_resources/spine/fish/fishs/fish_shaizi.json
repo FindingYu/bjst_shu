@@ -1,0 +1,113 @@
+{
+"skeleton": { "hash": "XqH7Jm8vxETiVrC/+ktB2BC4EmI", "spine": "3.6.53", "width": 113, "height": 113 },
+"bones": [
+	{ "name": "root" },
+	{ "name": "shaizi", "parent": "root", "x": -9.81, "y": -60.02 }
+],
+"slots": [
+	{ "name": "H5Newfishes/2020.4.27-骰子鱼/掷骰子序列帧/1", "bone": "shaizi", "attachment": "H5Newfishes/2020.4.27-骰子鱼/骰子/6" }
+],
+"skins": {
+	"default": {
+		"H5Newfishes/2020.4.27-骰子鱼/掷骰子序列帧/1": {
+			"H5Newfishes/2020.4.27-骰子鱼/掷骰子序列帧/1": { "width": 134, "height": 404 },
+			"H5Newfishes/2020.4.27-骰子鱼/掷骰子序列帧/2": { "width": 134, "height": 404 },
+			"H5Newfishes/2020.4.27-骰子鱼/掷骰子序列帧/3": { "width": 134, "height": 404 },
+			"H5Newfishes/2020.4.27-骰子鱼/掷骰子序列帧/4": { "width": 134, "height": 404 },
+			"H5Newfishes/2020.4.27-骰子鱼/掷骰子序列帧/5": { "width": 134, "height": 404 },
+			"H5Newfishes/2020.4.27-骰子鱼/掷骰子序列帧/6": { "width": 134, "height": 404 },
+			"H5Newfishes/2020.4.27-骰子鱼/骰子/1": { "y": -148.98, "width": 113, "height": 113 },
+			"H5Newfishes/2020.4.27-骰子鱼/骰子/3": { "y": -148.98, "width": 113, "height": 113 },
+			"H5Newfishes/2020.4.27-骰子鱼/骰子/4": { "y": -148.98, "width": 113, "height": 113 },
+			"H5Newfishes/2020.4.27-骰子鱼/骰子/5": { "y": -148.98, "width": 113, "height": 113 },
+			"H5Newfishes/2020.4.27-骰子鱼/骰子/6": { "y": -148.98, "width": 113, "height": 113 }
+		}
+	}
+},
+"animations": {
+	"animation1": {
+		"slots": {
+			"H5Newfishes/2020.4.27-骰子鱼/掷骰子序列帧/1": {
+				"attachment": [
+					{ "time": 0, "name": "H5Newfishes/2020.4.27-骰子鱼/掷骰子序列帧/1" },
+					{ "time": 0.1333, "name": "H5Newfishes/2020.4.27-骰子鱼/掷骰子序列帧/2" },
+					{ "time": 0.2667, "name": "H5Newfishes/2020.4.27-骰子鱼/掷骰子序列帧/4" },
+					{ "time": 0.4, "name": "H5Newfishes/2020.4.27-骰子鱼/掷骰子序列帧/5" },
+					{ "time": 0.5333, "name": "H5Newfishes/2020.4.27-骰子鱼/掷骰子序列帧/6" },
+					{ "time": 0.6667, "name": "H5Newfishes/2020.4.27-骰子鱼/骰子/1" }
+				]
+			}
+		}
+	},
+	"animation2": {
+		"slots": {
+			"H5Newfishes/2020.4.27-骰子鱼/掷骰子序列帧/1": {
+				"attachment": [
+					{ "time": 0, "name": "H5Newfishes/2020.4.27-骰子鱼/掷骰子序列帧/1" },
+					{ "time": 0.1333, "name": "H5Newfishes/2020.4.27-骰子鱼/掷骰子序列帧/2" },
+					{ "time": 0.2667, "name": "H5Newfishes/2020.4.27-骰子鱼/掷骰子序列帧/4" },
+					{ "time": 0.4, "name": "H5Newfishes/2020.4.27-骰子鱼/掷骰子序列帧/5" },
+					{ "time": 0.5333, "name": "H5Newfishes/2020.4.27-骰子鱼/掷骰子序列帧/6" },
+					{ "time": 0.6667, "name": "H5Newfishes/2020.4.27-骰子鱼/掷骰子序列帧/1" }
+				]
+			}
+		}
+	},
+	"animation3": {
+		"slots": {
+			"H5Newfishes/2020.4.27-骰子鱼/掷骰子序列帧/1": {
+				"attachment": [
+					{ "time": 0, "name": "H5Newfishes/2020.4.27-骰子鱼/掷骰子序列帧/1" },
+					{ "time": 0.1333, "name": "H5Newfishes/2020.4.27-骰子鱼/掷骰子序列帧/2" },
+					{ "time": 0.2667, "name": "H5Newfishes/2020.4.27-骰子鱼/掷骰子序列帧/4" },
+					{ "time": 0.4, "name": "H5Newfishes/2020.4.27-骰子鱼/掷骰子序列帧/5" },
+					{ "time": 0.5333, "name": "H5Newfishes/2020.4.27-骰子鱼/掷骰子序列帧/6" },
+					{ "time": 0.6667, "name": "H5Newfishes/2020.4.27-骰子鱼/骰子/3" }
+				]
+			}
+		}
+	},
+	"animation4": {
+		"slots": {
+			"H5Newfishes/2020.4.27-骰子鱼/掷骰子序列帧/1": {
+				"attachment": [
+					{ "time": 0, "name": "H5Newfishes/2020.4.27-骰子鱼/掷骰子序列帧/1" },
+					{ "time": 0.1333, "name": "H5Newfishes/2020.4.27-骰子鱼/掷骰子序列帧/2" },
+					{ "time": 0.2667, "name": "H5Newfishes/2020.4.27-骰子鱼/掷骰子序列帧/4" },
+					{ "time": 0.4, "name": "H5Newfishes/2020.4.27-骰子鱼/掷骰子序列帧/5" },
+					{ "time": 0.5333, "name": "H5Newfishes/2020.4.27-骰子鱼/掷骰子序列帧/6" },
+					{ "time": 0.6667, "name": "H5Newfishes/2020.4.27-骰子鱼/骰子/4" }
+				]
+			}
+		}
+	},
+	"animation5": {
+		"slots": {
+			"H5Newfishes/2020.4.27-骰子鱼/掷骰子序列帧/1": {
+				"attachment": [
+					{ "time": 0, "name": "H5Newfishes/2020.4.27-骰子鱼/掷骰子序列帧/1" },
+					{ "time": 0.1333, "name": "H5Newfishes/2020.4.27-骰子鱼/掷骰子序列帧/2" },
+					{ "time": 0.2667, "name": "H5Newfishes/2020.4.27-骰子鱼/掷骰子序列帧/4" },
+					{ "time": 0.4, "name": "H5Newfishes/2020.4.27-骰子鱼/掷骰子序列帧/5" },
+					{ "time": 0.5333, "name": "H5Newfishes/2020.4.27-骰子鱼/掷骰子序列帧/6" },
+					{ "time": 0.6667, "name": "H5Newfishes/2020.4.27-骰子鱼/骰子/5" }
+				]
+			}
+		}
+	},
+	"animation6": {
+		"slots": {
+			"H5Newfishes/2020.4.27-骰子鱼/掷骰子序列帧/1": {
+				"attachment": [
+					{ "time": 0, "name": "H5Newfishes/2020.4.27-骰子鱼/掷骰子序列帧/1" },
+					{ "time": 0.1333, "name": "H5Newfishes/2020.4.27-骰子鱼/掷骰子序列帧/2" },
+					{ "time": 0.2667, "name": "H5Newfishes/2020.4.27-骰子鱼/掷骰子序列帧/4" },
+					{ "time": 0.4, "name": "H5Newfishes/2020.4.27-骰子鱼/掷骰子序列帧/5" },
+					{ "time": 0.5333, "name": "H5Newfishes/2020.4.27-骰子鱼/掷骰子序列帧/6" },
+					{ "time": 0.6667, "name": "H5Newfishes/2020.4.27-骰子鱼/骰子/6" }
+				]
+			}
+		}
+	}
+}
+}

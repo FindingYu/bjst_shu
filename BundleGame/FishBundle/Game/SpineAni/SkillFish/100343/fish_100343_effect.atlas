@@ -1,0 +1,139 @@
+
+fish_100343_effect.png
+size: 947,413
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a
+  rotate: false
+  xy: 830, 276
+  size: 113, 135
+  orig: 113, 135
+  offset: 0, 0
+  index: -1
+b
+  rotate: true
+  xy: 408, 166
+  size: 38, 93
+  orig: 38, 93
+  offset: 0, 0
+  index: -1
+c
+  rotate: false
+  xy: 192, 132
+  size: 106, 72
+  orig: 106, 72
+  offset: 0, 0
+  index: -1
+d
+  rotate: false
+  xy: 300, 132
+  size: 106, 72
+  orig: 106, 72
+  offset: 0, 0
+  index: -1
+e
+  rotate: false
+  xy: 2, 126
+  size: 188, 285
+  orig: 188, 285
+  offset: 0, 0
+  index: -1
+f
+  rotate: false
+  xy: 192, 206
+  size: 179, 205
+  orig: 179, 205
+  offset: 0, 0
+  index: -1
+fire/fire_1
+  rotate: false
+  xy: 701, 134
+  size: 124, 132
+  orig: 147, 174
+  offset: 12, 3
+  index: -1
+fire/fire_11
+  rotate: true
+  xy: 151, 2
+  size: 122, 136
+  orig: 147, 174
+  offset: 3, 15
+  index: -1
+fire/fire_13
+  rotate: true
+  xy: 2, 2
+  size: 122, 147
+  orig: 147, 174
+  offset: 3, 15
+  index: -1
+fire/fire_15
+  rotate: true
+  xy: 554, 171
+  size: 93, 145
+  orig: 147, 174
+  offset: 19, 12
+  index: -1
+fire/fire_17
+  rotate: false
+  xy: 827, 3
+  size: 98, 137
+  orig: 147, 174
+  offset: 19, 8
+  index: -1
+fire/fire_19
+  rotate: false
+  xy: 573, 27
+  size: 104, 142
+  orig: 147, 174
+  offset: 19, 9
+  index: -1
+fire/fire_21
+  rotate: false
+  xy: 679, 9
+  size: 107, 123
+  orig: 147, 174
+  offset: 20, 3
+  index: -1
+fire/fire_23
+  rotate: false
+  xy: 830, 142
+  size: 115, 132
+  orig: 147, 174
+  offset: 16, 3
+  index: -1
+fire/fire_3
+  rotate: true
+  xy: 289, 2
+  size: 128, 140
+  orig: 147, 174
+  offset: 11, 3
+  index: -1
+fire/fire_5
+  rotate: false
+  xy: 693, 268
+  size: 135, 143
+  orig: 147, 174
+  offset: 7, 7
+  index: -1
+fire/fire_7
+  rotate: false
+  xy: 554, 266
+  size: 137, 145
+  orig: 147, 174
+  offset: 8, 11
+  index: -1
+fire/fire_9
+  rotate: false
+  xy: 431, 12
+  size: 140, 152
+  orig: 147, 174
+  offset: 3, 15
+  index: -1
+g
+  rotate: false
+  xy: 373, 206
+  size: 179, 205
+  orig: 179, 205
+  offset: 0, 0
+  index: -1

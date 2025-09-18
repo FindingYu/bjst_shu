@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "129fb0a4-54d9-4864-9fe3-747f0c224689",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 142,
+  "height": 183,
+  "platformSettings": {},
+  "subMetas": {
+    "飞机按钮": {
+      "ver": "1.0.4",
+      "uuid": "497158d3-4178-4638-8356-50415f8cea43",
+      "rawTextureUuid": "129fb0a4-54d9-4864-9fe3-747f0c224689",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 1,
+      "offsetY": 1,
+      "trimX": 7,
+      "trimY": 0,
+      "width": 130,
+      "height": 181,
+      "rawWidth": 142,
+      "rawHeight": 183,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

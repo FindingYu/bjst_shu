@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "59c0f1fd-4306-48e8-b9a9-80477404231e",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 193,
+  "height": 95,
+  "platformSettings": {},
+  "subMetas": {
+    "步骤分享按钮点击": {
+      "ver": "1.0.4",
+      "uuid": "deb1483d-7bae-4684-8533-1d9fb4af0e4d",
+      "rawTextureUuid": "59c0f1fd-4306-48e8-b9a9-80477404231e",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 2,
+      "trimX": 0,
+      "trimY": 2,
+      "width": 193,
+      "height": 87,
+      "rawWidth": 193,
+      "rawHeight": 95,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

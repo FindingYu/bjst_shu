@@ -1,0 +1,1728 @@
+{
+	"languageMsg": {
+		"1": {
+			"id": 1,
+			"language1": "English",
+			"language2": "英语",
+			"language3": "Tiếng Anh",
+			"languageTest": "英语"
+		},
+		"2": {
+			"id": 2,
+			"language1": "Chinese",
+			"language2": "中文",
+			"language3": "Tiếng Trung",
+			"languageTest": "中文"
+		},
+		"3": {
+			"id": 3,
+			"language1": "Vietnamese",
+			"language2": "越南语",
+			"language3": "Tiếng Việt",
+			"languageTest": "越南语"
+		},
+		"4": {
+			"id": 4,
+			"language1": "Mobile phone successfully bound",
+			"language2": "手机绑定成功",
+			"language3": "Cài số điện thoại thành công",
+			"languageTest": "手机绑定成功"
+		},
+		"5": {
+			"id": 5,
+			"language1": "Password changed successfully",
+			"language2": "修改密码成功",
+			"language3": "Sửa mật khẩu thành công",
+			"languageTest": "修改密码成功"
+		},
+		"6": {
+			"id": 6,
+			"language1": "Old password mismatch",
+			"language2": "旧密码不匹配",
+			"language3": "Mật khẩu cũ không đúng",
+			"languageTest": "旧密码不匹配"
+		},
+		"7": {
+			"id": 7,
+			"language1": "Invalid password",
+			"language2": "非法密码",
+			"language3": "Mật khẩu không hợp lệ",
+			"languageTest": "非法密码"
+		},
+		"8": {
+			"id": 8,
+			"language1": "Replicating Success",
+			"language2": "复制成功",
+			"language3": "Sao chép thành công",
+			"languageTest": "复制成功"
+		},
+		"9": {
+			"id": 9,
+			"language1": "Password set successfully",
+			"language2": "设置密码成功",
+			"language3": "Cài đặt mật khẩu thành công",
+			"languageTest": "设置密码成功"
+		},
+		"10": {
+			"id": 10,
+			"language1": "Password needs to be set",
+			"language2": "需要设置密码",
+			"language3": "Cần cài đặt mật khẩu",
+			"languageTest": "需要设置密码"
+		},
+		"11": {
+			"id": 11,
+			"language1": "Password error",
+			"language2": "密码错误",
+			"language3": "Mật khẩu sai",
+			"languageTest": "密码错误"
+		},
+		"12": {
+			"id": 12,
+			"language1": "Password verification required",
+			"language2": "需要验证密码",
+			"language3": "Cần xác thực mật khẩu",
+			"languageTest": "需要验证密码"
+		},
+		"13": {
+			"id": 13,
+			"language1": "Deposit successful",
+			"language2": "存款成功",
+			"language3": "Gửi tiền thành công",
+			"languageTest": "存款成功"
+		},
+		"14": {
+			"id": 14,
+			"language1": "Withdrawal successful",
+			"language2": "取款成功",
+			"language3": "Rút tiền thành công",
+			"languageTest": "取款成功"
+		},
+		"15": {
+			"id": 15,
+			"language1": "Please set the bank password first",
+			"language2": "请先设置银行密码",
+			"language3": "Hãy cài mật khẩu két trước",
+			"languageTest": "请先设置银行密码"
+		},
+		"16": {
+			"id": 16,
+			"language1": "Please enter password",
+			"language2": "请输入密码",
+			"language3": "Hãy nhập mật khẩu ",
+			"languageTest": "请输入密码"
+		},
+		"17": {
+			"id": 17,
+			"language1": "Please enter a password of at least six characters.",
+			"language2": "请输入至少6位数的密码",
+			"language3": "Hãy nhập mật khẩu ít nhất 6 ký tự",
+			"languageTest": "请输入至少6位数的密码"
+		},
+		"18": {
+			"id": 18,
+			"language1": "Two passwords do not match",
+			"language2": "两次密码不一致",
+			"language3": "Mật khẩu ở 2 lần không khớp nhau",
+			"languageTest": "两次密码不一致"
+		},
+		"19": {
+			"id": 19,
+			"language1": "Mobile phone number cannot be empty",
+			"language2": "手机号码不能为空",
+			"language3": "Số điện thoại không được để trống",
+			"languageTest": "手机号码不能为空"
+		},
+		"20": {
+			"id": 20,
+			"language1": "Please enter phone number",
+			"language2": "请输入手机号码",
+			"language3": "Hãy nhập số điện thoại",
+			"languageTest": "请输入手机号码"
+		},
+		"21": {
+			"id": 21,
+			"language1": "Successfully extracted attachment items/rewards!",
+			"language2": "已成功提取附件物品/奖励！",
+			"language3": "Đã lấy thành công quà/thưởng đính kèm!",
+			"languageTest": "已成功提取附件物品/奖励！"
+		},
+		"22": {
+			"id": 22,
+			"language1": "Please extract the attachment first before deleting it",
+			"language2": "请先提取附件后再删除",
+			"language3": "Hãy nhận đính kèm rồi xóa",
+			"languageTest": "请先提取附件后再删除"
+		},
+		"23": {
+			"id": 23,
+			"language1": "Request too frequently",
+			"language2": "请求太频繁",
+			"language3": "Yêu cầu quá nhiều lần",
+			"languageTest": "请求太频繁"
+		},
+		"24": {
+			"id": 24,
+			"language1": "Please enter your old password",
+			"language2": "请输入旧的密码",
+			"language3": "Hãy nhập mật khẩu cũ",
+			"languageTest": "请输入旧的密码"
+		},
+		"25": {
+			"id": 25,
+			"language1": "Please enter a new password",
+			"language2": "请输入新的密码",
+			"language3": "Hãy nhập mật khẩu mới",
+			"languageTest": "请输入新的密码"
+		},
+		"26": {
+			"id": 26,
+			"language1": "Please enter a new password again",
+			"language2": "请再次输入新的密码",
+			"language3": "Hãy nhập lại mật khẩu mới",
+			"languageTest": "请再次输入新的密码"
+		},
+		"27": {
+			"id": 27,
+			"language1": "The password length does not meet 6-14 characters!",
+			"language2": "密码长度不满足6~14字符!",
+			"language3": "Độ dài mật khẩu phải là 6-14 ký tự!",
+			"languageTest": "密码长度不满足6~14字符!"
+		},
+		"28": {
+			"id": 28,
+			"language1": "Nickname cannot be empty",
+			"language2": "昵称不能为空",
+			"language3": "Tên không được để trống",
+			"languageTest": "昵称不能为空"
+		},
+		"29": {
+			"id": 29,
+			"language1": "Modify avatar",
+			"language2": "修改头像",
+			"language3": "Sửa avatar",
+			"languageTest": "修改头像"
+		},
+		"30": {
+			"id": 30,
+			"language1": "Copy ID",
+			"language2": "复制ID",
+			"language3": "Sao chép ID",
+			"languageTest": "复制ID"
+		},
+		"31": {
+			"id": 31,
+			"language1": "Change nickname",
+			"language2": "修改昵称",
+			"language3": "Sủa tên",
+			"languageTest": "修改昵称"
+		},
+		"32": {
+			"id": 32,
+			"language1": "no",
+			"language2": "未",
+			"language3": "Chưa ",
+			"languageTest": "未"
+		},
+		"33": {
+			"id": 33,
+			"language1": "binding",
+			"language2": "绑定",
+			"language3": "Cài ",
+			"languageTest": "绑定"
+		},
+		"34": {
+			"id": 34,
+			"language1": "mobile phone",
+			"language2": "手机",
+			"language3": "Sđt",
+			"languageTest": "手机"
+		},
+		"35": {
+			"id": 35,
+			"language1": "Total Games:",
+			"language2": "累计游戏：",
+			"language3": "Tích lũy game: ",
+			"languageTest": "累计游戏："
+		},
+		"36": {
+			"id": 36,
+			"language1": "Winning rate:",
+			"language2": "胜率：",
+			"language3": "Tỷ lệ thắng: ",
+			"languageTest": "胜率："
+		},
+		"37": {
+			"id": 37,
+			"language1": "Confirm",
+			"language2": "确定",
+			"language3": "Xác nhận",
+			"languageTest": "确定"
+		},
+		"38": {
+			"id": 38,
+			"language1": "games",
+			"language2": "局",
+			"language3": "Ván ",
+			"languageTest": "局"
+		},
+		"39": {
+			"id": 39,
+			"language1": "Timed out",
+			"language2": "已超时",
+			"language3": "Đã quá giờ",
+			"languageTest": "已超时"
+		},
+		"40": {
+			"id": 40,
+			"language1": "Cannot be claimed",
+			"language2": "不可领",
+			"language3": "Chưa thể nhận",
+			"languageTest": "不可领"
+		},
+		"41": {
+			"id": 41,
+			"language1": "O'clock",
+			"language2": "点",
+			"language3": "h",
+			"languageTest": "点"
+		},
+		"42": {
+			"id": 42,
+			"language1": "Gift",
+			"language2": "礼包",
+			"language3": "Gói Quà",
+			"languageTest": "礼包"
+		},
+		"43": {
+			"id": 43,
+			"language1": "Receive all gift packages every day and receive additional rewards",
+			"language2": "每天领取所有礼包，可额外获得",
+			"language3": "Mỗi ngày nhận hết gói quà, sẽ được nhận thêm ",
+			"languageTest": "每天领取所有礼包，可额外获得"
+		},
+		"44": {
+			"id": 44,
+			"language1": "coin rewards",
+			"language2": "金币奖励",
+			"language3": " Xu",
+			"languageTest": "金币奖励"
+		},
+		"45": {
+			"id": 45,
+			"language1": "Sign in for 7 days，available",
+			"language2": "连续7天签到，可额外获得",
+			"language3": "Điểm danh liên tục 7, được nhận thêm ",
+			"languageTest": "连续7天签到，可额外获得"
+		},
+		"46": {
+			"id": 46,
+			"language1": "coins",
+			"language2": "金币",
+			"language3": " Xu",
+			"languageTest": "金币"
+		},
+		"47": {
+			"id": 47,
+			"language1": "Claim rewards",
+			"language2": "领取奖励",
+			"language3": "Nhận thưởng",
+			"languageTest": "领取奖励"
+		},
+		"48": {
+			"id": 48,
+			"language1": "receive",
+			"language2": "领取",
+			"language3": "Nhận",
+			"languageTest": "领取"
+		},
+		"49": {
+			"id": 49,
+			"language1": "Online service:",
+			"language2": "在线客服：",
+			"language3": "CSKH online: ",
+			"languageTest": "在线客服："
+		},
+		"50": {
+			"id": 50,
+			"language1": "Feedback email:",
+			"language2": "反馈邮箱：",
+			"language3": "Hòm thư phản hồi: ",
+			"languageTest": "反馈邮箱："
+		},
+		"51": {
+			"id": 51,
+			"language1": "copy",
+			"language2": "复制",
+			"language3": "Sao chép",
+			"languageTest": "复制"
+		},
+		"52": {
+			"id": 52,
+			"language1": "Please provide us with feedback on the issues you have encountered via email, and we will reply to you within 24 hours",
+			"language2": "请将您遇到的问题，通过邮箱反馈给我们，我们将在24小时内给您回复",
+			"language3": "Nếu bạn gặp lỗi, hãy thông báo cho chúng tôi qua hòm thư, chúng tôi sẽ phản hồi trong vòng 24h",
+			"languageTest": "请将您遇到的问题，通过邮箱反馈给我们，我们将在24小时内给您回复"
+		},
+		"53": {
+			"id": 53,
+			"language1": "TAI XIU",
+			"language2": "比大小",
+			"language3": "TÀI XỈU",
+			"languageTest": "比大小"
+		},
+		"54": {
+			"id": 54,
+			"language1": "Dragon VS Tiger",
+			"language2": "龙虎斗",
+			"language3": "LONG HỔ",
+			"languageTest": "龙虎斗"
+		},
+		"55": {
+			"id": 55,
+			"language1": "Catch Fish",
+			"language2": "捕鱼",
+			"language3": "BẮN CÁ",
+			"languageTest": "捕鱼"
+		},
+		"56": {
+			"id": 56,
+			"language1": "Bank Password",
+			"language2": "银行密码",
+			"language3": "Mật khẩu két",
+			"languageTest": "银行密码"
+		},
+		"57": {
+			"id": 57,
+			"language1": "Bank Deposit",
+			"language2": "银行存钱",
+			"language3": "Gửi tiền két",
+			"languageTest": "银行存钱"
+		},
+		"58": {
+			"id": 58,
+			"language1": "Access Records",
+			"language2": "存取记录",
+			"language3": "Lịch sử gửi/rút",
+			"languageTest": "存取记录"
+		},
+		"59": {
+			"id": 59,
+			"language1": "Please set bank password",
+			"language2": "请设置银行密码",
+			"language3": "Hãy cài mật khẩu két",
+			"languageTest": "请设置银行密码"
+		},
+		"60": {
+			"id": 60,
+			"language1": "Enter Password:",
+			"language2": "输入密码：",
+			"language3": "Nhập mật khẩu: ",
+			"languageTest": "输入密码："
+		},
+		"61": {
+			"id": 61,
+			"language1": "Confirm Password:",
+			"language2": "确认密码：",
+			"language3": "Xác nhận mật khẩu: ",
+			"languageTest": "确认密码："
+		},
+		"62": {
+			"id": 62,
+			"language1": "Deposit",
+			"language2": "存款",
+			"language3": "Gửi tiền",
+			"languageTest": "存款"
+		},
+		"63": {
+			"id": 63,
+			"language1": "Withdraw Money",
+			"language2": "取款",
+			"language3": "Rút tiền",
+			"languageTest": "取款"
+		},
+		"64": {
+			"id": 64,
+			"language1": "Input Quantity:",
+			"language2": "输入数量：",
+			"language3": "Nhập số lượng: ",
+			"languageTest": "输入数量："
+		},
+		"65": {
+			"id": 65,
+			"language1": "Gold coins on the body:",
+			"language2": "身上金币：",
+			"language3": "Xu còn lại: ",
+			"languageTest": "身上金币："
+		},
+		"66": {
+			"id": 66,
+			"language1": "Bank Coins:",
+			"language2": "银行金币：",
+			"language3": "Xu két: ",
+			"languageTest": "银行金币："
+		},
+		"67": {
+			"id": 67,
+			"language1": "Change Password",
+			"language2": "修改密码",
+			"language3": "Sửa mật khẩu ",
+			"languageTest": "修改密码"
+		},
+		"68": {
+			"id": 68,
+			"language1": "No transaction records within the past month",
+			"language2": "近一个月内无交易记录",
+			"language3": "Không có giao dịch trong 1 tháng gần đây",
+			"languageTest": "近一个月内无交易记录"
+		},
+		"69": {
+			"id": 69,
+			"language1": "Today's Ranking",
+			"language2": "今日榜",
+			"language3": "BXH Hôm Nay",
+			"languageTest": "今日榜"
+		},
+		"70": {
+			"id": 70,
+			"language1": "Yesterday's Ranking",
+			"language2": "昨日榜",
+			"language3": "BXH Hôm Qua",
+			"languageTest": "昨日榜"
+		},
+		"71": {
+			"id": 71,
+			"language1": "Ranking",
+			"language2": "排名",
+			"language3": "Xếp Hạng",
+			"languageTest": "排名"
+		},
+		"72": {
+			"id": 72,
+			"language1": "Nickname",
+			"language2": "昵称",
+			"language3": "Tên",
+			"languageTest": "昵称"
+		},
+		"73": {
+			"id": 73,
+			"language1": "Coin Information",
+			"language2": "金币信息",
+			"language3": "Thông tin xu",
+			"languageTest": "金币信息"
+		},
+		"74": {
+			"id": 74,
+			"language1": "My Ranking:",
+			"language2": "我的排名：",
+			"language3": "XH của bạn: ",
+			"languageTest": "我的排名："
+		},
+		"75": {
+			"id": 75,
+			"language1": "Not in rankings",
+			"language2": "未进榜",
+			"language3": "Chưa lọt TOP",
+			"languageTest": "未进榜"
+		},
+		"76": {
+			"id": 76,
+			"language1": "Please enter your phone number",
+			"language2": "请输入手机号",
+			"language3": "Hãy nhập số điện thoại",
+			"languageTest": "请输入手机号"
+		},
+		"77": {
+			"id": 77,
+			"language1": "Please enter the verification code",
+			"language2": "请输入验证码",
+			"language3": "Hãy nhập mã xác thực",
+			"languageTest": "请输入验证码"
+		},
+		"78": {
+			"id": 78,
+			"language1": "Obtain verification code",
+			"language2": "获取验证码",
+			"language3": "Nhận mã xác thực",
+			"languageTest": "获取验证码"
+		},
+		"79": {
+			"id": 79,
+			"language1": "Bind Now",
+			"language2": "马上绑定",
+			"language3": "Liên kết ngay",
+			"languageTest": "马上绑定"
+		},
+		"80": {
+			"id": 80,
+			"language1": "Binding a phone can obtain",
+			"language2": "绑定手机可获得",
+			"language3": "Liên kết số điện thoại sẽ nhận",
+			"languageTest": "绑定手机可获得"
+		},
+		"81": {
+			"id": 81,
+			"language1": "System Mail",
+			"language2": "系统邮件",
+			"language3": "Thư hệ thống",
+			"languageTest": "系统邮件"
+		},
+		"82": {
+			"id": 82,
+			"language1": "From",
+			"language2": "发件人",
+			"language3": "Người gửi",
+			"languageTest": "发件人"
+		},
+		"83": {
+			"id": 83,
+			"language1": "Title",
+			"language2": "标题",
+			"language3": "Tiêu đề",
+			"languageTest": "标题"
+		},
+		"84": {
+			"id": 84,
+			"language1": "Time",
+			"language2": "时间",
+			"language3": "Thời gian",
+			"languageTest": "时间"
+		},
+		"85": {
+			"id": 85,
+			"language1": "Select All",
+			"language2": "全选",
+			"language3": "Chọn hết",
+			"languageTest": "全选"
+		},
+		"86": {
+			"id": 86,
+			"language1": "Delete",
+			"language2": "删除",
+			"language3": "Xóa",
+			"languageTest": "删除"
+		},
+		"87": {
+			"id": 87,
+			"language1": "Extract all attachments",
+			"language2": "提取所有附件",
+			"language3": "Nhận hết đính kèm",
+			"languageTest": "提取所有附件"
+		},
+		"88": {
+			"id": 88,
+			"language1": "Attachment:",
+			"language2": "附件：",
+			"language3": "Đính kèm: ",
+			"languageTest": "附件："
+		},
+		"89": {
+			"id": 89,
+			"language1": "From:",
+			"language2": "发件人：",
+			"language3": "Người gửi: ",
+			"languageTest": "发件人："
+		},
+		"90": {
+			"id": 90,
+			"language1": "System Mail",
+			"language2": "系统",
+			"language3": "Hệ thống",
+			"languageTest": "系统"
+		},
+		"91": {
+			"id": 91,
+			"language1": "Claim/Confirm",
+			"language2": "领取/确定",
+			"language3": "Nhận/Xác nhận",
+			"languageTest": "领取/确定"
+		},
+		"92": {
+			"id": 92,
+			"language1": "Delete read emails",
+			"language2": "删除已读邮件",
+			"language3": "Xóa thư đã đọc",
+			"languageTest": "删除已读邮件"
+		},
+		"93": {
+			"id": 93,
+			"language1": "BGM",
+			"language2": "背景音乐",
+			"language3": "Nhạc nền",
+			"languageTest": "背景音乐"
+		},
+		"94": {
+			"id": 94,
+			"language1": "Sound Effects",
+			"language2": "游戏音效",
+			"language3": "Âm hiệu ứng",
+			"languageTest": "游戏音效"
+		},
+		"95": {
+			"id": 95,
+			"language1": "Language",
+			"language2": "语言",
+			"language3": "Ngôn ngữ",
+			"languageTest": "语言"
+		},
+		"96": {
+			"id": 96,
+			"language1": "Switch Accounts",
+			"language2": "切换账号",
+			"language3": "Đổi tài khoản",
+			"languageTest": "切换账号"
+		},
+		"97": {
+			"id": 97,
+			"language1": "I agree",
+			"language2": "我同意",
+			"language3": "Đồng ý ",
+			"languageTest": "我同意"
+		},
+		"98": {
+			"id": 98,
+			"language1": "Privacy Policy",
+			"language2": "隐私政策",
+			"language3": "Chính sách bảo mật",
+			"languageTest": "隐私政策"
+		},
+		"99": {
+			"id": 99,
+			"language1": "And",
+			"language2": "和",
+			"language3": " và ",
+			"languageTest": "和"
+		},
+		"100": {
+			"id": 100,
+			"language1": "Service Agreement",
+			"language2": "服务协议",
+			"language3": "Thỏa thuận dịch vụ",
+			"languageTest": "服务协议"
+		},
+		"101": {
+			"id": 101,
+			"language1": "Register",
+			"language2": "注册",
+			"language3": "Đăng ký",
+			"languageTest": "注册"
+		},
+		"102": {
+			"id": 102,
+			"language1": "Log On",
+			"language2": "登录",
+			"language3": "Đăng nhập",
+			"languageTest": "登录"
+		},
+		"103": {
+			"id": 103,
+			"language1": "Register Account",
+			"language2": "注册账号",
+			"language3": "Đăng ký tài khoản",
+			"languageTest": "注册账号"
+		},
+		"104": {
+			"id": 104,
+			"language1": "Periods",
+			"language2": "期数",
+			"language3": "Phiên",
+			"languageTest": "期数"
+		},
+		"105": {
+			"id": 105,
+			"language1": "Betting Type",
+			"language2": "投注类型",
+			"language3": "Loại cược",
+			"languageTest": "投注类型"
+		},
+		"106": {
+			"id": 106,
+			"language1": "Betting Amount",
+			"language2": "投注金额",
+			"language3": "CƯỢC",
+			"languageTest": "投注金额"
+		},
+		"107": {
+			"id": 107,
+			"language1": "Lottery Results",
+			"language2": "开奖结果",
+			"language3": "KẾT QUẢ",
+			"languageTest": "开奖结果"
+		},
+		"108": {
+			"id": 108,
+			"language1": "Obtaining Amount",
+			"language2": "获得金额",
+			"language3": "THẮNG",
+			"languageTest": "获得金额"
+		},
+		"109": {
+			"id": 109,
+			"language1": "Service Fee",
+			"language2": "手续费",
+			"language3": "Tiền thưởng",
+			"languageTest": "手续费"
+		},
+		"110": {
+			"id": 110,
+			"language1": "TAI",
+			"language2": "大",
+			"language3": "TÀI",
+			"languageTest": "大"
+		},
+		"111": {
+			"id": 111,
+			"language1": "XIU",
+			"language2": "小",
+			"language3": "XỈU",
+			"languageTest": "小"
+		},
+		"112": {
+			"id": 112,
+			"language1": "Amount",
+			"language2": "金额",
+			"language3": "TIỀN",
+			"languageTest": "金额"
+		},
+		"113": {
+			"id": 113,
+			"language1": "Send",
+			"language2": "发送",
+			"language3": "GỬI",
+			"languageTest": "发送"
+		},
+		"114": {
+			"id": 114,
+			"language1": "Account information entered is incorrect. Please re-enter it",
+			"language2": "输入的账号信息有误，请重新输入",
+			"language3": "Thông tin tài khoản nhập sai, hãy nhập lại",
+			"languageTest": "输入的账号信息有误，请重新输入"
+		},
+		"115": {
+			"id": 115,
+			"language1": "Please agree to the privacy terms and user agreement",
+			"language2": "请同意隐私条款和用户协议",
+			"language3": "Hãy đồng ý với Chính Sách Bảo Mật và Thỏa Thuận Dịch Vụ",
+			"languageTest": "请同意隐私条款和用户协议"
+		},
+		"116": {
+			"id": 116,
+			"language1": "Please enter account",
+			"language2": "请输入账号",
+			"language3": "Hãy nhập tài khoản",
+			"languageTest": "请输入账号"
+		},
+		"117": {
+			"id": 117,
+			"language1": "Please enter bank password",
+			"language2": "请先输入银行密码",
+			"language3": "Hãy nhập mật khẩu két trước",
+			"languageTest": "请先输入银行密码"
+		},
+		"118": {
+			"id": 118,
+			"language1": "Cancel",
+			"language2": "取消",
+			"language3": "Hủy",
+			"languageTest": "取消"
+		},
+		"119": {
+			"id": 119,
+			"language1": "Annex:",
+			"language2": "附件:",
+			"language3": "Đính kèm: ",
+			"languageTest": "附件:"
+		},
+		"120": {
+			"id": 120,
+			"language1": "From:",
+			"language2": "发件人:",
+			"language3": "Người gửi: ",
+			"languageTest": "发件人:"
+		},
+		"121": {
+			"id": 121,
+			"language1": "Read",
+			"language2": "已读",
+			"language3": "Đã đọc",
+			"languageTest": "已读"
+		},
+		"122": {
+			"id": 122,
+			"language1": "Charge in",
+			"language2": "投入",
+			"language3": "ĐẶT",
+			"languageTest": "投入"
+		},
+		"123": {
+			"id": 123,
+			"language1": "Win/Lost",
+			"language2": "赢/输",
+			"language3": "Thắng/Thua",
+			"languageTest": "赢/输"
+		},
+		"124": {
+			"id": 124,
+			"language1": "Time",
+			"language2": "开奖时间",
+			"language3": "Thời gian mở thưởng",
+			"languageTest": "开奖时间"
+		},
+		"125": {
+			"id": 125,
+			"language1": "Tourist",
+			"language2": "游客",
+			"language3": "Chế độ khách",
+			"languageTest": "游客"
+		},
+		"126": {
+			"id": 126,
+			"language1": "Coins：",
+			"language2": "金币：",
+			"language3": "Xu: ",
+			"languageTest": "金币："
+		},
+		"127": {
+			"id": 127,
+			"language1": "Please enter password again",
+			"language2": "请再次输入密码",
+			"language3": "Hãy nhập lại mật khẩu ",
+			"languageTest": "请再次输入密码"
+		},
+		"128": {
+			"id": 128,
+			"language1": "Received",
+			"language2": "已领取",
+			"language3": "Đã nhận",
+			"languageTest": "已领取"
+		},
+		"129": {
+			"id": 129,
+			"language1": "Wishing you a pleasant game and good luck.",
+			"language2": "祝您游戏愉快，大吉大利。",
+			"language3": "Chúc bạn chơi game vui vẻ, gặp nhiều may mắn!",
+			"languageTest": "祝您游戏愉快，大吉大利。"
+		},
+		"130": {
+			"id": 130,
+			"language1": "Receive",
+			"language2": "可领",
+			"language3": "Được nhận ",
+			"languageTest": "可领"
+		},
+		"131": {
+			"id": 131,
+			"language1": "Initial password is 123456. For account security, please change the bank password as soon as possible!",
+			"language2": "初始密码为123456，为了账户安全请尽快修改银行密码！",
+			"language3": "Mật khẩu ban đầu là 123456, để bảo vệ tài khoản hãy nhanh chóng thay đổi mật khẩu nhé!",
+			"languageTest": "初始密码为123456，为了账户安全请尽快修改银行密码！"
+		},
+		"132": {
+			"id": 132,
+			"language1": "Fish&Prawn&Crab",
+			"language2": "鱼虾蟹",
+			"language3": "BẦU CUA",
+			"languageTest": "鱼虾蟹"
+		},
+		"133": {
+			"id": 133,
+			"language1": "Single&Double",
+			"language2": "单双",
+			"language3": "XÓC ĐĨA",
+			"languageTest": "单双"
+		},
+		"134": {
+			"id": 134,
+			"language1": "Mini Poker",
+			"language2": "迷你扑克",
+			"language3": "MINIPOKER",
+			"languageTest": "迷你扑克"
+		},
+		"135": {
+			"id": 135,
+			"language1": "Slot Machine",
+			"language2": "赵云",
+			"language3": "TRIỆU VÂN",
+			"languageTest": "赵云"
+		},
+		"136": {
+			"id": 136,
+			"language1": "Recharge Records",
+			"language2": "充值记录",
+			"language3": "Lịch sử nạp",
+			"languageTest": "充值记录"
+		},
+		"137": {
+			"id": 137,
+			"language1": "Withdrawal Records",
+			"language2": "提现记录",
+			"language3": "Lịch sử rút",
+			"languageTest": "提现记录"
+		},
+		"138": {
+			"id": 138,
+			"language1": "Recharge",
+			"language2": "充值",
+			"language3": "NẠP",
+			"languageTest": "充值"
+		},
+		"139": {
+			"id": 139,
+			"language1": "Withdrawal",
+			"language2": "提现",
+			"language3": "RÚT",
+			"languageTest": "提现"
+		},
+		"140": {
+			"id": 140,
+			"language1": "Record Query",
+			"language2": "记录查询",
+			"language3": "Tra soát lịch sử",
+			"languageTest": "记录查询"
+		},
+		"141": {
+			"id": 141,
+			"language1": "Withdrawable amount:",
+			"language2": "可提金额：",
+			"language3": "Số tiền có thể rút: ",
+			"languageTest": "可提金额："
+		},
+		"142": {
+			"id": 142,
+			"language1": "View withdrawal information",
+			"language2": "查看提现信息",
+			"language3": "Xem thông tin rút",
+			"languageTest": "查看提现信息"
+		},
+		"143": {
+			"id": 143,
+			"language1": "Not filled in",
+			"language2": "未填入",
+			"language3": "Chưa điền",
+			"languageTest": "未填入"
+		},
+		"144": {
+			"id": 144,
+			"language1": "Completed",
+			"language2": "已完成",
+			"language3": "Chưa hoàn thành",
+			"languageTest": "已完成"
+		},
+		"145": {
+			"id": 145,
+			"language1": "Please enter the withdrawal amount",
+			"language2": "请输入提现金额",
+			"language3": "Hãy nhập số tiền rút",
+			"languageTest": "请输入提现金额"
+		},
+		"146": {
+			"id": 146,
+			"language1": "Card number",
+			"language2": "卡号",
+			"language3": "Số thẻ",
+			"languageTest": "卡号"
+		},
+		"147": {
+			"id": 147,
+			"language1": "User Name",
+			"language2": "用户名",
+			"language3": "Tên người dùng",
+			"languageTest": "用户名"
+		},
+		"148": {
+			"id": 148,
+			"language1": "Opening Bank Name",
+			"language2": "开户行名",
+			"language3": "Tên chủ thẻ",
+			"languageTest": "开户行名"
+		},
+		"149": {
+			"id": 149,
+			"language1": "After submitting the modified information, it cannot be modified. Please submit with caution.",
+			"language2": "改信息提交后将无法修改，请谨慎提交。",
+			"language3": "Điền thông tin xong sẽ không thể sửa lại, hãy kiểm tra cẩn thận nhé",
+			"languageTest": "改信息提交后将无法修改，请谨慎提交。"
+		},
+		"150": {
+			"id": 150,
+			"language1": "You have read and agreed",
+			"language2": "您已阅读并同意",
+			"language3": "Bạn đã đọc và đồng ý",
+			"languageTest": "您已阅读并同意"
+		},
+		"151": {
+			"id": 151,
+			"language1": "User Agreement",
+			"language2": "用户协议",
+			"language3": "Thỏa thuận người dùng",
+			"languageTest": "用户协议"
+		},
+		"152": {
+			"id": 152,
+			"language1": "Privacy Agreement",
+			"language2": "隐私协议",
+			"language3": "Thỏa thuận bảo mật",
+			"languageTest": "隐私协议"
+		},
+		"153": {
+			"id": 153,
+			"language1": "Login",
+			"language2": "登  录",
+			"language3": "ĐĂNG NHẬP",
+			"languageTest": "登  录"
+		},
+		"154": {
+			"id": 154,
+			"language1": "Register",
+			"language2": "注  册",
+			"language3": "ĐĂNG KÝ",
+			"languageTest": "注  册"
+		},
+		"155": {
+			"id": 155,
+			"language1": "Tourists",
+			"language2": "游  客",
+			"language3": "KHÁCH",
+			"languageTest": "游  客"
+		},
+		"156": {
+			"id": 156,
+			"language1": "Personal Bank",
+			"language2": "个人银行",
+			"language3": "CHUYỂN KHOẢN",
+			"languageTest": "个人银行"
+		},
+		"157": {
+			"id": 157,
+			"language1": "Scan QR code",
+			"language2": "扫码",
+			"language3": "QUÉT QR",
+			"languageTest": "扫码"
+		},
+		"158": {
+			"id": 158,
+			"language1": "Test",
+			"language2": "测试",
+			"language3": "Test",
+			"languageTest": "测试"
+		},
+		"159": {
+			"id": 159,
+			"language1": "Custom",
+			"language2": "自定义",
+			"language3": "Tùy chỉnh",
+			"languageTest": "自定义"
+		},
+		"160": {
+			"id": 160,
+			"language1": "Withdrawal Successful",
+			"language2": "提现成功",
+			"language3": "Rút thành công",
+			"languageTest": "提现成功"
+		},
+		"161": {
+			"id": 161,
+			"language1": "Google",
+			"language2": "谷歌",
+			"language3": "Google",
+			"languageTest": "谷歌"
+		},
+		"162": {
+			"id": 162,
+			"language1": "Default password 123456",
+			"language2": "默认密码123456",
+			"language3": "Mật khẩu mặc định 123456",
+			"languageTest": "默认密码123456"
+		},
+		"163": {
+			"id": 163,
+			"language1": "Mermaid Harbor",
+			"language2": "人鱼港湾",
+			"language3": "Cảng Tiên Cá",
+			"languageTest": "人鱼港湾"
+		},
+		"164": {
+			"id": 164,
+			"language1": "Through",
+			"language2": "通过",
+			"language3": "Thông qua",
+			"languageTest": "通过"
+		},
+		"165": {
+			"id": 165,
+			"language1": "Obtain",
+			"language2": "获得",
+			"language3": "Nhận",
+			"languageTest": "获得"
+		},
+		"166": {
+			"id": 166,
+			"language1": "Processing",
+			"language2": "正在处理",
+			"language3": "Đang xử lí",
+			"languageTest": "正在处理"
+		},
+		"167": {
+			"id": 167,
+			"language1": "Successed",
+			"language2": "成功",
+			"language3": "Thành công",
+			"languageTest": "成功"
+		},
+		"168": {
+			"id": 168,
+			"language1": "Pending",
+			"language2": "审核中",
+			"language3": "Đang xét duyệt",
+			"languageTest": "审核中"
+		},
+		"169": {
+			"id": 169,
+			"language1": "Failed",
+			"language2": "失败",
+			"language3": "Đang mở thưởng",
+			"languageTest": "失败"
+		},
+		"170": {
+			"id": 170,
+			"language1": "Order number:",
+			"language2": "订单号:",
+			"language3": "Mã đơn: ",
+			"languageTest": "订单号:"
+		},
+		"171": {
+			"id": 171,
+			"language1": "Deducting gold coins",
+			"language2": "扣除金币",
+			"language3": "Trừ Xu",
+			"languageTest": "扣除金币"
+		},
+		"172": {
+			"id": 172,
+			"language1": "Extract",
+			"language2": "提取",
+			"language3": "Nhận",
+			"languageTest": "提取"
+		},
+		"173": {
+			"id": 173,
+			"language1": "Click too frequently",
+			"language2": "您点击太频繁了",
+			"language3": "Bạn ấn quá nhiều lần",
+			"languageTest": "您点击太频繁了"
+		},
+		"174": {
+			"id": 174,
+			"language1": "Clear Record",
+			"language2": "清除记录",
+			"language3": "Xóa lịch sử",
+			"languageTest": "清除记录"
+		},
+		"175": {
+			"id": 175,
+			"language1": "deposit",
+			"language2": "存入",
+			"language3": "Gửi",
+			"languageTest": "存入"
+		},
+		"176": {
+			"id": 176,
+			"language1": "take out",
+			"language2": "取出",
+			"language3": "Rút",
+			"languageTest": "取出"
+		},
+		"177": {
+			"id": 177,
+			"language1": "CUSTOMER SERVICE",
+			"language2": "联系客服",
+			"language3": "Liên hệ CSKH",
+			"languageTest": "联系客服"
+		},
+		"178": {
+			"id": 178,
+			"language1": "Please enter an account with at least six digits",
+			"language2": "请输入至少6位数的账号",
+			"language3": "Hãy nhập tài khoản ít nhất 6 ký tự",
+			"languageTest": "请输入至少6位数的账号"
+		},
+		"179": {
+			"id": 179,
+			"language1": "Please enter password!",
+			"language2": "请输入密码!",
+			"language3": "Hãy nhập mật khẩu!",
+			"languageTest": "请输入密码!"
+		},
+		"180": {
+			"id": 180,
+			"language1": "Account abnormality, please log in again.",
+			"language2": "账号异常，请重新登陆",
+			"language3": "Tài khoản có lỗi, hãy đăng nhập lại",
+			"languageTest": "账号异常，请重新登陆"
+		},
+		"181": {
+			"id": 181,
+			"language1": "One Pair J or more",
+			"language2": "对子",
+			"language3": "Đôi",
+			"languageTest": "对子"
+		},
+		"182": {
+			"id": 182,
+			"language1": "Two Pair",
+			"language2": "两对",
+			"language3": "Hai đôi J trở lên",
+			"languageTest": "两对"
+		},
+		"183": {
+			"id": 183,
+			"language1": "Three-of-a-Kind",
+			"language2": "三条",
+			"language3": "Sám",
+			"languageTest": "三条"
+		},
+		"184": {
+			"id": 184,
+			"language1": "Straight",
+			"language2": "顺子",
+			"language3": "Sảnh",
+			"languageTest": "顺子"
+		},
+		"185": {
+			"id": 185,
+			"language1": "Flush",
+			"language2": "同花",
+			"language3": "Thùng",
+			"languageTest": "同花"
+		},
+		"186": {
+			"id": 186,
+			"language1": "Full House",
+			"language2": "葫芦",
+			"language3": "Cù lũ",
+			"languageTest": "葫芦"
+		},
+		"187": {
+			"id": 187,
+			"language1": "Four-of-a-Kind",
+			"language2": "四条",
+			"language3": "Tứ quý",
+			"languageTest": "四条"
+		},
+		"188": {
+			"id": 188,
+			"language1": "Straight Flush",
+			"language2": "同花顺",
+			"language3": "Thùng Phá Sảnh",
+			"languageTest": "同花顺"
+		},
+		"189": {
+			"id": 189,
+			"language1": "Royal Flush",
+			"language2": "皇家同花顺",
+			"language3": "Thùng Phá Sảnh J",
+			"languageTest": "皇家同花顺"
+		},
+		"190": {
+			"id": 190,
+			"language1": "Introduce",
+			"language2": "规则说明",
+			"language3": "Hướng dẫn",
+			"languageTest": "规则说明"
+		},
+		"191": {
+			"id": 191,
+			"language1": "Game Record",
+			"language2": "游戏记录",
+			"language3": "Lịch sử game",
+			"languageTest": "游戏记录"
+		},
+		"192": {
+			"id": 192,
+			"language1": "Trend",
+			"language2": "路子",
+			"language3": "Soi cầu",
+			"languageTest": "路子"
+		},
+		"193": {
+			"id": 193,
+			"language1": "List",
+			"language2": "排行榜",
+			"language3": "BXH",
+			"languageTest": "排行榜"
+		},
+		"194": {
+			"id": 194,
+			"language1": "Winner",
+			"language2": "总赢家",
+			"language3": "Người thắng cuộc",
+			"languageTest": "总赢家"
+		},
+		"195": {
+			"id": 195,
+			"language1": "Thắng",
+			"language2": "彩金",
+			"language3": "Thắng",
+			"languageTest": "彩金"
+		},
+		"196": {
+			"id": 196,
+			"language1": "bet",
+			"language2": "投注",
+			"language3": "Cược",
+			"languageTest": "投注"
+		},
+		"197": {
+			"id": 197,
+			"language1": "Ranking",
+			"language2": "排行",
+			"language3": "Xếp hạng",
+			"languageTest": "排行"
+		},
+		"198": {
+			"id": 198,
+			"language1": "EVEN",
+			"language2": "偶数",
+			"language3": "CHẴN",
+			"languageTest": "偶数"
+		},
+		"199": {
+			"id": 199,
+			"language1": "ODD",
+			"language2": "奇数",
+			"language3": "LẺ",
+			"languageTest": "奇数"
+		},
+		"200": {
+			"id": 200,
+			"language1": "Crab",
+			"language2": "蟹",
+			"language3": "Cua",
+			"languageTest": "蟹"
+		},
+		"201": {
+			"id": 201,
+			"language1": "Fish",
+			"language2": "鱼",
+			"language3": "Cá",
+			"languageTest": "鱼"
+		},
+		"202": {
+			"id": 202,
+			"language1": "Shrimp",
+			"language2": "虾",
+			"language3": "Tôm",
+			"languageTest": "虾"
+		},
+		"203": {
+			"id": 203,
+			"language1": "Chicken",
+			"language2": "鸡",
+			"language3": "Gà",
+			"languageTest": "鸡"
+		},
+		"204": {
+			"id": 204,
+			"language1": "Deer",
+			"language2": "鹿",
+			"language3": "Hươu",
+			"languageTest": "鹿"
+		},
+		"205": {
+			"id": 205,
+			"language1": "Bonus Records",
+			"language2": "彩金记录",
+			"language3": "Lịch sử bonus",
+			"languageTest": "彩金记录"
+		},
+		"206": {
+			"id": 206,
+			"language1": "Awardee",
+			"language2": "获奖者",
+			"language3": "Người nhận thưởng",
+			"languageTest": "获奖者"
+		},
+		"207": {
+			"id": 207,
+			"language1": "BLACK",
+			"language2": "黑",
+			"language3": "ĐEN",
+			"languageTest": "黑"
+		},
+		"208": {
+			"id": 208,
+			"language1": "RED",
+			"language2": "红",
+			"language3": "ĐỎ",
+			"languageTest": "红"
+		},
+		"209": {
+			"id": 209,
+			"language1": "DRAGON",
+			"language2": "龙",
+			"language3": "LONG",
+			"languageTest": "龙"
+		},
+		"210": {
+			"id": 210,
+			"language1": "TIGER",
+			"language2": "虎",
+			"language3": "HỔ",
+			"languageTest": "虎"
+		},
+		"211": {
+			"id": 211,
+			"language1": "TIE",
+			"language2": "相等",
+			"language3": "HÒA",
+			"languageTest": "相等"
+		},
+		"212": {
+			"id": 212,
+			"language1": "PLAYER ID:",
+			"language2": "玩家ID:",
+			"language3": "ID người chơi:",
+			"languageTest": "玩家ID:"
+		},
+		"213": {
+			"id": 213,
+			"language1": "BET:",
+			"language2": "赌注:",
+			"language3": "CƯỢC:",
+			"languageTest": "赌注:"
+		},
+		"214": {
+			"id": 214,
+			"language1": "Player List",
+			"language2": "玩家列表",
+			"language3": "D.sách người chơi",
+			"languageTest": "玩家列表"
+		},
+		"215": {
+			"id": 215,
+			"language1": "Betting amount",
+			"language2": "下注金额",
+			"language3": "Tiền cược",
+			"languageTest": "下注金额"
+		},
+		"216": {
+			"id": 216,
+			"language1": "Auto Fast",
+			"language2": "自动-快",
+			"language3": "Auto-Nhanh",
+			"languageTest": "自动-快"
+		},
+		"217": {
+			"id": 217,
+			"language1": "Auto",
+			"language2": "自动",
+			"language3": "Auto",
+			"languageTest": "自动"
+		},
+		"218": {
+			"id": 218,
+			"language1": "Insufficient coins",
+			"language2": "金币不足",
+			"language3": "Insufficient coins",
+			"languageTest": "金币不足"
+		},
+		"219": {
+			"id": 219,
+			"language1": "Failed to obtain payment address",
+			"language2": "获取支付地址失败",
+			"language3": "Không lấy được địa chỉ thanh toán",
+			"languageTest": "获取支付地址失败"
+		},
+		"220": {
+			"id": 220,
+			"language1": "Please enter account(6~14 Letters)",
+			"language2": "请输入账号(6~14字符)",
+			"language3": "Hãy nhập tài khoản (6-14 ký tự)",
+			"languageTest": "请输入账号(6~14字符)"
+		},
+		"221": {
+			"id": 221,
+			"language1": "Please enter password(6~14 Letters)",
+			"language2": "请输入密码(6~14字符)",
+			"language3": "Hãy nhập mật khẩu (6-14 ký tự)",
+			"languageTest": "请输入密码(6~14字符)"
+		},
+		"222": {
+			"id": 222,
+			"language1": "Please enter password again",
+			"language2": "请再次输入密码",
+			"language3": "Hãy nhập lại mật khẩu",
+			"languageTest": "请再次输入密码"
+		},
+		"223": {
+			"id": 223,
+			"language1": "Please enter a phone number with 9 or more digits",
+			"language2": "请输入至少9位的手机号",
+			"language3": "Hãy nhập số điện thoại tối thiểu 9 chữ số",
+			"languageTest": "请输入至少9位的手机号"
+		},
+		"224": {
+			"id": 224,
+			"language1": "Please enter a phone number within 10 digits",
+			"language2": "请输入至多10位的手机号",
+			"language3": "Hãy nhập số điện thoại tối đa 10 chữ số",
+			"languageTest": "请输入至多10位的手机号"
+		},
+		"225": {
+			"id": 225,
+			"language1": "Min withdrawal amount",
+			"language2": "最低提现额度",
+			"language3": "Mức rút thấp nhất",
+			"languageTest": "最低提现额度"
+		},
+		"226": {
+			"id": 226,
+			"language1": "Verification code can't be empty",
+			"language2": "验证码不能为空",
+			"language3": "Mã xác thực không được để trống",
+			"languageTest": "验证码不能为空"
+		},
+		"227": {
+			"id": 227,
+			"language1": "obtain",
+			"language2": "获得",
+			"language3": "Nhận",
+			"languageTest": "获得"
+		},
+		"228": {
+			"id": 228,
+			"language1": "Lịch sử",
+			"language2": "投注记录",
+			"language3": "Lịch sử",
+			"languageTest": "投注记录"
+		},
+		"229": {
+			"id": 229,
+			"language1": "Mức rút thấp nhất：",
+			"language2": "最低提现金额：",
+			"language3": "Mức rút thấp nhất：",
+			"languageTest": "最低提现金额："
+		},
+		"230": {
+			"id": 230,
+			"language1": "Hãy nhập số điện thoại tối đa 10 chữ số",
+			"language2": "请输入10位以内手机号码",
+			"language3": "Hãy nhập số điện thoại tối đa 10 chữ số",
+			"languageTest": "请输入10位以内手机号码"
+		},
+		"231": {
+			"id": 231,
+			"language1": "winner",
+			"language2": "获奖人",
+			"language3": "Đạt giải",
+			"languageTest": "获奖人"
+		},
+		"232": {
+			"id": 232,
+			"language1": "Nạp tiền thành công",
+			"language2": "充值成功",
+			"language3": "Nạp tiền thành công",
+			"languageTest": "充值成功"
+		},
+		"233": {
+			"id": 233,
+			"language1": "request timeout",
+			"language2": "请求超时",
+			"language3": "Thời gian chờ yêu cầu",
+			"languageTest": "请求超时"
+		},
+		"234": {
+			"id": 234,
+			"language1": "Failed to retrieve configuration, please restart the game.",
+			"language2": "拉取配置失败，请重启游戏。",
+			"language3": "Cấu hình kéo không thành công, vui lòng khởi động lại trò chơi.",
+			"languageTest": "拉取配置失败，请重启游戏。"
+		},
+		"235": {
+			"id": 235,
+			"language1": "The name must be set to be consistent with the bank card. The name cannot be changed after it is set.",
+			"language2": "要设定名字跟银行卡一致，设定后不能更改！请小心设定",
+			"language3": "Tên tài khoản cần khớp với thẻ ngân hàng, cài xong không thể đổi！",
+			"languageTest": "要设定名字跟银行卡一致，设定后不能更改！请小心设定"
+		},
+		"236": {
+			"id": 236,
+			"language1": "The name must be separated by spaces",
+			"language2": "名字必须用空格隔开",
+			"language3": "Tên cần có dấu cách",
+			"languageTest": "名字必须用空格隔开"
+		},
+		"237": {
+			"id": 237,
+			"language1": "Please select a bank",
+			"language2": "请选择银行",
+			"language3": "Hãy chọn ngân hàng",
+			"languageTest": "请选择银行"
+		},
+		"238": {
+			"id": 238,
+			"language1": "Please enter a valid bank card number",
+			"language2": "请填写正确的银行卡号",
+			"language3": "Hãy điền số tài khoản chính xác",
+			"languageTest": "请填写正确的银行卡号"
+		},
+		"239": {
+			"id": 239,
+			"language1": "Please select your chips",
+			"language2": "请选择筹码",
+			"language3": "Hãy chọn chip",
+			"languageTest": "请选择筹码"
+		},
+		"240": {
+			"id": 240,
+			"language1": "Super speed",
+			"language2": "自动快",
+			"language3": "Siêu Tốc",
+			"languageTest": "自动快"
+		},
+		"241": {
+			"id": 241,
+			"language1": "Bank card binding successful",
+			"language2": "银行卡绑定成功",
+			"language3": "Cài thẻ ngân hàng thành công",
+			"languageTest": "银行卡绑定成功"
+		},
+		"242": {
+			"id": 242,
+			"language1": "Please select recharge amount",
+			"language2": "请选择充值额度",
+			"language3": "Hãy chọn mức nạp",
+			"languageTest": "请选择充值额度"
+		},
+		"243": {
+			"id": 243,
+			"language1": "Account logged in elsewhere",
+			"language2": "账号在其他地方登录",
+			"language3": "Tài khoản đăng nhập ở nơi khác",
+			"languageTest": "账号在其他地方登录"
+		},
+		"244": {
+			"id": 244,
+			"language1": "Skill releasing, no room changes allowed",
+			"language2": "技能释放中,禁止退出房间",
+			"language3": "Đang dùng kỹ năng, không thể đổi phòng",
+			"languageTest": "技能释放中,禁止退出房间"
+		},
+		"245": {
+			"id": 245,
+			"language1": "Skill releasing, no shooting allowed",
+			"language2": "技能释放中，禁止射击",
+			"language3": "Đang dùng kỹ năng, không thể bắn",
+			"languageTest": "技能释放中，禁止射击"
+		},
+		"246": {
+			"id": 246,
+			"language1": "The game is in progress, you cannot leave the room",
+			"language2": "游戏正在进行中不能退房",
+			"language3": "Game đang chạy, không thể rời phòng!",
+			"languageTest": "游戏正在进行中不能退房"
+		}
+		
+		
+	}
+}

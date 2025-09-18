@@ -1,0 +1,237 @@
+
+fish_100344_attack.png
+size: 1002,596
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a
+  rotate: false
+  xy: 2, 287
+  size: 939, 307
+  orig: 939, 307
+  offset: 0, 0
+  index: -1
+b
+  rotate: true
+  xy: 943, 192
+  size: 25, 50
+  orig: 25, 50
+  offset: 0, 0
+  index: -1
+c
+  rotate: false
+  xy: 639, 34
+  size: 25, 50
+  orig: 25, 50
+  offset: 0, 0
+  index: -1
+d
+  rotate: false
+  xy: 682, 125
+  size: 31, 50
+  orig: 31, 50
+  offset: 0, 0
+  index: -1
+e
+  rotate: false
+  xy: 947, 140
+  size: 31, 50
+  orig: 31, 50
+  offset: 0, 0
+  index: -1
+effect1_1
+  rotate: true
+  xy: 943, 219
+  size: 60, 57
+  orig: 113, 130
+  offset: 19, 9
+  index: -1
+effect1_10
+  rotate: false
+  xy: 581, 86
+  size: 99, 89
+  orig: 113, 130
+  offset: 5, 28
+  index: -1
+effect1_11
+  rotate: false
+  xy: 245, 76
+  size: 96, 88
+  orig: 113, 130
+  offset: 8, 34
+  index: -1
+effect1_12
+  rotate: false
+  xy: 122, 2
+  size: 94, 72
+  orig: 113, 130
+  offset: 9, 49
+  index: -1
+effect1_13
+  rotate: true
+  xy: 943, 366
+  size: 91, 57
+  orig: 113, 130
+  offset: 12, 56
+  index: -1
+effect1_14
+  rotate: true
+  xy: 943, 281
+  size: 83, 52
+  orig: 113, 130
+  offset: 15, 64
+  index: -1
+effect1_15
+  rotate: true
+  xy: 218, 2
+  size: 72, 47
+  orig: 113, 130
+  offset: 19, 70
+  index: -1
+effect1_2
+  rotate: false
+  xy: 267, 7
+  size: 69, 67
+  orig: 113, 130
+  offset: 12, 7
+  index: -1
+effect1_3
+  rotate: false
+  xy: 563, 3
+  size: 74, 78
+  orig: 113, 130
+  offset: 10, 8
+  index: -1
+effect1_4
+  rotate: true
+  xy: 475, 3
+  size: 78, 86
+  orig: 113, 130
+  offset: 8, 7
+  index: -1
+effect1_5
+  rotate: false
+  xy: 870, 8
+  size: 84, 91
+  orig: 113, 130
+  offset: 8, 6
+  index: -1
+effect1_6
+  rotate: true
+  xy: 682, 21
+  size: 88, 92
+  orig: 113, 130
+  offset: 8, 9
+  index: -1
+effect1_7
+  rotate: false
+  xy: 849, 192
+  size: 92, 93
+  orig: 113, 130
+  offset: 7, 10
+  index: -1
+effect1_8
+  rotate: false
+  xy: 776, 10
+  size: 92, 89
+  orig: 113, 130
+  offset: 8, 16
+  index: -1
+effect1_9
+  rotate: false
+  xy: 848, 101
+  size: 97, 89
+  orig: 113, 130
+  offset: 6, 21
+  index: -1
+f
+  rotate: false
+  xy: 943, 459
+  size: 52, 135
+  orig: 53, 135
+  offset: 0, 0
+  index: -1
+fire_1
+  rotate: true
+  xy: 604, 177
+  size: 108, 116
+  orig: 129, 152
+  offset: 12, 3
+  index: -1
+fire_11
+  rotate: true
+  xy: 484, 178
+  size: 107, 118
+  orig: 129, 152
+  offset: 2, 13
+  index: -1
+fire_13
+  rotate: true
+  xy: 359, 178
+  size: 107, 123
+  orig: 129, 152
+  offset: 3, 18
+  index: -1
+fire_15
+  rotate: true
+  xy: 722, 111
+  size: 79, 124
+  orig: 129, 152
+  offset: 18, 13
+  index: -1
+fire_17
+  rotate: true
+  xy: 125, 76
+  size: 86, 117
+  orig: 129, 152
+  offset: 17, 9
+  index: -1
+fire_19
+  rotate: true
+  xy: 722, 192
+  size: 93, 125
+  orig: 129, 152
+  offset: 13, 7
+  index: -1
+fire_21
+  rotate: true
+  xy: 475, 83
+  size: 93, 104
+  orig: 129, 152
+  offset: 18, 6
+  index: -1
+fire_23
+  rotate: true
+  xy: 359, 75
+  size: 101, 114
+  orig: 129, 152
+  offset: 14, 4
+  index: -1
+fire_3
+  rotate: false
+  xy: 245, 166
+  size: 112, 119
+  orig: 129, 152
+  offset: 10, 5
+  index: -1
+fire_5
+  rotate: false
+  xy: 125, 164
+  size: 118, 121
+  orig: 129, 152
+  offset: 7, 7
+  index: -1
+fire_7
+  rotate: false
+  xy: 2, 21
+  size: 118, 128
+  orig: 129, 152
+  offset: 7, 9
+  index: -1
+fire_9
+  rotate: false
+  xy: 2, 151
+  size: 121, 134
+  orig: 129, 152
+  offset: 5, 12
+  index: -1

@@ -1,0 +1,42 @@
+{
+"skeleton": { "hash": "wTq7qzIZjkl4mBfawc1CvVusjKs", "spine": "3.3.07", "width": 0, "height": 0, "images": "" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "骨骼", "parent": "root" }
+],
+"slots": [
+	{ "name": "3/caiquanchoujiang/g", "bone": "root", "attachment": "3/caiquanchoujiang/g" },
+	{ "name": "3/caiquanchoujiang/g2", "bone": "root", "attachment": "3/caiquanchoujiang/g", "blend": "additive" },
+	{ "name": "3/caiquanchoujiang/bj", "bone": "root", "attachment": "3/caiquanchoujiang/bj" },
+	{ "name": "3/caiquanchoujiang/bt", "bone": "root", "attachment": "3/caiquanchoujiang/bt" }
+],
+"skins": {
+	"default": {
+		"3/caiquanchoujiang/bj": {
+			"3/caiquanchoujiang/bj": { "width": 211, "height": 87 }
+		},
+		"3/caiquanchoujiang/bt": {
+			"3/caiquanchoujiang/bt": { "y": 49, "width": 189, "height": 47 }
+		},
+		"3/caiquanchoujiang/g": {
+			"3/caiquanchoujiang/g": { "width": 231, "height": 107 }
+		},
+		"3/caiquanchoujiang/g2": {
+			"3/caiquanchoujiang/g": { "width": 231, "height": 107 }
+		}
+	}
+},
+"animations": {
+	"animation": {
+		"slots": {
+			"3/caiquanchoujiang/g2": {
+				"color": [
+					{ "time": 0, "color": "ffffff00" },
+					{ "time": 0.5, "color": "ffffffff" },
+					{ "time": 1, "color": "ffffff00" }
+				]
+			}
+		}
+	}
+}
+}

@@ -1,0 +1,69 @@
+
+start.png
+size: 592,592
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+start_BlackHard
+  rotate: false
+  xy: 0, 256
+  size: 241, 232
+  orig: 243, 235
+  offset: 1, 1
+  index: -1
+start_color
+  rotate: false
+  xy: 0, 490
+  size: 456, 101
+  orig: 462, 103
+  offset: 3, 1
+  index: -1
+start_flowe2
+  rotate: false
+  xy: 404, 72
+  size: 108, 141
+  orig: 110, 141
+  offset: 1, 0
+  index: -1
+start_gunl
+  rotate: true
+  xy: 458, 479
+  size: 112, 124
+  orig: 114, 126
+  offset: 1, 1
+  index: -1
+start_l1
+  rotate: false
+  xy: 0, 51
+  size: 217, 203
+  orig: 223, 205
+  offset: 3, 2
+  index: -1
+start_l2
+  rotate: false
+  xy: 219, 67
+  size: 183, 187
+  orig: 187, 191
+  offset: 2, 2
+  index: -1
+start_l3
+  rotate: false
+  xy: 243, 280
+  size: 203, 208
+  orig: 208, 209
+  offset: 0, 0
+  index: -1
+start_l4
+  rotate: false
+  xy: 514, 136
+  size: 77, 77
+  orig: 80, 80
+  offset: 1, 1
+  index: -1
+start_start
+  rotate: true
+  xy: 448, 215
+  size: 262, 107
+  orig: 264, 109
+  offset: 1, 1
+  index: -1

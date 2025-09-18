@@ -1,0 +1,139 @@
+
+effect_ui_jinbi.png
+size: 1024,64
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+jinbi1
+  rotate: false
+  xy: 56, 16
+  size: 48, 46
+  orig: 50, 50
+  offset: 1, 2
+  index: -1
+jinbi10
+  rotate: true
+  xy: 734, 2
+  size: 29, 47
+  orig: 50, 50
+  offset: 8, 1
+  index: -1
+jinbi11
+  rotate: true
+  xy: 636, 21
+  size: 9, 47
+  orig: 50, 50
+  offset: 21, 1
+  index: -1
+jinbi12
+  rotate: true
+  xy: 685, 32
+  size: 30, 47
+  orig: 50, 50
+  offset: 12, 1
+  index: -1
+jinbi13
+  rotate: true
+  xy: 305, 18
+  size: 44, 47
+  orig: 50, 50
+  offset: 4, 1
+  index: -1
+jinbi14
+  rotate: false
+  xy: 206, 16
+  size: 48, 46
+  orig: 50, 50
+  offset: 1, 2
+  index: -1
+jinbi2
+  rotate: false
+  xy: 106, 16
+  size: 48, 46
+  orig: 50, 50
+  offset: 1, 2
+  index: -1
+jinbi3
+  rotate: true
+  xy: 354, 19
+  size: 43, 47
+  orig: 50, 50
+  offset: 2, 1
+  index: -1
+jinbi4
+  rotate: true
+  xy: 734, 33
+  size: 29, 47
+  orig: 50, 50
+  offset: 8, 1
+  index: -1
+jinbi5
+  rotate: false
+  xy: 783, 15
+  size: 9, 47
+  orig: 50, 50
+  offset: 21, 1
+  index: -1
+jinbi6
+  rotate: true
+  xy: 636, 32
+  size: 30, 47
+  orig: 50, 50
+  offset: 12, 1
+  index: -1
+jinbi7
+  rotate: true
+  xy: 256, 18
+  size: 44, 47
+  orig: 50, 50
+  offset: 4, 1
+  index: -1
+jinbi8
+  rotate: false
+  xy: 156, 16
+  size: 48, 46
+  orig: 50, 50
+  offset: 1, 2
+  index: -1
+jinbi9
+  rotate: true
+  xy: 403, 19
+  size: 43, 47
+  orig: 50, 50
+  offset: 2, 1
+  index: -1
+lizi
+  rotate: false
+  xy: 452, 18
+  size: 44, 44
+  orig: 64, 64
+  offset: 10, 10
+  index: -1
+lizi1
+  rotate: false
+  xy: 498, 18
+  size: 44, 44
+  orig: 64, 64
+  offset: 10, 10
+  index: -1
+lizi2
+  rotate: false
+  xy: 544, 18
+  size: 44, 44
+  orig: 64, 64
+  offset: 10, 10
+  index: -1
+lizi4
+  rotate: false
+  xy: 590, 18
+  size: 44, 44
+  orig: 64, 64
+  offset: 10, 10
+  index: -1
+xing1
+  rotate: false
+  xy: 2, 8
+  size: 52, 54
+  orig: 52, 54
+  offset: 0, 0
+  index: -1

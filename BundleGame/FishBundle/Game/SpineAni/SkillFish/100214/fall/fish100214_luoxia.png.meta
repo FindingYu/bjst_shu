@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "9db12b94-7523-4467-b6d5-0ae17bcb4f9f",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 995,
+  "height": 590,
+  "platformSettings": {},
+  "subMetas": {
+    "fish100214_luoxia": {
+      "ver": "1.0.4",
+      "uuid": "ae860002-e7da-4f28-b8b9-904ea2f78abd",
+      "rawTextureUuid": "9db12b94-7523-4467-b6d5-0ae17bcb4f9f",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 2,
+      "trimY": 2,
+      "width": 991,
+      "height": 586,
+      "rawWidth": 995,
+      "rawHeight": 590,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

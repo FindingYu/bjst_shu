@@ -1,0 +1,67 @@
+{
+"skeleton": { "hash": "amlvzD1dfgevsNqd2lxJAUy/cUE", "spine": "3.6.53", "width": 0, "height": 0 },
+"bones": [
+	{ "name": "root" },
+	{ "name": "jue", "parent": "root", "x": -309.64, "y": -1.6 },
+	{ "name": "zi2", "parent": "root", "x": 250.86, "y": -115.26 },
+	{ "name": "maozi", "parent": "zi2", "x": 306.14, "y": -0.74 },
+	{ "name": "zi", "parent": "root", "x": 192.34, "y": 24.57 }
+],
+"slots": [
+	{ "name": "dasheng", "bone": "jue", "attachment": "boss_laixi/ShenhaijuE/refer" },
+	{ "name": "text", "bone": "zi", "attachment": "boss_laixi/ShenhaijuE/text" },
+	{ "name": "Text 1", "bone": "zi2", "attachment": "boss_laixi/ShenhaijuE/Text (1)" },
+	{ "name": "hat", "bone": "maozi", "attachment": "boss_laixi/ShenhaijuE/hat" }
+],
+"skins": {
+	"default": {
+		"Text 1": {
+			"boss_laixi/ShenhaijuE/Text (1)": { "width": 465, "height": 62 }
+		},
+		"dasheng": {
+			"boss_laixi/ShenhaijuE/refer": { "width": 771, "height": 495 }
+		},
+		"hat": {
+			"boss_laixi/ShenhaijuE/hat": { "width": 112, "height": 112 }
+		},
+		"text": {
+			"boss_laixi/ShenhaijuE/text": { "width": 663, "height": 143 }
+		}
+	}
+},
+"events": {
+	"shuzi": {}
+},
+"animations": {
+	"animation": {
+		"bones": {
+			"zi2": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.1667, "x": 0, "y": 0 },
+					{ "time": 0.3333, "x": 1.5, "y": 1.5 },
+					{ "time": 0.4333, "x": 1, "y": 1 }
+				]
+			},
+			"jue": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.1667, "x": 1.5, "y": 1.5 },
+					{ "time": 0.2667, "x": 1, "y": 1 }
+				]
+			},
+			"zi": {
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.2333, "x": 0, "y": 0 },
+					{ "time": 0.4, "x": 1.2, "y": 1.2 },
+					{ "time": 0.5, "x": 1, "y": 1 }
+				]
+			}
+		},
+		"events": [
+			{ "time": 0.3333, "name": "shuzi" }
+		]
+	}
+}
+}

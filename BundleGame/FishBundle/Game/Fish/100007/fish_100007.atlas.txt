@@ -1,0 +1,48 @@
+
+fish_100007.png
+size: 385,125
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a
+  rotate: false
+  xy: 291, 2
+  size: 24, 13
+  orig: 24, 13
+  offset: 0, 0
+  index: -1
+c
+  rotate: true
+  xy: 348, 42
+  size: 81, 35
+  orig: 81, 35
+  offset: 0, 0
+  index: -1
+d
+  rotate: false
+  xy: 348, 18
+  size: 28, 22
+  orig: 28, 22
+  offset: 0, 0
+  index: -1
+e
+  rotate: true
+  xy: 291, 17
+  size: 106, 55
+  orig: 106, 55
+  offset: 0, 0
+  index: -1
+glow_deng
+  rotate: false
+  xy: 150, 8
+  size: 139, 115
+  orig: 141, 141
+  offset: 1, 13
+  index: -1
+ice
+  rotate: false
+  xy: 2, 7
+  size: 146, 116
+  orig: 146, 116
+  offset: 0, 0
+  index: -1

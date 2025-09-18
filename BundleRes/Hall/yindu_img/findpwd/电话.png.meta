@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "55bcae76-7d20-4035-8a0b-a206fe3d732f",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 143,
+  "height": 51,
+  "platformSettings": {},
+  "subMetas": {
+    "电话": {
+      "ver": "1.0.4",
+      "uuid": "24976685-3d9e-497a-960c-af4d2ae556b8",
+      "rawTextureUuid": "55bcae76-7d20-4035-8a0b-a206fe3d732f",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -0.5,
+      "offsetY": -1,
+      "trimX": 1,
+      "trimY": 2,
+      "width": 140,
+      "height": 49,
+      "rawWidth": 143,
+      "rawHeight": 51,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

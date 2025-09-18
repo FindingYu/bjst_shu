@@ -1,0 +1,146 @@
+
+gun_202105.png
+size: 949,815
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a
+  rotate: true
+  xy: 2, 37
+  size: 368, 73
+  orig: 368, 73
+  offset: 0, 0
+  index: -1
+c
+  rotate: true
+  xy: 869, 213
+  size: 120, 74
+  orig: 120, 74
+  offset: 0, 0
+  index: -1
+cb_1
+  rotate: false
+  xy: 77, 2
+  size: 203, 197
+  orig: 205, 205
+  offset: 2, 8
+  index: -1
+cb_11
+  rotate: true
+  xy: 152, 609
+  size: 204, 195
+  orig: 205, 205
+  offset: 1, 10
+  index: -1
+cb_13
+  rotate: true
+  xy: 349, 609
+  size: 204, 195
+  orig: 205, 205
+  offset: 1, 10
+  index: -1
+cb_15
+  rotate: false
+  xy: 743, 619
+  size: 204, 194
+  orig: 205, 205
+  offset: 1, 11
+  index: -1
+cb_17
+  rotate: false
+  xy: 743, 423
+  size: 204, 194
+  orig: 205, 205
+  offset: 1, 11
+  index: -1
+cb_19
+  rotate: true
+  xy: 692, 8
+  size: 203, 194
+  orig: 205, 205
+  offset: 2, 11
+  index: -1
+cb_21
+  rotate: true
+  xy: 275, 204
+  size: 204, 195
+  orig: 205, 205
+  offset: 1, 10
+  index: -1
+cb_23
+  rotate: true
+  xy: 546, 609
+  size: 204, 195
+  orig: 205, 205
+  offset: 1, 10
+  index: -1
+cb_25
+  rotate: true
+  xy: 77, 201
+  size: 204, 196
+  orig: 205, 205
+  offset: 1, 9
+  index: -1
+cb_27
+  rotate: true
+  xy: 472, 205
+  size: 203, 197
+  orig: 205, 205
+  offset: 2, 8
+  index: -1
+cb_29
+  rotate: false
+  xy: 487, 6
+  size: 203, 197
+  orig: 205, 205
+  offset: 2, 8
+  index: -1
+cb_3
+  rotate: false
+  xy: 152, 410
+  size: 203, 197
+  orig: 205, 205
+  offset: 2, 8
+  index: -1
+cb_5
+  rotate: false
+  xy: 357, 410
+  size: 203, 197
+  orig: 205, 205
+  offset: 2, 8
+  index: -1
+cb_7
+  rotate: false
+  xy: 282, 5
+  size: 203, 197
+  orig: 205, 205
+  offset: 2, 8
+  index: -1
+cb_9
+  rotate: true
+  xy: 671, 218
+  size: 203, 196
+  orig: 205, 205
+  offset: 2, 9
+  index: -1
+e
+  rotate: true
+  xy: 562, 479
+  size: 128, 178
+  orig: 128, 178
+  offset: 0, 0
+  index: -1
+f
+  rotate: true
+  xy: 2, 407
+  size: 406, 148
+  orig: 406, 148
+  offset: 0, 0
+  index: -1
+sheji
+  rotate: true
+  xy: 869, 335
+  size: 86, 78
+  orig: 86, 78
+  offset: 0, 0
+  index: -1

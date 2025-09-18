@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "5885d6f5-21d5-4eb3-888c-cba7b10c2438",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 157,
+  "height": 69,
+  "platformSettings": {},
+  "subMetas": {
+    "捕鱼未点击": {
+      "ver": "1.0.4",
+      "uuid": "6fd0db55-c771-433b-9fcb-173a321bf834",
+      "rawTextureUuid": "5885d6f5-21d5-4eb3-888c-cba7b10c2438",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 1,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 157,
+      "height": 67,
+      "rawWidth": 157,
+      "rawHeight": 69,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

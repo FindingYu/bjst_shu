@@ -1,0 +1,54 @@
+{
+"skeleton": {
+	"hash": "qYvUnhi4N5nRuBCo+o1w7POOzhE",
+	"spine": "3.8.99",
+	"x": -76.5,
+	"y": -71.56,
+	"width": 153,
+	"height": 155,
+	"images": "",
+	"audio": "C:/Users/Administrator/Desktop/棋牌/images"
+},
+"bones": [
+	{ "name": "root" }
+],
+"slots": [
+	{ "name": "1", "bone": "root", "attachment": "6" },
+	{ "name": "2", "bone": "root" },
+	{ "name": "3", "bone": "root" },
+	{ "name": "4", "bone": "root" },
+	{ "name": "5", "bone": "root" },
+	{ "name": "6", "bone": "root" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"1": {
+				"1": { "width": 141, "height": 142 },
+				"2": { "x": -2.97, "width": 139, "height": 142 },
+				"3": { "width": 110, "height": 142 },
+				"4": { "width": 24, "height": 144 },
+				"5": { "x": 15.38, "y": -1.71, "width": 133, "height": 147 },
+				"6": { "y": 5.94, "width": 153, "height": 155 }
+			}
+		}
+	}
+],
+"animations": {
+	"action": {
+		"slots": {
+			"1": {
+				"attachment": [
+					{ "name": "1" },
+					{ "time": 0.0667, "name": "2" },
+					{ "time": 0.1333, "name": "3" },
+					{ "time": 0.2, "name": "4" },
+					{ "time": 0.2667, "name": "5" },
+					{ "time": 0.3333, "name": "6" }
+				]
+			}
+		}
+	}
+}
+}

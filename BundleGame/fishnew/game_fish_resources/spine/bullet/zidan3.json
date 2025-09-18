@@ -1,0 +1,45 @@
+{
+"skeleton": { "hash": "LGbS2VG2V7xHdyqZCXdE0OTkI2Q", "spine": "3.6.53", "width": 0, "height": 0 },
+"bones": [
+	{ "name": "root", "scaleX": 0.8, "scaleY": 0.8 }
+],
+"slots": [
+	{ "name": "zidan3", "bone": "root", "attachment": "渔网修改/子弹/zidan3/Resources/zidan3" },
+	{ "name": "zidan4", "bone": "root", "attachment": "渔网修改/子弹/zidan3/Resources/zidan3" },
+	{ "name": "zidan5", "bone": "root", "attachment": "渔网修改/子弹/zidan3/Resources/zidan3" }
+],
+"skins": {
+	"default": {
+		"zidan3": {
+			"渔网修改/子弹/zidan3/Resources/zidan3": { "width": 20, "height": 82 }
+		},
+		"zidan4": {
+			"渔网修改/子弹/zidan3/Resources/zidan3": { "x": -26, "y": -20, "scaleX": 0.8, "scaleY": 0.8, "width": 20, "height": 82 }
+		},
+		"zidan5": {
+			"渔网修改/子弹/zidan3/Resources/zidan3": { "x": 26, "y": -20, "scaleX": 0.8, "scaleY": 0.8, "width": 20, "height": 82 }
+		}
+	}
+},
+"animations": {
+	"animation": {
+		"slots": {
+			"zidan3": {
+				"attachment": [
+					{ "time": 0, "name": "渔网修改/子弹/zidan3/Resources/zidan3" }
+				]
+			},
+			"zidan4": {
+				"attachment": [
+					{ "time": 0, "name": "渔网修改/子弹/zidan3/Resources/zidan3" }
+				]
+			},
+			"zidan5": {
+				"attachment": [
+					{ "time": 0, "name": "渔网修改/子弹/zidan3/Resources/zidan3" }
+				]
+			}
+		}
+	}
+}
+}

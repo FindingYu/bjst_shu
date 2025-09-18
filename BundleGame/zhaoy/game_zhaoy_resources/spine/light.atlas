@@ -1,0 +1,13 @@
+
+light.png
+size: 165,165
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: false
+  xy: 2, 2
+  size: 161, 161
+  orig: 161, 161
+  offset: 0, 0
+  index: -1

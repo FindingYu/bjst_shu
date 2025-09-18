@@ -1,0 +1,160 @@
+
+effect_leishenchui.png
+size: 1008,906
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a
+  rotate: false
+  xy: 772, 76
+  size: 124, 130
+  orig: 140, 140
+  offset: 8, 10
+  index: -1
+baodian
+  rotate: true
+  xy: 918, 278
+  size: 87, 85
+  orig: 90, 90
+  offset: 3, 2
+  index: -1
+baodian1
+  rotate: false
+  xy: 2, 253
+  size: 288, 287
+  orig: 490, 490
+  offset: 103, 96
+  index: -1
+baodian15
+  rotate: false
+  xy: 2, 542
+  size: 368, 362
+  orig: 490, 490
+  offset: 63, 57
+  index: -1
+baodian17
+  rotate: false
+  xy: 372, 664
+  size: 284, 240
+  orig: 490, 490
+  offset: 97, 122
+  index: -1
+baodian19
+  rotate: false
+  xy: 658, 663
+  size: 279, 241
+  orig: 490, 490
+  offset: 107, 122
+  index: -1
+baodian21
+  rotate: false
+  xy: 439, 425
+  size: 207, 237
+  orig: 490, 490
+  offset: 181, 126
+  index: -1
+baodian23
+  rotate: false
+  xy: 617, 220
+  size: 156, 144
+  orig: 490, 490
+  offset: 181, 219
+  index: -1
+baozha
+  rotate: true
+  xy: 918, 200
+  size: 76, 77
+  orig: 78, 77
+  offset: 0, 0
+  index: -1
+changshandian1
+  rotate: false
+  xy: 366, 182
+  size: 71, 358
+  orig: 71, 358
+  offset: 0, 0
+  index: -1
+changshandian2
+  rotate: true
+  xy: 648, 591
+  size: 70, 358
+  orig: 70, 358
+  offset: 0, 0
+  index: -1
+changshandian3
+  rotate: false
+  xy: 292, 182
+  size: 72, 358
+  orig: 72, 358
+  offset: 0, 0
+  index: -1
+changshandian4
+  rotate: true
+  xy: 648, 522
+  size: 67, 358
+  orig: 67, 358
+  offset: 0, 0
+  index: -1
+chuichui
+  rotate: false
+  xy: 2, 2
+  size: 267, 249
+  orig: 267, 249
+  offset: 0, 0
+  index: -1
+glow01
+  rotate: false
+  xy: 898, 106
+  size: 92, 92
+  orig: 92, 92
+  offset: 0, 0
+  index: -1
+q1
+  rotate: false
+  xy: 615, 63
+  size: 155, 155
+  orig: 155, 155
+  offset: 0, 0
+  index: -1
+q2
+  rotate: false
+  xy: 271, 6
+  size: 174, 174
+  orig: 174, 174
+  offset: 0, 0
+  index: -1
+q3
+  rotate: false
+  xy: 439, 244
+  size: 176, 179
+  orig: 179, 179
+  offset: 3, 0
+  index: -1
+shandian1
+  rotate: true
+  xy: 648, 366
+  size: 154, 164
+  orig: 175, 175
+  offset: 21, 1
+  index: -1
+shandian2
+  rotate: false
+  xy: 775, 208
+  size: 141, 156
+  orig: 175, 175
+  offset: 21, 6
+  index: -1
+shandian3
+  rotate: false
+  xy: 447, 71
+  size: 166, 171
+  orig: 175, 175
+  offset: 9, 1
+  index: -1
+shandian4
+  rotate: true
+  xy: 814, 367
+  size: 153, 161
+  orig: 175, 175
+  offset: 15, 7
+  index: -1

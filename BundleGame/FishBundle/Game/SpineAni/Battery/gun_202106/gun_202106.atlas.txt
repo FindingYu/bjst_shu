@@ -1,0 +1,132 @@
+
+gun_202106.png
+size: 994,546
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a
+  rotate: false
+  xy: 2, 95
+  size: 180, 246
+  orig: 180, 246
+  offset: 0, 0
+  index: -1
+c
+  rotate: false
+  xy: 2, 343
+  size: 303, 201
+  orig: 303, 201
+  offset: 0, 0
+  index: -1
+d
+  rotate: false
+  xy: 333, 171
+  size: 167, 179
+  orig: 167, 179
+  offset: 0, 0
+  index: -1
+fire_0
+  rotate: false
+  xy: 519, 16
+  size: 168, 168
+  orig: 184, 217
+  offset: 13, 8
+  index: -1
+fire_10
+  rotate: true
+  xy: 338, 8
+  size: 161, 179
+  orig: 184, 217
+  offset: 5, 15
+  index: -1
+fire_12
+  rotate: true
+  xy: 678, 198
+  size: 166, 179
+  orig: 184, 217
+  offset: 2, 16
+  index: -1
+fire_14
+  rotate: false
+  xy: 859, 186
+  size: 133, 178
+  orig: 184, 217
+  offset: 14, 13
+  index: -1
+fire_16
+  rotate: false
+  xy: 850, 7
+  size: 139, 177
+  orig: 184, 217
+  offset: 20, 10
+  index: -1
+fire_18
+  rotate: false
+  xy: 184, 158
+  size: 147, 183
+  orig: 184, 217
+  offset: 19, 9
+  index: -1
+fire_2
+  rotate: false
+  xy: 502, 186
+  size: 174, 179
+  orig: 184, 217
+  offset: 9, 7
+  index: -1
+fire_20
+  rotate: true
+  xy: 184, 2
+  size: 154, 152
+  orig: 184, 217
+  offset: 17, 8
+  index: -1
+fire_22
+  rotate: false
+  xy: 689, 33
+  size: 159, 163
+  orig: 184, 217
+  offset: 17, 8
+  index: -1
+fire_4
+  rotate: true
+  xy: 688, 366
+  size: 178, 185
+  orig: 184, 217
+  offset: 6, 9
+  index: -1
+fire_6
+  rotate: false
+  xy: 307, 352
+  size: 181, 192
+  orig: 184, 217
+  offset: 3, 10
+  index: -1
+fire_8
+  rotate: true
+  xy: 490, 367
+  size: 177, 196
+  orig: 184, 217
+  offset: 2, 13
+  index: -1
+ll
+  rotate: false
+  xy: 875, 407
+  size: 86, 39
+  orig: 86, 39
+  offset: 0, 0
+  index: -1
+sheji1
+  rotate: false
+  xy: 2, 10
+  size: 108, 83
+  orig: 110, 87
+  offset: 2, 0
+  index: -1
+sheji2
+  rotate: false
+  xy: 875, 448
+  size: 114, 96
+  orig: 114, 96
+  offset: 0, 0
+  index: -1

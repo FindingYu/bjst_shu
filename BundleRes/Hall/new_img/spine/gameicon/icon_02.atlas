@@ -1,0 +1,62 @@
+
+icon_02.png
+size: 480,480
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+box
+  rotate: false
+  xy: 0, 248
+  size: 231, 232
+  orig: 232, 233
+  offset: 0, 0
+  index: -1
+gaizi
+  rotate: false
+  xy: 233, 291
+  size: 174, 189
+  orig: 176, 191
+  offset: 1, 1
+  index: -1
+icon_02_bg
+  rotate: false
+  xy: 0, 23
+  size: 223, 223
+  orig: 225, 224
+  offset: 1, 1
+  index: -1
+icon_02_title
+  rotate: true
+  xy: 409, 260
+  size: 220, 69
+  orig: 225, 224
+  offset: 2, 4
+  index: -1
+shaizi1
+  rotate: false
+  xy: 225, 66
+  size: 97, 95
+  orig: 99, 98
+  offset: 1, 2
+  index: -1
+shaizi2
+  rotate: true
+  xy: 389, 164
+  size: 94, 91
+  orig: 96, 93
+  offset: 1, 1
+  index: -1
+shaizi3
+  rotate: true
+  xy: 324, 68
+  size: 93, 90
+  orig: 96, 92
+  offset: 1, 1
+  index: -1
+wan
+  rotate: false
+  xy: 233, 163
+  size: 154, 126
+  orig: 154, 126
+  offset: 0, 0
+  index: -1

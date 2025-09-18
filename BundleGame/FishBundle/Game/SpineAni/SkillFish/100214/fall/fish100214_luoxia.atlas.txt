@@ -1,0 +1,286 @@
+
+fish100214_luoxia.png
+size: 995,590
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a0
+  rotate: false
+  xy: 131, 443
+  size: 96, 145
+  orig: 100, 150
+  offset: 2, 3
+  index: -1
+a1
+  rotate: false
+  xy: 620, 14
+  size: 79, 142
+  orig: 100, 150
+  offset: 12, 3
+  index: -1
+a2
+  rotate: false
+  xy: 131, 2
+  size: 91, 145
+  orig: 100, 150
+  offset: 3, 3
+  index: -1
+a3
+  rotate: false
+  xy: 224, 2
+  size: 91, 145
+  orig: 100, 150
+  offset: 6, 3
+  index: -1
+a4
+  rotate: false
+  xy: 535, 446
+  size: 79, 142
+  orig: 100, 150
+  offset: 9, 3
+  index: -1
+a5
+  rotate: false
+  xy: 131, 296
+  size: 96, 145
+  orig: 100, 150
+  offset: 2, 3
+  index: -1
+a6
+  rotate: false
+  xy: 616, 446
+  size: 78, 142
+  orig: 100, 150
+  offset: 13, 3
+  index: -1
+a7
+  rotate: false
+  xy: 131, 149
+  size: 92, 145
+  orig: 100, 150
+  offset: 3, 3
+  index: -1
+a8
+  rotate: false
+  xy: 225, 149
+  size: 91, 145
+  orig: 100, 150
+  offset: 6, 3
+  index: -1
+a9
+  rotate: false
+  xy: 535, 302
+  size: 79, 142
+  orig: 100, 150
+  offset: 9, 3
+  index: -1
+b0
+  rotate: false
+  xy: 905, 165
+  size: 88, 139
+  orig: 90, 150
+  offset: 1, 6
+  index: -1
+b1
+  rotate: false
+  xy: 788, 448
+  size: 88, 140
+  orig: 90, 150
+  offset: 1, 6
+  index: -1
+b2
+  rotate: false
+  xy: 701, 19
+  size: 88, 140
+  orig: 90, 150
+  offset: 1, 6
+  index: -1
+b3
+  rotate: false
+  xy: 725, 163
+  size: 88, 140
+  orig: 90, 150
+  offset: 1, 6
+  index: -1
+b4
+  rotate: false
+  xy: 812, 306
+  size: 88, 140
+  orig: 90, 150
+  offset: 1, 6
+  index: -1
+b5
+  rotate: false
+  xy: 905, 24
+  size: 88, 139
+  orig: 90, 150
+  offset: 1, 6
+  index: -1
+b6
+  rotate: false
+  xy: 878, 448
+  size: 88, 140
+  orig: 90, 150
+  offset: 1, 6
+  index: -1
+b7
+  rotate: false
+  xy: 902, 306
+  size: 88, 140
+  orig: 90, 150
+  offset: 1, 6
+  index: -1
+b8
+  rotate: false
+  xy: 791, 21
+  size: 88, 140
+  orig: 90, 150
+  offset: 1, 6
+  index: -1
+b9
+  rotate: false
+  xy: 815, 164
+  size: 88, 140
+  orig: 90, 150
+  offset: 1, 6
+  index: -1
+c0
+  rotate: false
+  xy: 621, 161
+  size: 102, 140
+  orig: 140, 150
+  offset: 19, 4
+  index: -1
+c1
+  rotate: false
+  xy: 2, 443
+  size: 127, 145
+  orig: 140, 150
+  offset: 5, 4
+  index: -1
+c2
+  rotate: false
+  xy: 317, 4
+  size: 116, 143
+  orig: 140, 150
+  offset: 15, 4
+  index: -1
+c3
+  rotate: false
+  xy: 229, 445
+  size: 116, 143
+  orig: 140, 150
+  offset: 9, 4
+  index: -1
+c4
+  rotate: false
+  xy: 2, 296
+  size: 127, 145
+  orig: 140, 150
+  offset: 8, 4
+  index: -1
+c5
+  rotate: false
+  xy: 708, 305
+  size: 102, 140
+  orig: 140, 150
+  offset: 19, 4
+  index: -1
+c6
+  rotate: false
+  xy: 2, 149
+  size: 127, 145
+  orig: 140, 150
+  offset: 5, 4
+  index: -1
+c7
+  rotate: false
+  xy: 229, 300
+  size: 116, 143
+  orig: 140, 150
+  offset: 15, 4
+  index: -1
+c8
+  rotate: false
+  xy: 318, 155
+  size: 116, 143
+  orig: 140, 150
+  offset: 9, 4
+  index: -1
+c9
+  rotate: false
+  xy: 2, 2
+  size: 127, 145
+  orig: 140, 150
+  offset: 8, 4
+  index: -1
+d0
+  rotate: false
+  xy: 616, 303
+  size: 90, 141
+  orig: 100, 150
+  offset: 5, 5
+  index: -1
+d1
+  rotate: false
+  xy: 435, 10
+  size: 89, 143
+  orig: 100, 150
+  offset: 6, 5
+  index: -1
+d2
+  rotate: false
+  xy: 442, 446
+  size: 91, 142
+  orig: 100, 150
+  offset: 5, 5
+  index: -1
+d3
+  rotate: false
+  xy: 347, 446
+  size: 93, 142
+  orig: 100, 150
+  offset: 3, 5
+  index: -1
+d4
+  rotate: false
+  xy: 436, 158
+  size: 92, 142
+  orig: 100, 150
+  offset: 4, 5
+  index: -1
+d5
+  rotate: false
+  xy: 696, 447
+  size: 90, 141
+  orig: 100, 150
+  offset: 5, 5
+  index: -1
+d6
+  rotate: false
+  xy: 530, 158
+  size: 89, 142
+  orig: 100, 150
+  offset: 6, 5
+  index: -1
+d7
+  rotate: false
+  xy: 442, 302
+  size: 91, 142
+  orig: 100, 150
+  offset: 5, 5
+  index: -1
+d8
+  rotate: false
+  xy: 347, 302
+  size: 93, 142
+  orig: 100, 150
+  offset: 3, 5
+  index: -1
+d9
+  rotate: false
+  xy: 526, 14
+  size: 92, 142
+  orig: 100, 150
+  offset: 4, 5
+  index: -1

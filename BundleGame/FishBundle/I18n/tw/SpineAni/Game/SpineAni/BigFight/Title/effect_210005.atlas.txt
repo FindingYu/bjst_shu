@@ -1,0 +1,97 @@
+
+effect_210005.png
+size: 691,266
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+name_bg_sjlr
+  rotate: true
+  xy: 2, 2
+  size: 262, 102
+  orig: 302, 142
+  offset: 21, 11
+  index: -1
+name_bg_sjlr_11
+  rotate: true
+  xy: 106, 58
+  size: 206, 98
+  orig: 302, 142
+  offset: 31, 15
+  index: -1
+name_bg_sjlr_13
+  rotate: true
+  xy: 206, 62
+  size: 202, 98
+  orig: 302, 142
+  offset: 67, 15
+  index: -1
+name_bg_sjlr_15
+  rotate: true
+  xy: 405, 91
+  size: 173, 98
+  orig: 302, 142
+  offset: 109, 15
+  index: -1
+name_bg_sjlr_17
+  rotate: true
+  xy: 505, 123
+  size: 141, 97
+  orig: 302, 142
+  offset: 141, 16
+  index: -1
+name_bg_sjlr_19
+  rotate: true
+  xy: 540, 25
+  size: 96, 86
+  orig: 302, 142
+  offset: 186, 27
+  index: -1
+name_bg_sjlr_21
+  rotate: true
+  xy: 274, 4
+  size: 56, 55
+  orig: 302, 142
+  offset: 226, 28
+  index: -1
+name_bg_sjlr_23
+  rotate: false
+  xy: 306, 73
+  size: 11, 11
+  orig: 302, 142
+  offset: 271, 44
+  index: -1
+name_bg_sjlr_3
+  rotate: false
+  xy: 331, 11
+  size: 60, 73
+  orig: 302, 142
+  offset: 22, 40
+  index: -1
+name_bg_sjlr_5
+  rotate: true
+  xy: 604, 173
+  size: 91, 85
+  orig: 302, 142
+  offset: 22, 28
+  index: -1
+name_bg_sjlr_7
+  rotate: false
+  xy: 405, 3
+  size: 133, 86
+  orig: 302, 142
+  offset: 22, 27
+  index: -1
+name_bg_sjlr_9
+  rotate: true
+  xy: 306, 86
+  size: 178, 97
+  orig: 302, 142
+  offset: 22, 16
+  index: -1
+name_txt_sjlr
+  rotate: false
+  xy: 106, 3
+  size: 166, 53
+  orig: 167, 54
+  offset: 1, 0
+  index: -1

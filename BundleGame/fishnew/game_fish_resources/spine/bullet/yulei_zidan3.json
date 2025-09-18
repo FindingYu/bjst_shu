@@ -1,0 +1,27 @@
+{
+"skeleton": { "hash": "y5m/HUWtPJLNMrhyYA8ZWF+SpQo", "spine": "3.6.53", "width": 0, "height": 0 },
+"bones": [
+	{ "name": "root", "scaleX": 0.8, "scaleY": 0.8 }
+],
+"slots": [
+	{ "name": "3/yulei_zidan/M_OrdinaryTorpedo2", "bone": "root", "attachment": "3/yulei_zidan/M_SilverTorpedo2" }
+],
+"skins": {
+	"default": {
+		"3/yulei_zidan/M_OrdinaryTorpedo2": {
+			"3/yulei_zidan/M_SilverTorpedo2": { "width": 91, "height": 91 }
+		}
+	}
+},
+"animations": {
+	"animation": {
+		"bones": {
+			"root": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 }
+				]
+			}
+		}
+	}
+}
+}

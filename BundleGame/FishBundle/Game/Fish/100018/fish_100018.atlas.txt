@@ -1,0 +1,48 @@
+
+fish_100018.png
+size: 302,253
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a
+  rotate: false
+  xy: 137, 4
+  size: 48, 20
+  orig: 48, 20
+  offset: 0, 0
+  index: -1
+b
+  rotate: true
+  xy: 295, 200
+  size: 51, 5
+  orig: 51, 5
+  offset: 0, 0
+  index: -1
+c
+  rotate: true
+  xy: 227, 17
+  size: 234, 66
+  orig: 234, 66
+  offset: 0, 0
+  index: -1
+d
+  rotate: false
+  xy: 2, 2
+  size: 133, 40
+  orig: 133, 40
+  offset: 0, 0
+  index: -1
+e
+  rotate: false
+  xy: 137, 26
+  size: 79, 16
+  orig: 79, 16
+  offset: 0, 0
+  index: -1
+ice
+  rotate: false
+  xy: 2, 44
+  size: 223, 207
+  orig: 223, 207
+  offset: 0, 0
+  index: -1

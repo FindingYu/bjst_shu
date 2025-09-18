@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "ed49b572-d783-438c-a4cc-be6f5b61a5bc",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 159,
+  "height": 62,
+  "platformSettings": {},
+  "subMetas": {
+    "看牌": {
+      "ver": "1.0.4",
+      "uuid": "b171083f-9d54-4276-a27d-dcf0246f1e7a",
+      "rawTextureUuid": "ed49b572-d783-438c-a4cc-be6f5b61a5bc",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0.5,
+      "offsetY": 1,
+      "trimX": 2,
+      "trimY": 2,
+      "width": 156,
+      "height": 56,
+      "rawWidth": 159,
+      "rawHeight": 62,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

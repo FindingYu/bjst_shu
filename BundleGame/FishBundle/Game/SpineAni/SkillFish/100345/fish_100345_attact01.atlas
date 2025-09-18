@@ -1,0 +1,48 @@
+
+fish_100345_attact01.png
+size: 783,550
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+b1
+  rotate: true
+  xy: 543, 73
+  size: 218, 230
+  orig: 279, 279
+  offset: 33, 20
+  index: -1
+b2
+  rotate: false
+  xy: 543, 293
+  size: 238, 255
+  orig: 279, 279
+  offset: 23, 8
+  index: -1
+b3
+  rotate: false
+  xy: 276, 3
+  size: 258, 271
+  orig: 279, 279
+  offset: 13, 0
+  index: -1
+b4
+  rotate: false
+  xy: 2, 276
+  size: 273, 272
+  orig: 279, 279
+  offset: 5, 0
+  index: -1
+b5
+  rotate: false
+  xy: 2, 2
+  size: 272, 272
+  orig: 279, 279
+  offset: 7, 0
+  index: -1
+b6
+  rotate: false
+  xy: 277, 278
+  size: 264, 270
+  orig: 279, 279
+  offset: 12, 1
+  index: -1

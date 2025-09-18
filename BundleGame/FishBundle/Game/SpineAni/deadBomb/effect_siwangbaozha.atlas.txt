@@ -1,0 +1,83 @@
+
+effect_siwangbaozha.png
+size: 778,253
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+glow
+  rotate: false
+  xy: 644, 119
+  size: 132, 132
+  orig: 132, 132
+  offset: 0, 0
+  index: -1
+icon_jinbi_diaoluo01
+  rotate: false
+  xy: 476, 30
+  size: 48, 46
+  orig: 50, 50
+  offset: 1, 2
+  index: -1
+icon_jinbi_diaoluo03
+  rotate: true
+  xy: 644, 74
+  size: 43, 47
+  orig: 50, 50
+  offset: 2, 1
+  index: -1
+icon_jinbi_diaoluo05
+  rotate: true
+  xy: 253, 19
+  size: 9, 47
+  orig: 50, 50
+  offset: 21, 1
+  index: -1
+icon_jinbi_diaoluo07
+  rotate: true
+  xy: 526, 32
+  size: 44, 47
+  orig: 50, 50
+  offset: 4, 1
+  index: -1
+icon_jinbi_diaoluo09
+  rotate: true
+  xy: 693, 74
+  size: 43, 47
+  orig: 50, 50
+  offset: 2, 1
+  index: -1
+icon_jinbi_diaoluo11
+  rotate: true
+  xy: 253, 8
+  size: 9, 47
+  orig: 50, 50
+  offset: 21, 1
+  index: -1
+icon_jinbi_diaoluo13
+  rotate: true
+  xy: 575, 32
+  size: 44, 47
+  orig: 50, 50
+  offset: 4, 1
+  index: -1
+q1
+  rotate: false
+  xy: 253, 30
+  size: 221, 221
+  orig: 221, 221
+  offset: 0, 0
+  index: -1
+q2
+  rotate: false
+  xy: 2, 2
+  size: 249, 249
+  orig: 249, 249
+  offset: 0, 0
+  index: -1
+qq
+  rotate: false
+  xy: 476, 78
+  size: 166, 173
+  orig: 200, 200
+  offset: 17, 13
+  index: -1

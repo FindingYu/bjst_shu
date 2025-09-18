@@ -1,0 +1,202 @@
+
+G2001_BG_Btn_Effect.png
+size: 725,148
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+AE/AE_AME/G2001_BG_Btn_BG_W03
+  rotate: false
+  xy: 665, 5
+  size: 20, 23
+  orig: 84, 84
+  offset: 9, 50
+  index: -1
+AE/AE_AME/G2001_BG_Btn_BG_W04
+  rotate: false
+  xy: 687, 3
+  size: 31, 38
+  orig: 84, 84
+  offset: 7, 38
+  index: -1
+AE/AE_AME/G2001_BG_Btn_BG_W05
+  rotate: false
+  xy: 685, 43
+  size: 38, 47
+  orig: 84, 84
+  offset: 7, 30
+  index: -1
+AE/AE_AME/G2001_BG_Btn_BG_W06
+  rotate: false
+  xy: 665, 92
+  size: 44, 54
+  orig: 84, 84
+  offset: 7, 23
+  index: -1
+AE/AE_AME/G2001_BG_Btn_BG_W07
+  rotate: false
+  xy: 612, 22
+  size: 49, 60
+  orig: 84, 84
+  offset: 7, 17
+  index: -1
+AE/AE_AME/G2001_BG_Btn_BG_W08
+  rotate: false
+  xy: 557, 14
+  size: 53, 64
+  orig: 84, 84
+  offset: 7, 13
+  index: -1
+AE/AE_AME/G2001_BG_Btn_BG_W09
+  rotate: false
+  xy: 479, 79
+  size: 57, 67
+  orig: 84, 84
+  offset: 7, 10
+  index: -1
+AE/AE_AME/G2001_BG_Btn_BG_W10
+  rotate: false
+  xy: 417, 78
+  size: 60, 68
+  orig: 84, 84
+  offset: 8, 9
+  index: -1
+AE/AE_AME/G2001_BG_Btn_BG_W11
+  rotate: false
+  xy: 295, 77
+  size: 63, 69
+  orig: 84, 84
+  offset: 8, 8
+  index: -1
+AE/AE_AME/G2001_BG_Btn_BG_W12
+  rotate: false
+  xy: 296, 6
+  size: 63, 69
+  orig: 84, 84
+  offset: 10, 8
+  index: -1
+AE/AE_AME/G2001_BG_Btn_BG_W13
+  rotate: false
+  xy: 171, 76
+  size: 63, 70
+  orig: 84, 84
+  offset: 12, 7
+  index: -1
+AE/AE_AME/G2001_BG_Btn_BG_W14
+  rotate: false
+  xy: 171, 4
+  size: 62, 70
+  orig: 84, 84
+  offset: 14, 7
+  index: -1
+AE/AE_AME/G2001_BG_Btn_BG_W15
+  rotate: false
+  xy: 235, 4
+  size: 59, 70
+  orig: 84, 84
+  offset: 17, 7
+  index: -1
+AE/AE_AME/G2001_BG_Btn_BG_W16
+  rotate: false
+  xy: 236, 76
+  size: 57, 70
+  orig: 84, 84
+  offset: 19, 7
+  index: -1
+AE/AE_AME/G2001_BG_Btn_BG_W17
+  rotate: false
+  xy: 360, 77
+  size: 55, 69
+  orig: 84, 84
+  offset: 22, 7
+  index: -1
+AE/AE_AME/G2001_BG_Btn_BG_W18
+  rotate: false
+  xy: 361, 6
+  size: 52, 69
+  orig: 84, 84
+  offset: 25, 7
+  index: -1
+AE/AE_AME/G2001_BG_Btn_BG_W19
+  rotate: false
+  xy: 415, 6
+  size: 49, 69
+  orig: 84, 84
+  offset: 28, 7
+  index: -1
+AE/AE_AME/G2001_BG_Btn_BG_W20
+  rotate: false
+  xy: 466, 8
+  size: 46, 68
+  orig: 84, 84
+  offset: 31, 8
+  index: -1
+AE/AE_AME/G2001_BG_Btn_BG_W21
+  rotate: false
+  xy: 514, 10
+  size: 41, 67
+  orig: 84, 84
+  offset: 36, 8
+  index: -1
+AE/AE_AME/G2001_BG_Btn_BG_W22
+  rotate: false
+  xy: 538, 80
+  size: 37, 66
+  orig: 84, 84
+  offset: 40, 8
+  index: -1
+AE/AE_AME/G2001_BG_Btn_BG_W23
+  rotate: false
+  xy: 577, 82
+  size: 32, 64
+  orig: 84, 84
+  offset: 45, 9
+  index: -1
+AE/AE_AME/G2001_BG_Btn_BG_W24
+  rotate: false
+  xy: 611, 84
+  size: 27, 62
+  orig: 84, 84
+  offset: 50, 10
+  index: -1
+AE/AE_AME/G2001_BG_Btn_BG_W25
+  rotate: false
+  xy: 640, 87
+  size: 23, 59
+  orig: 84, 84
+  offset: 54, 12
+  index: -1
+AE/AE_AME/G2001_BG_Btn_BG_W26
+  rotate: false
+  xy: 663, 30
+  size: 20, 55
+  orig: 84, 84
+  offset: 57, 14
+  index: -1
+AE/AE_AME/G2001_BG_Btn_BG_W27
+  rotate: true
+  xy: 612, 5
+  size: 15, 51
+  orig: 84, 84
+  offset: 62, 17
+  index: -1
+AE/AE_AME/G2001_BG_Btn_BG_W28
+  rotate: false
+  xy: 711, 100
+  size: 12, 46
+  orig: 84, 84
+  offset: 64, 20
+  index: -1
+AE/AE_AME/G2001_BG_Btn_BG_W29
+  rotate: true
+  xy: 557, 2
+  size: 10, 40
+  orig: 84, 84
+  offset: 66, 24
+  index: -1
+C_Eff_L1
+  rotate: true
+  xy: 2, 7
+  size: 139, 167
+  orig: 196, 197
+  offset: 6, 27
+  index: -1

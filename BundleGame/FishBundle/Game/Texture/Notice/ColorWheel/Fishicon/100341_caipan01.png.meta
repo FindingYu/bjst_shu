@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "4976a698-9527-4da7-9cfe-f82b50c16cc9",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 320,
+  "height": 320,
+  "platformSettings": {},
+  "subMetas": {
+    "100341_caipan01": {
+      "ver": "1.0.4",
+      "uuid": "903412bb-f100-4fd6-a8a2-f5f95df9beb9",
+      "rawTextureUuid": "4976a698-9527-4da7-9cfe-f82b50c16cc9",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 1.5,
+      "offsetY": 5.5,
+      "trimX": 6,
+      "trimY": 23,
+      "width": 311,
+      "height": 263,
+      "rawWidth": 320,
+      "rawHeight": 320,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

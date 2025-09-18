@@ -1,0 +1,143 @@
+{
+"skeleton": { "hash": "JLR6S4F45BAhtzFQXWX9BibrVpw", "spine": "3.8.99", "images": "./images/", "audio": "" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "vfx_lightning", "parent": "root", "scaleX": 4, "scaleY": 4 }
+],
+"slots": [
+	{ "name": "vfx_lightning", "bone": "vfx_lightning" },
+	{ "name": "vfx_lightning2", "bone": "vfx_lightning", "blend": "additive" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"vfx_lightning": {
+				"shandian2_00012": { "width": 360, "height": 780 },
+				"shandian2_00013": { "width": 360, "height": 780 },
+				"shandian2_00014": { "width": 360, "height": 780 },
+				"shandian2_00015": { "width": 360, "height": 780 },
+				"shandian2_00016": { "width": 360, "height": 780 },
+				"shandian2_00017": { "width": 360, "height": 780 },
+				"shandian2_00018": { "width": 360, "height": 780 },
+				"shandian2_00019": { "width": 360, "height": 780 },
+				"shandian2_00020": { "width": 360, "height": 780 },
+				"shandian2_00021": { "width": 360, "height": 780 },
+				"shandian2_00022": { "width": 360, "height": 780 },
+				"shandian2_00023": { "width": 360, "height": 780 }
+			},
+			"vfx_lightning2": {
+				"shandian2_00012": { "width": 360, "height": 780 },
+				"shandian2_00013": { "width": 360, "height": 780 },
+				"shandian2_00014": { "width": 360, "height": 780 },
+				"shandian2_00015": { "width": 360, "height": 780 },
+				"shandian2_00016": { "width": 360, "height": 780 },
+				"shandian2_00017": { "width": 360, "height": 780 },
+				"shandian2_00018": { "width": 360, "height": 780 },
+				"shandian2_00019": { "width": 360, "height": 780 },
+				"shandian2_00020": { "width": 360, "height": 780 },
+				"shandian2_00021": { "width": 360, "height": 780 },
+				"shandian2_00022": { "width": 360, "height": 780 },
+				"shandian2_00023": { "width": 360, "height": 780 }
+			}
+		}
+	}
+],
+"animations": {
+	"lightning": {
+		"slots": {
+			"vfx_lightning": {
+				"attachment": [
+					{ "time": 0.0667, "name": "shandian2_00012" },
+					{ "time": 0.1333, "name": "shandian2_00013" },
+					{ "time": 0.2, "name": "shandian2_00014" },
+					{ "time": 0.2667, "name": "shandian2_00016" },
+					{ "time": 0.3333, "name": "shandian2_00017" },
+					{ "time": 0.4, "name": "shandian2_00018" },
+					{ "time": 0.4667, "name": "shandian2_00013" },
+					{ "time": 0.5333, "name": "shandian2_00014" },
+					{ "time": 0.6, "name": "shandian2_00015" },
+					{ "time": 0.6667, "name": "shandian2_00016" },
+					{ "time": 0.7333, "name": "shandian2_00017" },
+					{ "time": 0.8, "name": "shandian2_00018" },
+					{ "time": 0.8667, "name": "shandian2_00019" },
+					{ "time": 0.9333, "name": "shandian2_00020" },
+					{ "time": 1, "name": "shandian2_00021" },
+					{ "time": 1.0667, "name": "shandian2_00022" },
+					{ "time": 1.1333, "name": "shandian2_00023" },
+					{ "time": 1.2, "name": null }
+				]
+			},
+			"vfx_lightning2": {
+				"color": [
+					{ "color": "ffffff20" }
+				],
+				"attachment": [
+					{ "time": 0.0667, "name": "shandian2_00012" },
+					{ "time": 0.1333, "name": "shandian2_00013" },
+					{ "time": 0.2, "name": "shandian2_00014" },
+					{ "time": 0.2667, "name": "shandian2_00016" },
+					{ "time": 0.3333, "name": "shandian2_00017" },
+					{ "time": 0.4, "name": "shandian2_00018" },
+					{ "time": 0.4667, "name": "shandian2_00013" },
+					{ "time": 0.5333, "name": "shandian2_00014" },
+					{ "time": 0.6, "name": "shandian2_00015" },
+					{ "time": 0.6667, "name": "shandian2_00016" },
+					{ "time": 0.7333, "name": "shandian2_00017" },
+					{ "time": 0.8, "name": "shandian2_00018" },
+					{ "time": 0.8667, "name": "shandian2_00019" },
+					{ "time": 0.9333, "name": "shandian2_00020" },
+					{ "time": 1, "name": "shandian2_00021" },
+					{ "time": 1.0667, "name": "shandian2_00022" },
+					{ "time": 1.1333, "name": "shandian2_00023" },
+					{ "time": 1.2, "name": null }
+				]
+			}
+		},
+		"bones": {
+			"vfx_lightning": {
+				"rotate": [
+					{ "angle": 94.99 }
+				],
+				"translate": [
+					{ "x": 294.58, "y": -48.44 }
+				],
+				"scale": [
+					{ "x": 0.3, "y": 0.5 }
+				]
+			}
+		}
+	},
+	"test": {
+		"slots": {
+			"vfx_lightning": {
+				"attachment": [
+					{ "name": "shandian2_00017" }
+				]
+			},
+			"vfx_lightning2": {
+				"color": [
+					{ "color": "ffffff20" }
+				],
+				"attachment": [
+					{ "name": "shandian2_00017" },
+					{ "time": 0.3, "name": "shandian2_00017" }
+				]
+			}
+		},
+		"bones": {
+			"vfx_lightning": {
+				"rotate": [
+					{ "angle": 94.99 }
+				],
+				"translate": [
+					{ "x": 294.58, "y": -48.44 }
+				],
+				"scale": [
+					{ "x": 0.3, "y": 0.5 }
+				]
+			}
+		}
+	}
+}
+}

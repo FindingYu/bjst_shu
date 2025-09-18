@@ -1,0 +1,97 @@
+
+effect_laser_shouji.png
+size: 495,506
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+d
+  rotate: false
+  xy: 2, 274
+  size: 227, 230
+  orig: 227, 230
+  offset: 0, 0
+  index: -1
+dh
+  rotate: true
+  xy: 343, 403
+  size: 101, 100
+  orig: 115, 115
+  offset: 7, 7
+  index: -1
+ding
+  rotate: true
+  xy: 220, 100
+  size: 172, 174
+  orig: 230, 230
+  offset: 30, 27
+  index: -1
+i
+  rotate: false
+  xy: 343, 303
+  size: 98, 98
+  orig: 100, 100
+  offset: 1, 1
+  index: -1
+lizi
+  rotate: false
+  xy: 443, 352
+  size: 48, 49
+  orig: 58, 58
+  offset: 5, 4
+  index: -1
+shandian1
+  rotate: false
+  xy: 396, 201
+  size: 96, 100
+  orig: 101, 109
+  offset: 3, 3
+  index: -1
+shandian2
+  rotate: true
+  xy: 220, 2
+  size: 96, 103
+  orig: 101, 109
+  offset: 2, 4
+  index: -1
+shandian3
+  rotate: true
+  xy: 396, 103
+  size: 96, 97
+  orig: 101, 109
+  offset: 2, 8
+  index: -1
+shandian4
+  rotate: true
+  xy: 325, 2
+  size: 96, 102
+  orig: 101, 109
+  offset: 2, 4
+  index: -1
+wh
+  rotate: false
+  xy: 231, 396
+  size: 110, 108
+  orig: 115, 115
+  offset: 0, 5
+  index: -1
+wquan
+  rotate: true
+  xy: 231, 296
+  size: 98, 97
+  orig: 100, 99
+  offset: 1, 1
+  index: -1
+xian
+  rotate: false
+  xy: 330, 351
+  size: 5, 43
+  orig: 5, 43
+  offset: 0, 0
+  index: -1
+z
+  rotate: false
+  xy: 2, 61
+  size: 216, 211
+  orig: 230, 230
+  offset: 13, 9
+  index: -1

@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "2adbefc1-e981-4a59-8bef-56aaf294d61e",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 94,
+  "height": 87,
+  "platformSettings": {},
+  "subMetas": {
+    "投注记录": {
+      "ver": "1.0.4",
+      "uuid": "9b1e4f8b-90bd-4c16-8741-46942ee31349",
+      "rawTextureUuid": "2adbefc1-e981-4a59-8bef-56aaf294d61e",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 1.5,
+      "offsetY": -0.5,
+      "trimX": 3,
+      "trimY": 1,
+      "width": 91,
+      "height": 86,
+      "rawWidth": 94,
+      "rawHeight": 87,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

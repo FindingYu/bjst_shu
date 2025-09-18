@@ -1,0 +1,41 @@
+{
+"skeleton": { "hash": "Y4ASeSmDNt+j5bm6dEroq2Hxy5c", "spine": "3.3.07", "width": 128, "height": 128, "images": "" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "suipian", "parent": "root" }
+],
+"slots": [
+	{ "name": "3/suipian", "bone": "suipian", "attachment": "3/suipian_yin" }
+],
+"skins": {
+	"default": {
+		"3/suipian": {
+			"3/suipian_yin": { "width": 128, "height": 128 }
+		}
+	}
+},
+"animations": {
+	"animation": {
+		"bones": {
+			"suipian": {
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.1666, "x": 0, "y": 99.13 },
+					{ "time": 0.3333, "x": 0, "y": -10.16 },
+					{ "time": 0.5, "x": 0, "y": 5 },
+					{ "time": 0.6666, "x": 0, "y": 0, "curve": "stepped" },
+					{ "time": 0.9333, "x": 0, "y": 0 }
+				],
+				"scale": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.1666, "x": 1, "y": 1.1 },
+					{ "time": 0.3333, "x": 1, "y": 0.95 },
+					{ "time": 0.5, "x": 1, "y": 1.05 },
+					{ "time": 0.6666, "x": 1, "y": 1, "curve": "stepped" },
+					{ "time": 0.9333, "x": 1, "y": 1 }
+				]
+			}
+		}
+	}
+}
+}

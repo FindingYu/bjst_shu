@@ -1,0 +1,41 @@
+
+fish_100209_effect2.png
+size: 991,539
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a1
+  rotate: false
+  xy: 2, 179
+  size: 358, 358
+  orig: 358, 358
+  offset: 0, 0
+  index: -1
+a2
+  rotate: false
+  xy: 362, 228
+  size: 309, 309
+  orig: 309, 309
+  offset: 0, 0
+  index: -1
+a3
+  rotate: true
+  xy: 673, 257
+  size: 280, 316
+  orig: 280, 316
+  offset: 0, 0
+  index: -1
+d1
+  rotate: false
+  xy: 673, 2
+  size: 263, 253
+  orig: 263, 253
+  offset: 0, 0
+  index: -1
+glow
+  rotate: false
+  xy: 2, 85
+  size: 92, 92
+  orig: 92, 92
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,34 @@
+
+effect_yuanpan.png
+size: 355,216
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+room_fishwheel_bg
+  rotate: false
+  xy: 2, 2
+  size: 212, 212
+  orig: 212, 212
+  offset: 0, 0
+  index: -1
+room_fishwheel_d1
+  rotate: false
+  xy: 216, 48
+  size: 27, 27
+  orig: 27, 27
+  offset: 0, 0
+  index: -1
+room_fishwheel_d2
+  rotate: false
+  xy: 216, 19
+  size: 27, 27
+  orig: 27, 27
+  offset: 0, 0
+  index: -1
+room_fishwheel_pic
+  rotate: false
+  xy: 216, 77
+  size: 137, 137
+  orig: 137, 137
+  offset: 0, 0
+  index: -1

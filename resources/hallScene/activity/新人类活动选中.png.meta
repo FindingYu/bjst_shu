@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "7f2e6004-7dab-4bbe-97fa-e0f9b7c024c8",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 169,
+  "height": 124,
+  "platformSettings": {},
+  "subMetas": {
+    "新人类活动选中": {
+      "ver": "1.0.4",
+      "uuid": "07baaae9-0e3c-4c80-8182-7f81d3ed7b01",
+      "rawTextureUuid": "7f2e6004-7dab-4bbe-97fa-e0f9b7c024c8",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0.5,
+      "offsetY": 0.5,
+      "trimX": 3,
+      "trimY": 4,
+      "width": 164,
+      "height": 115,
+      "rawWidth": 169,
+      "rawHeight": 124,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "25354275-85d1-4ed1-9caa-bc6f5021230b",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 251,
+  "height": 35,
+  "platformSettings": {},
+  "subMetas": {
+    "昨日赢家榜文字": {
+      "ver": "1.0.4",
+      "uuid": "7509d4f1-c302-4816-83db-c5a8fd05aca3",
+      "rawTextureUuid": "25354275-85d1-4ed1-9caa-bc6f5021230b",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0.5,
+      "offsetY": -0.5,
+      "trimX": 4,
+      "trimY": 8,
+      "width": 244,
+      "height": 20,
+      "rawWidth": 251,
+      "rawHeight": 35,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

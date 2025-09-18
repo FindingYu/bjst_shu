@@ -1,0 +1,111 @@
+
+fish_100342_effect.png
+size: 903,896
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bg/bg_0
+  rotate: false
+  xy: 2, 677
+  size: 218, 217
+  orig: 250, 250
+  offset: 14, 19
+  index: -1
+bg/bg_10
+  rotate: true
+  xy: 448, 456
+  size: 218, 222
+  orig: 250, 250
+  offset: 14, 14
+  index: -1
+bg/bg_12
+  rotate: false
+  xy: 2, 457
+  size: 218, 218
+  orig: 250, 250
+  offset: 14, 18
+  index: -1
+bg/bg_14
+  rotate: false
+  xy: 678, 235
+  size: 219, 219
+  orig: 250, 250
+  offset: 14, 17
+  index: -1
+bg/bg_16
+  rotate: true
+  xy: 2, 5
+  size: 229, 231
+  orig: 250, 250
+  offset: 14, 5
+  index: -1
+bg/bg_18
+  rotate: false
+  xy: 473, 2
+  size: 236, 231
+  orig: 250, 250
+  offset: 14, 5
+  index: -1
+bg/bg_2
+  rotate: true
+  xy: 445, 676
+  size: 218, 220
+  orig: 250, 250
+  offset: 14, 16
+  index: -1
+bg/bg_20
+  rotate: false
+  xy: 235, 4
+  size: 236, 230
+  orig: 250, 250
+  offset: 14, 6
+  index: -1
+bg/bg_22
+  rotate: true
+  xy: 672, 456
+  size: 218, 229
+  orig: 250, 250
+  offset: 14, 7
+  index: -1
+bg/bg_24
+  rotate: true
+  xy: 2, 236
+  size: 218, 225
+  orig: 250, 250
+  offset: 14, 11
+  index: -1
+bg/bg_26
+  rotate: true
+  xy: 229, 236
+  size: 218, 224
+  orig: 250, 250
+  offset: 14, 12
+  index: -1
+bg/bg_28
+  rotate: true
+  xy: 455, 236
+  size: 218, 221
+  orig: 250, 250
+  offset: 14, 15
+  index: -1
+bg/bg_4
+  rotate: true
+  xy: 667, 676
+  size: 218, 222
+  orig: 250, 250
+  offset: 14, 14
+  index: -1
+bg/bg_6
+  rotate: true
+  xy: 222, 456
+  size: 218, 224
+  orig: 250, 250
+  offset: 14, 12
+  index: -1
+bg/bg_8
+  rotate: true
+  xy: 222, 676
+  size: 218, 221
+  orig: 250, 250
+  offset: 14, 15
+  index: -1

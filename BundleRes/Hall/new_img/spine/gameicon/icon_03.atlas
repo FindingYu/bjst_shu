@@ -1,0 +1,76 @@
+
+icon_03.png
+size: 458,458
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+box
+  rotate: false
+  xy: 0, 226
+  size: 231, 232
+  orig: 232, 233
+  offset: 0, 0
+  index: -1
+dice_down
+  rotate: false
+  xy: 331, 330
+  size: 59, 30
+  orig: 59, 31
+  offset: 0, 0
+  index: -1
+dice_top
+  rotate: false
+  xy: 233, 319
+  size: 54, 41
+  orig: 54, 41
+  offset: 0, 0
+  index: -1
+dice_top_0
+  rotate: true
+  xy: 392, 283
+  size: 50, 21
+  orig: 54, 41
+  offset: 2, 1
+  index: -1
+eye
+  rotate: true
+  xy: 331, 286
+  size: 42, 21
+  orig: 43, 23
+  offset: 0, 0
+  index: -1
+girl
+  rotate: false
+  xy: 0, 0
+  size: 225, 224
+  orig: 225, 224
+  offset: 0, 0
+  index: -1
+icon_03_bg
+  rotate: false
+  xy: 227, 1
+  size: 223, 223
+  orig: 225, 224
+  offset: 1, 1
+  index: -1
+icon_03_title
+  rotate: false
+  xy: 233, 362
+  size: 216, 96
+  orig: 225, 224
+  offset: 4, 9
+  index: -1
+red
+  rotate: false
+  xy: 289, 320
+  size: 40, 40
+  orig: 40, 40
+  offset: 0, 0
+  index: -1
+white
+  rotate: false
+  xy: 392, 335
+  size: 25, 25
+  orig: 25, 25
+  offset: 0, 0
+  index: -1

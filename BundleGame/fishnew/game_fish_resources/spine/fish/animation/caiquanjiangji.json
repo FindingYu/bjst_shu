@@ -1,0 +1,47 @@
+{
+"skeleton": { "hash": "gLZ0gTn9XMDa+NbTrpJJwlOmKTY", "spine": "3.3.07", "width": 301.61, "height": 96.4, "images": "" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "caiquanjiangli", "parent": "root" },
+	{ "name": "guang1", "parent": "root", "x": 4.05, "y": 4.05 },
+	{ "name": "guang2", "parent": "root", "x": -4.05, "y": 5.4 }
+],
+"slots": [
+	{ "name": "yulei_suoding/caiquanjiangli", "bone": "caiquanjiangli", "attachment": "yulei_suoding/caiquanjiangli" },
+	{ "name": "yulei_suoding/guang1", "bone": "guang1", "attachment": "yulei_suoding/guang1", "blend": "additive" },
+	{ "name": "yulei_suoding/guang2", "bone": "guang2", "attachment": "yulei_suoding/guang2", "blend": "additive" }
+],
+"skins": {
+	"default": {
+		"yulei_suoding/caiquanjiangli": {
+			"yulei_suoding/caiquanjiangli": { "width": 290, "height": 87 }
+		},
+		"yulei_suoding/guang1": {
+			"yulei_suoding/guang1": { "width": 294, "height": 95 }
+		},
+		"yulei_suoding/guang2": {
+			"yulei_suoding/guang2": { "width": 293, "height": 95 }
+		}
+	}
+},
+"animations": {
+	"animation": {
+		"slots": {
+			"yulei_suoding/guang1": {
+				"color": [
+					{ "time": 0, "color": "ffffffff" },
+					{ "time": 0.1666, "color": "ffffff00" },
+					{ "time": 0.3333, "color": "ffffffff" }
+				]
+			},
+			"yulei_suoding/guang2": {
+				"color": [
+					{ "time": 0, "color": "ffffff00" },
+					{ "time": 0.1666, "color": "ffffffff" },
+					{ "time": 0.3333, "color": "ffffff00" }
+				]
+			}
+		}
+	}
+}
+}

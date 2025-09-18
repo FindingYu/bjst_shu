@@ -1,0 +1,181 @@
+
+icon_tlmn.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bg
+  rotate: false
+  xy: 0, 84
+  size: 206, 207
+  orig: 206, 207
+  offset: 0, 0
+  index: -1
+box
+  rotate: false
+  xy: 0, 293
+  size: 217, 218
+  orig: 217, 218
+  offset: 0, 0
+  index: -1
+coin
+  rotate: false
+  xy: 441, 131
+  size: 59, 53
+  orig: 60, 55
+  offset: 0, 2
+  index: -1
+coin_l
+  rotate: false
+  xy: 324, 178
+  size: 28, 21
+  orig: 30, 22
+  offset: 0, 1
+  index: -1
+coin_r
+  rotate: true
+  xy: 427, 306
+  size: 37, 33
+  orig: 39, 35
+  offset: 2, 2
+  index: -1
+crown
+  rotate: true
+  xy: 219, 405
+  size: 106, 99
+  orig: 106, 99
+  offset: 0, 0
+  index: -1
+crown_glow_000
+  rotate: true
+  xy: 0, 0
+  size: 4, 2
+  orig: 102, 95
+  offset: 94, 93
+  index: -1
+crown_glow_002
+  rotate: true
+  xy: 0, 6
+  size: 9, 23
+  orig: 102, 95
+  offset: 89, 72
+  index: -1
+crown_glow_004
+  rotate: false
+  xy: 427, 345
+  size: 53, 47
+  orig: 102, 95
+  offset: 48, 48
+  index: -1
+crown_glow_006
+  rotate: true
+  xy: 412, 241
+  size: 62, 66
+  orig: 102, 95
+  offset: 40, 29
+  index: -1
+crown_glow_008
+  rotate: false
+  xy: 434, 9
+  size: 65, 79
+  orig: 102, 95
+  offset: 37, 16
+  index: -1
+crown_glow_010
+  rotate: false
+  xy: 323, 305
+  size: 102, 87
+  orig: 102, 95
+  offset: 0, 8
+  index: -1
+crown_glow_012
+  rotate: false
+  xy: 219, 311
+  size: 102, 92
+  orig: 102, 95
+  offset: 0, 3
+  index: -1
+crown_glow_014
+  rotate: true
+  xy: 324, 201
+  size: 102, 86
+  orig: 102, 95
+  offset: 0, 1
+  index: -1
+crown_glow_016
+  rotate: false
+  xy: 338, 90
+  size: 101, 86
+  orig: 102, 95
+  offset: 0, 0
+  index: -1
+crown_glow_018
+  rotate: true
+  xy: 434, 424
+  size: 87, 74
+  orig: 102, 95
+  offset: 6, 0
+  index: -1
+crown_glow_020
+  rotate: false
+  xy: 412, 186
+  size: 68, 53
+  orig: 102, 95
+  offset: 11, 0
+  index: -1
+crown_glow_022
+  rotate: false
+  xy: 441, 96
+  size: 48, 33
+  orig: 102, 95
+  offset: 14, 0
+  index: -1
+crown_glow_024
+  rotate: true
+  xy: 25, 1
+  size: 14, 9
+  orig: 102, 95
+  offset: 19, 3
+  index: -1
+puke_01
+  rotate: false
+  xy: 179, 9
+  size: 132, 73
+  orig: 132, 73
+  offset: 0, 0
+  index: -1
+puke_02
+  rotate: false
+  xy: 208, 90
+  size: 128, 85
+  orig: 128, 85
+  offset: 0, 0
+  index: -1
+puke_03
+  rotate: false
+  xy: 313, 2
+  size: 119, 86
+  orig: 119, 86
+  offset: 0, 0
+  index: -1
+puke_04
+  rotate: true
+  xy: 324, 394
+  size: 117, 107
+  orig: 117, 107
+  offset: 0, 0
+  index: -1
+title
+  rotate: false
+  xy: 0, 17
+  size: 177, 65
+  orig: 177, 65
+  offset: 0, 0
+  index: -1
+xx
+  rotate: false
+  xy: 208, 177
+  size: 114, 114
+  orig: 114, 114
+  offset: 0, 0
+  index: -1

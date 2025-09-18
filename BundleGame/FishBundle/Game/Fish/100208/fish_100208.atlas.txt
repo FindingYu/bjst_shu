@@ -1,0 +1,160 @@
+
+fish_100208.png
+size: 873,524
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a
+  rotate: true
+  xy: 823, 17
+  size: 46, 40
+  orig: 46, 40
+  offset: 0, 0
+  index: -1
+b
+  rotate: true
+  xy: 767, 2
+  size: 61, 54
+  orig: 61, 54
+  offset: 0, 0
+  index: -1
+c
+  rotate: false
+  xy: 767, 141
+  size: 75, 88
+  orig: 75, 88
+  offset: 0, 0
+  index: -1
+d
+  rotate: false
+  xy: 845, 498
+  size: 23, 24
+  orig: 23, 24
+  offset: 0, 0
+  index: -1
+e
+  rotate: false
+  xy: 644, 29
+  size: 121, 153
+  orig: 121, 153
+  offset: 0, 0
+  index: -1
+f
+  rotate: false
+  xy: 771, 422
+  size: 72, 100
+  orig: 74, 100
+  offset: 1, 0
+  index: -1
+fire/fire_0
+  rotate: false
+  xy: 350, 7
+  size: 155, 166
+  orig: 184, 217
+  offset: 16, 4
+  index: -1
+fire/fire_10
+  rotate: false
+  xy: 186, 2
+  size: 162, 169
+  orig: 184, 217
+  offset: 0, 19
+  index: -1
+fire/fire_12
+  rotate: true
+  xy: 587, 365
+  size: 157, 182
+  orig: 184, 217
+  offset: 1, 21
+  index: -1
+fire/fire_14
+  rotate: false
+  xy: 620, 184
+  size: 117, 179
+  orig: 184, 217
+  offset: 25, 17
+  index: -1
+fire/fire_16
+  rotate: false
+  xy: 349, 175
+  size: 123, 171
+  orig: 184, 217
+  offset: 24, 10
+  index: -1
+fire/fire_18
+  rotate: true
+  xy: 2, 20
+  size: 131, 182
+  orig: 184, 217
+  offset: 21, 9
+  index: -1
+fire/fire_2
+  rotate: false
+  xy: 184, 173
+  size: 163, 173
+  orig: 184, 217
+  offset: 11, 7
+  index: -1
+fire/fire_20
+  rotate: false
+  xy: 507, 30
+  size: 135, 152
+  orig: 184, 217
+  offset: 24, 6
+  index: -1
+fire/fire_22
+  rotate: false
+  xy: 474, 184
+  size: 144, 165
+  orig: 184, 217
+  offset: 20, 4
+  index: -1
+fire/fire_4
+  rotate: true
+  xy: 408, 351
+  size: 171, 177
+  orig: 184, 217
+  offset: 7, 10
+  index: -1
+fire/fire_6
+  rotate: true
+  xy: 221, 348
+  size: 174, 185
+  orig: 184, 217
+  offset: 8, 13
+  index: -1
+fire/fire_8
+  rotate: false
+  xy: 2, 153
+  size: 180, 194
+  orig: 184, 217
+  offset: 4, 16
+  index: -1
+glow_0
+  rotate: false
+  xy: 739, 231
+  size: 132, 132
+  orig: 132, 132
+  offset: 0, 0
+  index: -1
+ice
+  rotate: false
+  xy: 2, 349
+  size: 217, 173
+  orig: 217, 173
+  offset: 0, 0
+  index: -1
+lizi
+  rotate: false
+  xy: 767, 65
+  size: 75, 74
+  orig: 100, 100
+  offset: 13, 13
+  index: -1
+yan
+  rotate: false
+  xy: 771, 395
+  size: 69, 25
+  orig: 69, 25
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "c5c57678-6dd5-4bf2-9b72-0f4c78e5863f",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 116,
+  "height": 94,
+  "platformSettings": {},
+  "subMetas": {
+    "新年转盘入口": {
+      "ver": "1.0.4",
+      "uuid": "e1ed1a39-39bd-42c8-b57f-944e2c216c5c",
+      "rawTextureUuid": "c5c57678-6dd5-4bf2-9b72-0f4c78e5863f",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0.5,
+      "offsetY": -0.5,
+      "trimX": 4,
+      "trimY": 3,
+      "width": 109,
+      "height": 89,
+      "rawWidth": 116,
+      "rawHeight": 94,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

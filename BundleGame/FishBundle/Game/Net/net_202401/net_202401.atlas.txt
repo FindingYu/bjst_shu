@@ -1,0 +1,48 @@
+
+net_202401.png
+size: 950,262
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baozha
+  rotate: false
+  xy: 839, 18
+  size: 109, 108
+  orig: 111, 110
+  offset: 1, 1
+  index: -1
+e
+  rotate: false
+  xy: 260, 4
+  size: 252, 256
+  orig: 256, 256
+  offset: 4, 0
+  index: -1
+glow01
+  rotate: false
+  xy: 724, 128
+  size: 132, 132
+  orig: 132, 132
+  offset: 0, 0
+  index: -1
+qipao
+  rotate: true
+  xy: 724, 2
+  size: 124, 113
+  orig: 124, 113
+  offset: 0, 0
+  index: -1
+w
+  rotate: false
+  xy: 514, 25
+  size: 208, 235
+  orig: 256, 256
+  offset: 21, 21
+  index: -1
+yw
+  rotate: false
+  xy: 2, 4
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
